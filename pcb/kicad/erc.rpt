@@ -1,0 +1,819 @@
+ERC report (2026-11-19T11:09:51, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(17.78 mm, 299.72 mm): Symbol #PWR0001 [+12V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(17.78 mm, 302.26 mm): Symbol #PWR0002 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(20.32 mm, 403.86 mm): Symbol #PWR0114 [PWR_FLAG]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(25.40 mm, 102.87 mm): Symbol #PWR0011 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(25.40 mm, 109.22 mm): Symbol C3 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(25.40 mm, 109.22 mm): Symbol C3 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(25.40 mm, 115.57 mm): Symbol #PWR0012 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(25.40 mm, 170.18 mm): Symbol C1 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(25.40 mm, 170.18 mm): Symbol C1 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(25.40 mm, 176.53 mm): Symbol #PWR0004 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Diode_SMD'
+    ; warning
+    @(25.40 mm, 220.98 mm): Symbol D1 [D_Schottky]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(25.40 mm, 220.98 mm): Symbol D1 [D_Schottky]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(25.40 mm, 252.73 mm): Symbol #PWR0003 [+12V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Fuse'
+    ; warning
+    @(25.40 mm, 259.08 mm): Symbol F1 [Polyfuse]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(25.40 mm, 259.08 mm): Symbol F1 [Polyfuse]
+[footprint_link_issues]: 当前配置中不包含封装库 'TerminalBlock_Phoenix'
+    ; warning
+    @(25.40 mm, 299.72 mm): Symbol J2 [Conn_01x02]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(25.40 mm, 299.72 mm): Symbol J2 [Conn_01x02]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(30.48 mm, 403.86 mm): Symbol #PWR0115 [PWR_FLAG]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(40.64 mm, 403.86 mm): Symbol #PWR0116 [PWR_FLAG]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(50.80 mm, 403.86 mm): Symbol #PWR0117 [PWR_FLAG]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(55.88 mm, 102.87 mm): Symbol #PWR0013 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(55.88 mm, 109.22 mm): Symbol C4 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(55.88 mm, 109.22 mm): Symbol C4 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(55.88 mm, 115.57 mm): Symbol #PWR0014 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(55.88 mm, 170.18 mm): Symbol C2 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(55.88 mm, 170.18 mm): Symbol C2 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(55.88 mm, 176.53 mm): Symbol #PWR0005 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(63.50 mm, 251.46 mm): Symbol #PWR0008 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Inductor_SMD'
+    ; warning
+    @(78.74 mm, 180.34 mm): Symbol L1 [L]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(78.74 mm, 180.34 mm): Symbol L1 [L]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(78.74 mm, 186.69 mm): Symbol #PWR0010 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(78.74 mm, 248.92 mm): Symbol U2 [LM2596S-5]
+[lib_symbol_issues]: 当前配置不包含符号库 'Regulator_Switching'
+    ; warning
+    @(78.74 mm, 248.92 mm): Symbol U2 [LM2596S-5]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(78.74 mm, 259.08 mm): Symbol #PWR0006 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(93.98 mm, 246.38 mm): Symbol #PWR0007 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(99.06 mm, 248.92 mm): Symbol #PWR0015 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(102.87 mm, 180.34 mm): Symbol #PWR0009 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Diode_SMD'
+    ; warning
+    @(109.22 mm, 180.34 mm): Symbol D2 [D_Schottky]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(109.22 mm, 180.34 mm): Symbol D2 [D_Schottky]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(109.22 mm, 248.92 mm): Symbol U3 [AMS1117-3.3]
+[lib_symbol_issues]: 当前配置不包含符号库 'Regulator_Linear'
+    ; warning
+    @(109.22 mm, 248.92 mm): Symbol U3 [AMS1117-3.3]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(109.22 mm, 259.08 mm): Symbol #PWR0016 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(119.38 mm, 214.63 mm): Symbol #PWR0028 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(119.38 mm, 220.98 mm): Symbol C8 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(119.38 mm, 220.98 mm): Symbol C8 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(119.38 mm, 227.33 mm): Symbol #PWR0029 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(119.38 mm, 248.92 mm): Symbol #PWR0017 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(119.38 mm, 299.72 mm): Symbol R14 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(119.38 mm, 299.72 mm): Symbol R14 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(119.38 mm, 306.07 mm): Symbol #PWR0037 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(119.38 mm, 330.20 mm): Symbol R13 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(119.38 mm, 330.20 mm): Symbol R13 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(119.38 mm, 336.55 mm): Symbol #PWR0036 [+3V3]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 123.19 mm): Symbol #PWR0022 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(139.70 mm, 129.54 mm): Symbol C6 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(139.70 mm, 129.54 mm): Symbol C6 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 135.89 mm): Symbol #PWR0023 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 184.15 mm): Symbol #PWR0020 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(139.70 mm, 190.50 mm): Symbol C5 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(139.70 mm, 190.50 mm): Symbol C5 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 196.85 mm): Symbol #PWR0021 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 242.57 mm): Symbol #PWR0018 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(139.70 mm, 248.92 mm): Symbol C7 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(139.70 mm, 248.92 mm): Symbol C7 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(139.70 mm, 255.27 mm): Symbol #PWR0019 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(142.24 mm, 327.66 mm): Symbol #PWR0038 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(142.24 mm, 330.20 mm): Symbol #PWR0039 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(149.86 mm, 60.96 mm): Symbol R17 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(149.86 mm, 60.96 mm): Symbol R17 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(149.86 mm, 67.31 mm): Symbol #PWR0032 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(149.86 mm, 330.20 mm): Symbol J3 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(149.86 mm, 330.20 mm): Symbol J3 [Conn_01x04]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(170.18 mm, 60.96 mm): Symbol C11 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(170.18 mm, 60.96 mm): Symbol C11 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(170.18 mm, 67.31 mm): Symbol #PWR0033 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(170.18 mm, 123.19 mm): Symbol #PWR0024 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(170.18 mm, 129.54 mm): Symbol C18 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(170.18 mm, 129.54 mm): Symbol C18 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(170.18 mm, 135.89 mm): Symbol #PWR0025 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(190.50 mm, 123.19 mm): Symbol #PWR0026 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(190.50 mm, 129.54 mm): Symbol C19 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(190.50 mm, 129.54 mm): Symbol C19 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(190.50 mm, 135.89 mm): Symbol #PWR0027 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Button_Switch_THT'
+    ; warning
+    @(200.66 mm, 30.48 mm): Symbol SW1 [SW_Push]
+[lib_symbol_issues]: 当前配置不包含符号库 'Switch'
+    ; warning
+    @(200.66 mm, 30.48 mm): Symbol SW1 [SW_Push]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(200.66 mm, 149.86 mm): Symbol #PWR0030 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'RF_Module'
+    ; warning
+    @(200.66 mm, 180.34 mm): Symbol U1 [ESP32-S3-WROOM-1]
+[lib_symbol_issues]: 当前配置不包含符号库 'RF_Module'
+    ; warning
+    @(200.66 mm, 180.34 mm): Symbol U1 [ESP32-S3-WROOM-1]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(200.66 mm, 210.82 mm): Symbol #PWR0031 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(200.66 mm, 330.20 mm): Symbol R11 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(200.66 mm, 330.20 mm): Symbol R11 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(208.28 mm, 30.48 mm): Symbol #PWR0034 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(231.14 mm, 330.20 mm): Symbol Q3 [Q_NPN]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(231.14 mm, 330.20 mm): Symbol Q3 [Q_NPN]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(233.68 mm, 337.82 mm): Symbol #PWR0048 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Button_Switch_THT'
+    ; warning
+    @(248.92 mm, 30.48 mm): Symbol SW2 [SW_Push]
+[lib_symbol_issues]: 当前配置不包含符号库 'Switch'
+    ; warning
+    @(248.92 mm, 30.48 mm): Symbol SW2 [SW_Push]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(251.46 mm, 332.74 mm): Symbol #PWR0049 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(256.54 mm, 30.48 mm): Symbol #PWR0035 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(259.08 mm, 330.20 mm): Symbol J16 [Conn_01x02]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(259.08 mm, 330.20 mm): Symbol J16 [Conn_01x02]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(294.64 mm, 317.50 mm): Symbol #PWR0063 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(294.64 mm, 327.66 mm): Symbol #PWR0064 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(294.64 mm, 332.74 mm): Symbol #PWR0065 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(294.64 mm, 337.82 mm): Symbol #PWR0066 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(299.72 mm, 30.48 mm): Symbol R1 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(299.72 mm, 30.48 mm): Symbol R1 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(299.72 mm, 36.83 mm): Symbol #PWR0052 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(302.26 mm, 60.96 mm): Symbol #PWR0057 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(302.26 mm, 114.30 mm): Symbol #PWR0056 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(309.88 mm, 60.96 mm): Symbol J6 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(309.88 mm, 60.96 mm): Symbol J6 [Conn_01x04]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(309.88 mm, 119.38 mm): Symbol J4 [Conn_01x05]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(309.88 mm, 119.38 mm): Symbol J4 [Conn_01x05]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_SO'
+    ; warning
+    @(309.88 mm, 220.98 mm): Symbol U6 [ULN2003A]
+[lib_symbol_issues]: 当前配置不包含符号库 'Transistor_Array'
+    ; warning
+    @(309.88 mm, 220.98 mm): Symbol U6 [ULN2003A]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(309.88 mm, 238.76 mm): Symbol #PWR0054 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_SO'
+    ; warning
+    @(309.88 mm, 381.00 mm): Symbol U4 [HX711]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(309.88 mm, 381.00 mm): Symbol U4 [HX711]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(322.58 mm, 73.66 mm): Symbol #PWR0051 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(322.58 mm, 210.82 mm): Symbol #PWR0055 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(325.12 mm, 358.14 mm): Symbol #PWR0069 [+3V3]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(325.12 mm, 363.22 mm): Symbol #PWR0068 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(325.12 mm, 368.30 mm): Symbol #PWR0067 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_USB'
+    ; warning
+    @(330.20 mm, 30.48 mm): Symbol J1 [USB_C_Receptacle]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector'
+    ; warning
+    @(330.20 mm, 30.48 mm): Symbol J1 [USB_C_Receptacle]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(330.20 mm, 73.66 mm): Symbol #PWR0050 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(360.68 mm, 30.48 mm): Symbol R2 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(360.68 mm, 30.48 mm): Symbol R2 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(360.68 mm, 36.83 mm): Symbol #PWR0053 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(360.68 mm, 60.96 mm): Symbol C12 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(360.68 mm, 60.96 mm): Symbol C12 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(360.68 mm, 67.31 mm): Symbol #PWR0058 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(360.68 mm, 160.02 mm): Symbol Q1 [Q_PMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(360.68 mm, 160.02 mm): Symbol Q1 [Q_PMOS]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(360.68 mm, 220.98 mm): Symbol Q4 [Q_NMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(360.68 mm, 220.98 mm): Symbol Q4 [Q_NMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(360.68 mm, 374.65 mm): Symbol #PWR0070 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(360.68 mm, 381.00 mm): Symbol C14 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(360.68 mm, 381.00 mm): Symbol C14 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(360.68 mm, 387.35 mm): Symbol #PWR0071 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(363.22 mm, 167.64 mm): Symbol #PWR0062 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(363.22 mm, 228.60 mm): Symbol #PWR0060 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(391.16 mm, 60.96 mm): Symbol R3 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(391.16 mm, 60.96 mm): Symbol R3 [R]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(391.16 mm, 220.98 mm): Symbol R15 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(391.16 mm, 220.98 mm): Symbol R15 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(391.16 mm, 227.33 mm): Symbol #PWR0061 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(391.16 mm, 374.65 mm): Symbol #PWR0072 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(391.16 mm, 381.00 mm): Symbol C16 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(391.16 mm, 381.00 mm): Symbol C16 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(391.16 mm, 387.35 mm): Symbol #PWR0073 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(398.78 mm, 262.89 mm): Symbol #PWR0044 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(398.78 mm, 269.24 mm): Symbol C9 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(398.78 mm, 269.24 mm): Symbol C9 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(398.78 mm, 275.59 mm): Symbol #PWR0045 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(398.78 mm, 299.72 mm): Symbol R12 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(398.78 mm, 299.72 mm): Symbol R12 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(398.78 mm, 320.04 mm): Symbol #PWR0040 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'LED_SMD'
+    ; warning
+    @(398.78 mm, 330.20 mm): Symbol D6 [WS2812B]
+[lib_symbol_issues]: 当前配置不包含符号库 'LED'
+    ; warning
+    @(398.78 mm, 330.20 mm): Symbol D6 [WS2812B]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(398.78 mm, 340.36 mm): Symbol #PWR0041 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(411.48 mm, 378.46 mm): Symbol #PWR0074 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(411.48 mm, 381.00 mm): Symbol #PWR0075 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(419.10 mm, 60.96 mm): Symbol R5 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(419.10 mm, 60.96 mm): Symbol R5 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(419.10 mm, 67.31 mm): Symbol #PWR0059 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(419.10 mm, 381.00 mm): Symbol J8 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(419.10 mm, 381.00 mm): Symbol J8 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(424.18 mm, 317.50 mm): Symbol #PWR0093 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(424.18 mm, 327.66 mm): Symbol #PWR0094 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(424.18 mm, 332.74 mm): Symbol #PWR0095 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(424.18 mm, 337.82 mm): Symbol #PWR0096 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(431.80 mm, 60.96 mm): Symbol #PWR0087 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(439.42 mm, 60.96 mm): Symbol J7 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(439.42 mm, 60.96 mm): Symbol J7 [Conn_01x04]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(439.42 mm, 160.02 mm): Symbol Q5 [Q_NMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(439.42 mm, 160.02 mm): Symbol Q5 [Q_NMOS]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_SO'
+    ; warning
+    @(439.42 mm, 220.98 mm): Symbol U7 [ULN2003A]
+[lib_symbol_issues]: 当前配置不包含符号库 'Transistor_Array'
+    ; warning
+    @(439.42 mm, 220.98 mm): Symbol U7 [ULN2003A]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(439.42 mm, 238.76 mm): Symbol #PWR0084 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_SO'
+    ; warning
+    @(439.42 mm, 381.00 mm): Symbol U5 [HX711]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(439.42 mm, 381.00 mm): Symbol U5 [HX711]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 17.78 mm): Symbol #PWR0082 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 20.32 mm): Symbol #PWR0083 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 116.84 mm): Symbol #PWR0079 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 119.38 mm): Symbol #PWR0080 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 167.64 mm): Symbol #PWR0090 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 218.44 mm): Symbol #PWR0076 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(441.96 mm, 220.98 mm): Symbol #PWR0077 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(449.58 mm, 20.32 mm): Symbol J10 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(449.58 mm, 20.32 mm): Symbol J10 [Conn_01x03]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(449.58 mm, 78.74 mm): Symbol R9 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(449.58 mm, 78.74 mm): Symbol R9 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 85.09 mm): Symbol #PWR0081 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(449.58 mm, 119.38 mm): Symbol J14 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(449.58 mm, 119.38 mm): Symbol J14 [Conn_01x03]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(449.58 mm, 180.34 mm): Symbol R7 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(449.58 mm, 180.34 mm): Symbol R7 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 186.69 mm): Symbol #PWR0078 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(449.58 mm, 220.98 mm): Symbol J12 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(449.58 mm, 220.98 mm): Symbol J12 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 262.89 mm): Symbol #PWR0046 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(449.58 mm, 269.24 mm): Symbol C10 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(449.58 mm, 269.24 mm): Symbol C10 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 275.59 mm): Symbol #PWR0047 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 320.04 mm): Symbol #PWR0042 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'LED_SMD'
+    ; warning
+    @(449.58 mm, 330.20 mm): Symbol D7 [WS2812B]
+[lib_symbol_issues]: 当前配置不包含符号库 'LED'
+    ; warning
+    @(449.58 mm, 330.20 mm): Symbol D7 [WS2812B]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(449.58 mm, 340.36 mm): Symbol #PWR0043 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(452.12 mm, 210.82 mm): Symbol #PWR0085 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(454.66 mm, 358.14 mm): Symbol #PWR0099 [+3V3]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(454.66 mm, 363.22 mm): Symbol #PWR0098 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(454.66 mm, 368.30 mm): Symbol #PWR0097 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(469.90 mm, 60.96 mm): Symbol C13 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(469.90 mm, 60.96 mm): Symbol C13 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(469.90 mm, 67.31 mm): Symbol #PWR0088 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(469.90 mm, 160.02 mm): Symbol R16 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(469.90 mm, 160.02 mm): Symbol R16 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(469.90 mm, 166.37 mm): Symbol #PWR0091 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(490.22 mm, 374.65 mm): Symbol #PWR0100 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(490.22 mm, 381.00 mm): Symbol C15 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(490.22 mm, 381.00 mm): Symbol C15 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(490.22 mm, 387.35 mm): Symbol #PWR0101 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(500.38 mm, 60.96 mm): Symbol R4 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(500.38 mm, 60.96 mm): Symbol R4 [R]
+[footprint_link_issues]: 当前配置中不包含封装库 'Package_TO_SOT_SMD'
+    ; warning
+    @(500.38 mm, 160.02 mm): Symbol Q2 [Q_PMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(500.38 mm, 160.02 mm): Symbol Q2 [Q_PMOS]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(502.92 mm, 167.64 mm): Symbol #PWR0092 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(520.70 mm, 374.65 mm): Symbol #PWR0102 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Capacitor_SMD'
+    ; warning
+    @(520.70 mm, 381.00 mm): Symbol C17 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(520.70 mm, 381.00 mm): Symbol C17 [C]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(520.70 mm, 387.35 mm): Symbol #PWR0103 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(530.86 mm, 60.96 mm): Symbol R6 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(530.86 mm, 60.96 mm): Symbol R6 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(530.86 mm, 67.31 mm): Symbol #PWR0089 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(533.40 mm, 17.78 mm): Symbol #PWR0109 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(533.40 mm, 20.32 mm): Symbol #PWR0110 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(533.40 mm, 116.84 mm): Symbol #PWR0106 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(533.40 mm, 119.38 mm): Symbol #PWR0107 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(533.40 mm, 215.90 mm): Symbol #PWR0086 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(541.02 mm, 20.32 mm): Symbol J15 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(541.02 mm, 20.32 mm): Symbol J15 [Conn_01x03]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(541.02 mm, 78.74 mm): Symbol R8 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(541.02 mm, 78.74 mm): Symbol R8 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(541.02 mm, 85.09 mm): Symbol #PWR0108 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(541.02 mm, 119.38 mm): Symbol J13 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(541.02 mm, 119.38 mm): Symbol J13 [Conn_01x03]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(541.02 mm, 220.98 mm): Symbol J5 [Conn_01x05]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(541.02 mm, 220.98 mm): Symbol J5 [Conn_01x05]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(543.56 mm, 378.46 mm): Symbol #PWR0104 [+5V]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(543.56 mm, 381.00 mm): Symbol #PWR0105 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(551.18 mm, 381.00 mm): Symbol J9 [Conn_01x04]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(551.18 mm, 381.00 mm): Symbol J9 [Conn_01x04]
+[footprint_link_issues]: 当前配置中不包含封装库 'MountingHole'
+    ; warning
+    @(558.80 mm, 350.52 mm): Symbol MH3 [MountingHole]
+[lib_symbol_issues]: 当前配置不包含符号库 'Mechanical'
+    ; warning
+    @(558.80 mm, 350.52 mm): Symbol MH3 [MountingHole]
+[footprint_link_issues]: 当前配置中不包含封装库 'MountingHole'
+    ; warning
+    @(558.80 mm, 381.00 mm): Symbol MH1 [MountingHole]
+[lib_symbol_issues]: 当前配置不包含符号库 'Mechanical'
+    ; warning
+    @(558.80 mm, 381.00 mm): Symbol MH1 [MountingHole]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(561.34 mm, 17.78 mm): Symbol #PWR0112 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(561.34 mm, 20.32 mm): Symbol #PWR0113 [+5V]
+[footprint_link_issues]: 当前配置中不包含封装库 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(568.96 mm, 20.32 mm): Symbol J11 [Conn_01x03]
+[lib_symbol_issues]: 当前配置不包含符号库 'Connector_Generic'
+    ; warning
+    @(568.96 mm, 20.32 mm): Symbol J11 [Conn_01x03]
+[footprint_link_issues]: 当前配置中不包含封装库 'Resistor_SMD'
+    ; warning
+    @(568.96 mm, 78.74 mm): Symbol R10 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'Device'
+    ; warning
+    @(568.96 mm, 78.74 mm): Symbol R10 [R]
+[lib_symbol_issues]: 当前配置不包含符号库 'catfeeder'
+    ; warning
+    @(568.96 mm, 85.09 mm): Symbol #PWR0111 [+3V3]
+[footprint_link_issues]: 当前配置中不包含封装库 'MountingHole'
+    ; warning
+    @(574.04 mm, 350.52 mm): Symbol MH4 [MountingHole]
+[lib_symbol_issues]: 当前配置不包含符号库 'Mechanical'
+    ; warning
+    @(574.04 mm, 350.52 mm): Symbol MH4 [MountingHole]
+[footprint_link_issues]: 当前配置中不包含封装库 'MountingHole'
+    ; warning
+    @(574.04 mm, 381.00 mm): Symbol MH2 [MountingHole]
+[lib_symbol_issues]: 当前配置不包含符号库 'Mechanical'
+    ; warning
+    @(574.04 mm, 381.00 mm): Symbol MH2 [MountingHole]
+
+ ** ERC messages: 269  Errors 0  Warnings 269
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

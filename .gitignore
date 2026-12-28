@@ -1,0 +1,13 @@
+_archive_v1/
+.zcode/
+.mcp.json
+*.log
+*.lck
+~*
+__pycache__/
+*.pyc
+firmware/**/.pio/
+firmware/**/firmware.elf
+firmware/**/firmware.map
+.DS_Store
+Thumbs.db

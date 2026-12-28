@@ -1,0 +1,1256 @@
+** Drc report for board.kicad_pcb **
+** Created on 2026-11-22T20:56:55 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 302 DRC violations **
+[items_not_allowed]: Items not allowed
+    Local override; error
+    @(68.2625 mm, 6.6675 mm): Track [SDA] on In2.Cu, length 43.8150 mm
+[items_not_allowed]: 不允许的项目 (keepout 域)
+    Rule: keepout 域; error
+    @(58.0000 mm, 55.8800 mm): Footprint U1
+[shorting_items]: 短路了两个不同网络的项目 (网络 M1_B 和 M1_A)
+    Local override; error
+    @(88.9200 mm, 66.0400 mm): PTH pad 3 [M1_B] of J4
+    @(91.4600 mm, 66.0400 mm): Track [M1_A] on F.Cu, length 1.6075 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(82.8675 mm, 44.1325 mm): Track [DOUT1] on F.Cu, length 6.9850 mm
+    @(81.5975 mm, 43.4975 mm): Track [LC1_AN] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 TT_INB 和 +3V3)
+    Local override; error
+    @(34.6075 mm, 9.2075 mm): Track [TT_INB] on In2.Cu, length 19.6850 mm
+    @(34.7600 mm, 29.2100 mm): Via [+3V3] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(56.8325 mm, 9.8425 mm): Track [USB_DP] on F.Cu, length 0.6350 mm
+    @(57.2500 mm, 3.3550 mm): Track [USB_DM] on F.Cu, length 7.1258 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(46.6725 mm, 65.7225 mm): Track [USB_DM] on In2.Cu, length 17.7800 mm
+    @(47.3075 mm, 51.1175 mm): Track [SCK1] on In2.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 USB_DP 和 USB_DM)
+    Local override; error
+    @(57.7500 mm, 3.3550 mm): Track [USB_DP] on F.Cu, length 7.1281 mm
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(57.4675 mm, 10.4775 mm): Track [USB_DM] on F.Cu, length 0.0000 mm
+    @(57.7500 mm, 3.3550 mm): Track [USB_DP] on F.Cu, length 7.1281 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 IR1)
+    Local override; error
+    @(54.2925 mm, 70.2850 mm): Track [DOUT1] on F.Cu, length 3.2925 mm
+    @(54.8250 mm, 68.3800 mm): Pad 18 [IR1] of U1 on F.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(57.2500 mm, 3.3550 mm): Track [USB_DM] on F.Cu, length 7.1258 mm
+    @(57.7500 mm, 3.3550 mm): Track [USB_DP] on F.Cu, length 7.1281 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(15.5575 mm, 20.6375 mm): Track [TIDX] on In2.Cu, length 4.4450 mm
+    @(19.3675 mm, 36.5125 mm): Track [ENC_B] on In2.Cu, length 22.2250 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 TIDX 和 GND)
+    Local override; error
+    @(20.0025 mm, 20.6375 mm): Track [TIDX] on In2.Cu, length 38.7350 mm
+    @(20.1600 mm, 44.2050 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 M1_B 和 M1_A)
+    Local override; error
+    @(88.9200 mm, 66.0400 mm): PTH pad 3 [M1_B] of J4
+    @(89.8525 mm, 66.0400 mm): Track [M1_A] on F.Cu, length 2.2225 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(14.9225 mm, 0.9525 mm): Track [ENC_B] on In2.Cu, length 31.7500 mm
+    @(23.8125 mm, 7.3025 mm): Track [SCL] on In2.Cu, length 6.3500 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 USB_DP 和 +3V3)
+    Local override; error
+    @(47.3075 mm, 66.3575 mm): Track [USB_DP] on In2.Cu, length 52.7050 mm
+    @(47.3450 mm, 51.8900 mm): Via [+3V3] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 USB_DP 和 USB_DM)
+    Local override; error
+    @(57.4675 mm, 10.4775 mm): Track [USB_DP] on F.Cu, length 0.6350 mm
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(44.7675 mm, 62.5475 mm): Track [ENC_B] on In2.Cu, length 1.2700 mm
+    @(44.7675 mm, 61.9125 mm): Track [HALL1] on In2.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.6725 mm, 0.9525 mm): Track [ENC_B] on F.Cu, length 1.2700 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_B 和 SCL)
+    Local override; error
+    @(46.6725 mm, 0.9525 mm): Via [ENC_B] on F.Cu - B.Cu
+    @(23.8125 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 46.3550 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.6725 mm, 2.2225 mm): Track [ENC_B] on F.Cu, length 1.2700 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(38.4175 mm, 49.8475 mm): Track [ENC_A] on In2.Cu, length 11.4300 mm
+    @(38.4175 mm, 59.3725 mm): Track [TIDX] on In2.Cu, length 19.0500 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_A 和 +3V3)
+    Local override; error
+    @(34.6075 mm, 1.5875 mm): Track [ENC_A] on B.Cu, length 48.2600 mm
+    @(34.7600 mm, 29.2100 mm): Via [+3V3] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_A 和 TIDX)
+    Local override; error
+    @(38.4175 mm, 61.2775 mm): Via [ENC_A] on F.Cu - B.Cu
+    @(38.4175 mm, 59.3725 mm): Track [TIDX] on In2.Cu, length 19.0500 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_A 和 SDA)
+    Local override; error
+    @(46.0375 mm, 1.5875 mm): Via [ENC_A] on F.Cu - B.Cu
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.0375 mm, 0.9525 mm): Track [ENC_A] on F.Cu, length 0.6350 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_A 和 ENC_B)
+    Local override; error
+    @(15.5575 mm, 0.9525 mm): Track [ENC_A] on F.Cu, length 30.4800 mm
+    @(33.9725 mm, 0.9525 mm): Via [ENC_B] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 TT_INB 和 +3V3)
+    Local override; error
+    @(34.6075 mm, 28.8925 mm): Track [TT_INB] on In2.Cu, length 0.6350 mm
+    @(34.7600 mm, 29.2100 mm): Via [+3V3] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 TT_INB 和 SDA)
+    Local override; error
+    @(24.4475 mm, 5.3975 mm): Track [TT_INB] on F.Cu, length 3.1750 mm
+    @(24.4475 mm, 4.7625 mm): Via [SDA] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(35.8775 mm, 60.0075 mm): Track [TT_INB] on F.Cu, length 9.5250 mm
+    @(39.6875 mm, 66.3575 mm): Track [ST1_IN1] on F.Cu, length 13.3350 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(28.8925 mm, 36.5125 mm): Track [TT_INA] on F.Cu, length 0.6350 mm
+    @(28.8925 mm, 36.5125 mm): Track [BTN1] on F.Cu, length 0.6350 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(23.8125 mm, 1.5875 mm): Track [TT_INA] on F.Cu, length 21.5900 mm
+    @(33.3375 mm, 1.5875 mm): Track [SDA] on F.Cu, length 8.8900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(39.6875 mm, 50.4825 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+    @(30.7975 mm, 50.4825 mm): Track [BTN1] on F.Cu, length 9.5250 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(30.7975 mm, 50.4825 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+    @(30.7975 mm, 50.4825 mm): Track [BTN1] on F.Cu, length 9.5250 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(33.3375 mm, 1.5875 mm): Track [TT_INA] on F.Cu, length 6.3500 mm
+    @(33.3375 mm, 1.5875 mm): Track [SDA] on F.Cu, length 8.8900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(30.7975 mm, 39.6875 mm): Track [TT_INA] on F.Cu, length 10.7950 mm
+    @(30.7975 mm, 50.4825 mm): Track [BTN1] on F.Cu, length 9.5250 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(29.5275 mm, 36.5125 mm): Track [TT_INA] on F.Cu, length 3.1750 mm
+    @(29.5275 mm, 36.5125 mm): Track [BTN1] on F.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(29.5275 mm, 39.6875 mm): Track [TT_INA] on F.Cu, length 1.2700 mm
+    @(30.7975 mm, 39.6875 mm): Track [BTN1] on F.Cu, length 10.7950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(45.4025 mm, 1.5875 mm): Track [TT_INA] on F.Cu, length 12.0650 mm
+    @(33.3375 mm, 6.0325 mm): Track [SDA] on F.Cu, length 4.4450 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(28.8925 mm, 7.9375 mm): Track [TT_INA] on F.Cu, length 28.5750 mm
+    @(28.8925 mm, 36.5125 mm): Track [BTN1] on F.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SERVO1 和 ST1_IN4)
+    Local override; error
+    @(70.8025 mm, 33.9725 mm): Track [SERVO1] on In2.Cu, length 40.0050 mm
+    @(70.8025 mm, 72.0725 mm): Via [ST1_IN4] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SERVO1 和 GND)
+    Local override; error
+    @(70.8025 mm, 73.9775 mm): Track [SERVO1] on In2.Cu, length 15.2400 mm
+    @(55.5800 mm, 74.0000 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(77.1525 mm, 33.9725 mm): Track [SERVO1] on In2.Cu, length 6.3500 mm
+    @(70.8025 mm, 72.0725 mm): Track [ST1_IN4] on In2.Cu, length 62.2300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(77.1525 mm, 14.2875 mm): Track [SERVO1] on F.Cu, length 19.6850 mm
+    @(77.1525 mm, 14.2875 mm): Track [DOUT1] on F.Cu, length 3.8100 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(58.1025 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(58.7375 mm, 10.4775 mm): Via [USB_DP] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(54.2925 mm, 72.0725 mm): Track [SERVO1] on F.Cu, length 0.0000 mm
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(58.1025 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(58.7375 mm, 10.4775 mm): Via [USB_DP] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 5.3975 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 4.7625 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 5.3975 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 4.7625 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0975 mm)
+    Rule: v2fab_jlc2layer; error
+    @(46.0375 mm, 62.5475 mm): Via [ENC_B] on F.Cu - B.Cu
+    @(46.7100 mm, 62.0500 mm): Track [ENC_A] on F.Cu, length 1.3075 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(77.7875 mm, 20.6375 mm): Track [IR1] on In2.Cu, length 6.9850 mm
+    @(70.8025 mm, 72.0725 mm): Track [ST1_IN4] on In2.Cu, length 62.2300 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1325 mm)
+    Rule: 网络类 'Default'; error
+    @(53.5550 mm, 72.0725 mm): Track [SERVO1] on In2.Cu, length 0.7375 mm
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Track [IR1] on In2.Cu, length 0.0000 mm
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 GND)
+    Local override; error
+    @(55.5625 mm, 73.9775 mm): Track [IR1] on B.Cu, length 1.9050 mm
+    @(55.5800 mm, 74.0000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 GND)
+    Local override; error
+    @(68.2625 mm, 73.9775 mm): Track [IR1] on B.Cu, length 12.7000 mm
+    @(55.5800 mm, 74.0000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SDA)
+    Local override; error
+    @(68.2625 mm, 32.7025 mm): Track [IR1] on B.Cu, length 41.2750 mm
+    @(68.2625 mm, 50.4825 mm): Via [SDA] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ENC_B 和 BUZZ)
+    Local override; error
+    @(46.0375 mm, 62.5475 mm): Via [ENC_B] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1325 mm)
+    Rule: 网络类 'Default'; error
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+    @(53.5550 mm, 72.0725 mm): Track [SERVO1] on In2.Cu, length 0.7375 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(53.0225 mm, 72.0725 mm): Track [IR1] on F.Cu, length 0.6350 mm
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(54.8250 mm, 70.9200 mm): Track [IR1] on F.Cu, length 1.1525 mm
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(58.1025 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(58.7375 mm, 10.4775 mm): Via [USB_DP] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 ST1_IN1)
+    Local override; error
+    @(44.1325 mm, 53.0225 mm): Via [HALL1] on F.Cu - B.Cu
+    @(39.6875 mm, 53.0225 mm): Track [ST1_IN1] on F.Cu, length 5.0800 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(24.4475 mm, 5.3975 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 4.7625 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SCK1)
+    Local override; error
+    @(54.8250 mm, 72.0725 mm): Track [IR1] on F.Cu, length 1.1675 mm
+    @(56.0950 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.1675 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 2.8575 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 3.4925 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 +3V3)
+    Local override; error
+    @(46.7100 mm, 65.0875 mm): Track [HALL1] on F.Cu, length 1.9425 mm
+    @(43.5000 mm, 64.9100 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 2.8575 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 3.4925 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0850 mm)
+    Rule: v2fab_jlc2layer; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 GND)
+    Local override; error
+    @(51.7525 mm, 1.5875 mm): Track [DOUT1] on B.Cu, length 9.5250 mm
+    @(51.7750 mm, 4.2700 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(24.4475 mm, 2.8575 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 3.4925 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(58.1025 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(58.7375 mm, 10.4775 mm): Via [USB_DP] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 GND)
+    Local override; error
+    @(53.6575 mm, 11.1125 mm): Track [DOUT1] on B.Cu, length 47.6250 mm
+    @(53.8300 mm, 57.6400 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1325 mm)
+    Rule: 网络类 'Default'; error
+    @(53.5550 mm, 70.9200 mm): Track [SERVO1] on In2.Cu, length 1.1525 mm
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 GND)
+    Local override; error
+    @(44.7675 mm, 61.9125 mm): Track [HALL1] on In2.Cu, length 3.1750 mm
+    @(44.7700 mm, 63.3600 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 ST1_IN4)
+    Local override; error
+    @(70.8025 mm, 32.7025 mm): Via [IR1] on F.Cu - B.Cu
+    @(70.8025 mm, 72.0725 mm): Track [ST1_IN4] on In2.Cu, length 62.2300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(80.9625 mm, 0.9525 mm): Track [DOUT1] on In2.Cu, length 15.2400 mm
+    @(70.1675 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 51.4350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 SCK1)
+    Local override; error
+    @(65.7225 mm, 0.9525 mm): Track [DOUT1] on B.Cu, length 6.9850 mm
+    @(59.3725 mm, 0.9525 mm): Via [SCK1] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(24.4475 mm, 2.8575 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 3.4925 mm): Via [SDA] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 GND)
+    Local override; error
+    @(57.4675 mm, 1.5875 mm): Track [DOUT1] on B.Cu, length 5.7150 mm
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(77.1525 mm, 33.3375 mm): Track [DOUT1] on F.Cu, length 19.0500 mm
+    @(87.9475 mm, 14.2875 mm): Track [SERVO1] on F.Cu, length 10.7950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(77.1525 mm, 14.2875 mm): Track [DOUT1] on F.Cu, length 3.8100 mm
+    @(87.9475 mm, 14.2875 mm): Track [SERVO1] on F.Cu, length 10.7950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(80.9625 mm, 14.2875 mm): Track [DOUT1] on F.Cu, length 13.3350 mm
+    @(87.9475 mm, 14.2875 mm): Track [SERVO1] on F.Cu, length 10.7950 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 DOUT1 和 SCK1)
+    Local override; error
+    @(57.4675 mm, 1.5875 mm): Via [DOUT1] on F.Cu - B.Cu
+    @(57.4675 mm, 1.5875 mm): Track [SCK1] on F.Cu, length 0.6350 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(24.4475 mm, 5.3975 mm): Via [TT_INB] on F.Cu - B.Cu
+    @(24.4475 mm, 4.7625 mm): Via [SDA] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(57.3650 mm, 70.2850 mm): Track [DOUT1] on F.Cu, length 3.0725 mm
+    @(54.8250 mm, 68.3800 mm): Track [IR1] on F.Cu, length 2.5400 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(48.5775 mm, 0.9525 mm): Track [SCK1] on In2.Cu, length 9.5250 mm
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(75.2475 mm, 1.5875 mm): Track [SCK1] on In2.Cu, length 10.7950 mm
+    @(64.4525 mm, 4.7625 mm): Track [CC2] on In2.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(47.3075 mm, 10.4775 mm): Track [SCK1] on In2.Cu, length 40.6400 mm
+    @(47.3075 mm, 13.6525 mm): Track [USB_DP] on In2.Cu, length 9.5250 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(46.6725 mm, 70.1675 mm): Track [SCK1] on In2.Cu, length 6.3500 mm
+    @(46.0375 mm, 70.1675 mm): Track [BUZZ] on In2.Cu, length 19.0500 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 GND)
+    Local override; error
+    @(46.0375 mm, 29.5275 mm): Track [HALL1] on B.Cu, length 23.4950 mm
+    @(46.1750 mm, 49.0050 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(64.4525 mm, 1.5875 mm): Track [SCK1] on In2.Cu, length 0.6350 mm
+    @(64.4525 mm, 4.7625 mm): Track [CC2] on In2.Cu, length 3.1750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 HALL1)
+    Local override; error
+    @(77.7875 mm, 33.9725 mm): Track [SCK1] on In2.Cu, length 20.3200 mm
+    @(77.7875 mm, 29.5275 mm): Via [HALL1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(53.0225 mm, 70.1675 mm): Track [SCK1] on In2.Cu, length 1.9050 mm
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(57.4675 mm, 10.4775 mm): Via [USB_DM] on F.Cu - B.Cu
+    @(57.4675 mm, 9.8425 mm): Via [USB_DP] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0975 mm)
+    Rule: 网络类 'Default'; error
+    @(46.6725 mm, 51.1175 mm): Track [SCK1] on In2.Cu, length 19.0500 mm
+    @(46.1750 mm, 56.4050 mm): Via [+5V] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 SERVO1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+    @(54.2925 mm, 72.0725 mm): Via [SERVO1] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(64.4525 mm, 0.9525 mm): Track [SCK1] on In2.Cu, length 5.0800 mm
+    @(23.8125 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 46.3550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(56.0950 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.1675 mm
+    @(54.8250 mm, 70.9200 mm): Track [IR1] on F.Cu, length 1.1525 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 DOUT1)
+    Local override; error
+    @(57.4675 mm, 0.9525 mm): Track [SCK1] on F.Cu, length 0.6350 mm
+    @(57.4675 mm, 1.5875 mm): Via [DOUT1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 BTN2)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Via [LC1_AP] on F.Cu - B.Cu
+    @(71.4375 mm, 9.8425 mm): Track [BTN2] on F.Cu, length 36.1950 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 BTN2)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Via [LC1_AP] on F.Cu - B.Cu
+    @(71.4375 mm, 46.0375 mm): Via [BTN2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 BTN2)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Via [LC1_AP] on F.Cu - B.Cu
+    @(71.4375 mm, 46.0375 mm): Via [BTN2] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.4375 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 0.9525 mm
+    @(71.9850 mm, 47.9425 mm): Track [LC1_AN] on F.Cu, length 0.5475 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 HALL1)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Track [LC1_AP] on F.Cu, length 43.8150 mm
+    @(71.4375 mm, 29.5275 mm): Via [HALL1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 GND)
+    Local override; error
+    @(88.9200 mm, 41.9100 mm): Track [LC1_AP] on F.Cu, length 1.5675 mm
+    @(91.4600 mm, 41.9100 mm): PTH pad 2 [GND] of J8
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 BTN2)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Via [LC1_AP] on F.Cu - B.Cu
+    @(71.4375 mm, 46.0375 mm): Via [BTN2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AP 和 GND)
+    Local override; error
+    @(90.4875 mm, 41.9100 mm): Track [LC1_AP] on F.Cu, length 1.5875 mm
+    @(91.4600 mm, 41.9100 mm): PTH pad 2 [GND] of J8
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(81.5975 mm, 50.4825 mm): Track [LC1_AN] on In2.Cu, length 6.9850 mm
+    @(81.5975 mm, 46.6725 mm): Track [SCK1] on In2.Cu, length 3.8100 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.9850 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 0.5475 mm
+    @(71.9850 mm, 46.9900 mm): Track [LC1_AN] on F.Cu, length 0.9525 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.9850 mm, 47.9425 mm): Track [LC1_AN] on F.Cu, length 0.5475 mm
+    @(74.5250 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 2.5400 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.4375 mm, 47.9425 mm): Track [LC1_AN] on F.Cu, length 1.9050 mm
+    @(71.4375 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 0.9525 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.9850 mm, 46.9900 mm): Track [LC1_AN] on F.Cu, length 0.9525 mm
+    @(74.5250 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AN 和 LC1_AP)
+    Local override; error
+    @(72.0725 mm, 47.9425 mm): Via [LC1_AN] on F.Cu - B.Cu
+    @(74.5250 mm, 48.2600 mm): Track [LC1_AP] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 RFID1_TX 和 RFID1_T)
+    Local override; error
+    @(94.8250 mm, 56.7750 mm): Track [RFID1_TX] on F.Cu, length 1.1625 mm
+    @(93.1750 mm, 56.7750 mm): Pad 1 [RFID1_T] of R3 on F.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 LC1_AN 和 SCK1)
+    Local override; error
+    @(81.5975 mm, 43.4975 mm): Via [LC1_AN] on F.Cu - B.Cu
+    @(81.5975 mm, 46.6725 mm): Track [SCK1] on In2.Cu, length 3.8100 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 RFID1_TX 和 RFID1_T)
+    Local override; error
+    @(93.6625 mm, 56.7750 mm): Track [RFID1_TX] on F.Cu, length 1.3275 mm
+    @(93.1750 mm, 56.7750 mm): Pad 1 [RFID1_T] of R3 on F.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0143 mm)
+    Rule: v2fab_jlc2layer; error
+    @(57.8000 mm, 72.0000 mm): Pad 2 [<no net>] of D2 on F.Cu
+    @(58.6350 mm, 73.3425 mm): Track [RFID1_TX] on F.Cu, length 2.6425 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 RFID1_TX 和 <无网络>)
+    Local override; error
+    @(58.6350 mm, 70.2850 mm): Track [RFID1_TX] on F.Cu, length 3.0575 mm
+    @(57.8000 mm, 72.0000 mm): Pad 2 [<no net>] of D2 on F.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 <无网络> 和 RFID1_T)
+    Local override; error
+    @(86.3800 mm, 53.9750 mm): PTH pad 4 [<no net>] of J6
+    @(88.9200 mm, 53.9750 mm): Track [RFID1_T] on F.Cu, length 1.6075 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 RFID1_T 和 <无网络>)
+    Local override; error
+    @(87.3125 mm, 53.9750 mm): Track [RFID1_T] on F.Cu, length 1.5875 mm
+    @(86.3800 mm, 53.9750 mm): PTH pad 4 [<no net>] of J6
+[shorting_items]: 短路了两个不同网络的项目 (网络 5V_RF1 和 GND)
+    Local override; error
+    @(93.0275 mm, 52.3875 mm): Track [5V_RF1] on In2.Cu, length 2.5400 mm
+    @(91.4600 mm, 52.7050 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 M1_D 和 M1_C)
+    Local override; error
+    @(83.8400 mm, 66.0400 mm): PTH pad 5 [M1_D] of J4
+    @(86.3800 mm, 66.0400 mm): Track [M1_C] on F.Cu, length 1.6075 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 M1_C 和 M1_D)
+    Local override; error
+    @(84.7725 mm, 66.0400 mm): Track [M1_C] on F.Cu, length 2.8575 mm
+    @(83.8400 mm, 66.0400 mm): PTH pad 5 [M1_D] of J4
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(70.8025 mm, 72.0725 mm): Track [ST1_IN4] on In2.Cu, length 62.2300 mm
+    @(70.8025 mm, 33.9725 mm): Track [SERVO1] on In2.Cu, length 40.0050 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(46.0375 mm, 57.4675 mm): Track [ST1_IN4] on In2.Cu, length 0.0000 mm
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(70.8025 mm, 6.0325 mm): Track [ST1_IN4] on In2.Cu, length 5.0800 mm
+    @(70.1675 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 51.4350 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0478 mm)
+    Rule: 网络类 'Default'; error
+    @(47.9425 mm, 4.1275 mm): Track [ST1_IN4] on In2.Cu, length 0.6350 mm
+    @(47.9250 mm, 5.2100 mm): Via [+5V] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.9425 mm, 49.8475 mm): Track [ST1_IN4] on B.Cu, length 1.9050 mm
+    @(46.0375 mm, 29.5275 mm): Track [HALL1] on B.Cu, length 23.4950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.0375 mm, 49.8475 mm): Track [ST1_IN4] on B.Cu, length 7.6200 mm
+    @(46.0375 mm, 53.0225 mm): Track [HALL1] on B.Cu, length 1.9050 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.9425 mm, 4.7625 mm): Track [ST1_IN4] on B.Cu, length 45.0850 mm
+    @(71.4375 mm, 29.5275 mm): Track [HALL1] on B.Cu, length 25.4000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Track [IR1] on F.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 IR1 和 SERVO1)
+    Local override; error
+    @(55.5625 mm, 72.0725 mm): Track [IR1] on B.Cu, length 2.5400 mm
+    @(54.2925 mm, 72.0725 mm): Via [SERVO1] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0228 mm)
+    Rule: v2fab_jlc2layer; error
+    @(47.9425 mm, 4.7625 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(44.1150 mm, 5.2100 mm): Track [+5V] on F.Cu, length 3.8100 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN4 和 +5V)
+    Local override; error
+    @(47.9425 mm, 4.7625 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(47.9250 mm, 5.2100 mm): Via [+5V] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 +3V3)
+    Local override; error
+    @(44.7675 mm, 65.0875 mm): Via [HALL1] on F.Cu - B.Cu
+    @(43.5000 mm, 64.9100 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.1228 mm)
+    Rule: v2fab_jlc2layer; error
+    @(53.0225 mm, 6.0325 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SERVO1 和 SCK1)
+    Local override; error
+    @(54.2925 mm, 72.0725 mm): Via [SERVO1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Track [SCK1] on F.Cu, length 1.9050 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.1228 mm)
+    Rule: v2fab_jlc2layer; error
+    @(53.0225 mm, 6.0325 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(48.5775 mm, 1.5875 mm): Track [ST1_IN4] on F.Cu, length 1.2700 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN4 和 +5V)
+    Local override; error
+    @(47.9425 mm, 4.7625 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(47.9250 mm, 5.2100 mm): Via [+5V] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 +3V3)
+    Local override; error
+    @(44.7675 mm, 65.0875 mm): Via [HALL1] on F.Cu - B.Cu
+    @(44.7700 mm, 64.9100 mm): Via [+3V3] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1228 mm)
+    Rule: 网络类 'Default'; error
+    @(53.0225 mm, 6.0325 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(46.0375 mm, 52.3875 mm): Track [ST1_IN3] on In2.Cu, length 2.5400 mm
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(65.7225 mm, 2.2225 mm): Track [ST1_IN3] on In2.Cu, length 1.2700 mm
+    @(64.4525 mm, 4.7625 mm): Track [CC2] on In2.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(48.5775 mm, 2.2225 mm): Track [ST1_IN4] on F.Cu, length 0.6350 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(64.4525 mm, 2.2225 mm): Track [ST1_IN3] on In2.Cu, length 4.4450 mm
+    @(64.4525 mm, 4.7625 mm): Track [CC2] on In2.Cu, length 3.1750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 +3V3)
+    Local override; error
+    @(44.7675 mm, 65.0875 mm): Via [HALL1] on F.Cu - B.Cu
+    @(44.7700 mm, 64.9100 mm): Via [+3V3] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(70.1675 mm, 70.1675 mm): Track [ST1_IN3] on In2.Cu, length 60.9600 mm
+    @(70.1675 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 51.4350 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1228 mm)
+    Rule: 网络类 'Default'; error
+    @(53.0225 mm, 6.0325 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN3 和 BTN1)
+    Local override; error
+    @(46.0375 mm, 52.3875 mm): Via [ST1_IN3] on F.Cu - B.Cu
+    @(46.0375 mm, 52.3875 mm): Track [BTN1] on F.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN3 和 BUZZ)
+    Local override; error
+    @(46.0375 mm, 54.9275 mm): Via [ST1_IN3] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN4 和 BUZZ)
+    Local override; error
+    @(46.0375 mm, 57.4675 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN3 和 ST1_IN4)
+    Local override; error
+    @(46.0375 mm, 52.3875 mm): Via [ST1_IN3] on F.Cu - B.Cu
+    @(46.0375 mm, 49.8475 mm): Track [ST1_IN4] on B.Cu, length 7.6200 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN4 和 BUZZ)
+    Local override; error
+    @(46.0375 mm, 57.4675 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.3075 mm, 1.5875 mm): Track [ST1_IN4] on F.Cu, length 2.5400 mm
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 56.9700 mm): Track [ST1_IN3] on F.Cu, length 2.0425 mm
+    @(49.2500 mm, 55.7000 mm): Track [ST1_IN2] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 HALL1 和 +3V3)
+    Local override; error
+    @(44.7675 mm, 65.0875 mm): Via [HALL1] on F.Cu - B.Cu
+    @(44.7700 mm, 64.9100 mm): Via [+3V3] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(48.5775 mm, 4.1275 mm): Track [ST1_IN3] on F.Cu, length 0.6350 mm
+    @(48.5775 mm, 1.5875 mm): Track [SDA] on F.Cu, length 2.5400 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(49.2125 mm, 3.4925 mm): Track [ST1_IN3] on F.Cu, length 1.2700 mm
+    @(48.5775 mm, 1.5875 mm): Track [SDA] on F.Cu, length 2.5400 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.3075 mm, 10.4775 mm): Track [ST1_IN3] on F.Cu, length 40.0050 mm
+    @(47.3075 mm, 50.4825 mm): Track [BTN1] on F.Cu, length 1.9050 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 54.9275 mm): Track [ST1_IN3] on F.Cu, length 0.6725 mm
+    @(46.7100 mm, 55.7000 mm): Track [ST1_IN2] on F.Cu, length 2.6775 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.0375 mm, 50.4825 mm): Track [ST1_IN3] on F.Cu, length 1.9050 mm
+    @(46.7100 mm, 51.7525 mm): Track [EN] on F.Cu, length 2.5775 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.3075 mm, 50.4825 mm): Track [ST1_IN3] on F.Cu, length 1.2700 mm
+    @(47.3075 mm, 50.4825 mm): Track [BTN1] on F.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(70.1675 mm, 67.6275 mm): Track [ST1_IN2] on In2.Cu, length 1.9050 mm
+    @(70.1675 mm, 70.1675 mm): Track [ST1_IN3] on In2.Cu, length 60.9600 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.0375 mm, 54.2925 mm): Track [ST1_IN2] on B.Cu, length 0.6350 mm
+    @(46.0375 mm, 49.8475 mm): Track [ST1_IN4] on B.Cu, length 7.6200 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN2 和 ENC_B)
+    Local override; error
+    @(46.0375 mm, 70.1675 mm): Track [ST1_IN2] on B.Cu, length 15.8750 mm
+    @(46.0375 mm, 62.5475 mm): Via [ENC_B] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCK1 和 IR1)
+    Local override; error
+    @(53.0225 mm, 72.0725 mm): Via [SCK1] on F.Cu - B.Cu
+    @(53.0225 mm, 72.0725 mm): Via [IR1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN2 和 HALL1)
+    Local override; error
+    @(45.4025 mm, 53.0225 mm): Via [ST1_IN2] on F.Cu - B.Cu
+    @(46.0375 mm, 53.0225 mm): Track [HALL1] on B.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN2 和 ST1_IN3)
+    Local override; error
+    @(70.1675 mm, 67.6275 mm): Via [ST1_IN2] on F.Cu - B.Cu
+    @(70.1675 mm, 70.1675 mm): Track [ST1_IN3] on In2.Cu, length 60.9600 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN3 和 BUZZ)
+    Local override; error
+    @(46.0375 mm, 52.3875 mm): Via [ST1_IN3] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN4 和 +5V)
+    Local override; error
+    @(47.9425 mm, 4.7625 mm): Via [ST1_IN4] on F.Cu - B.Cu
+    @(47.9250 mm, 5.2100 mm): Via [+5V] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.9850 mm, 67.6275 mm): Track [ST1_IN2] on F.Cu, length 1.1825 mm
+    @(71.9850 mm, 67.3100 mm): Track [ST1_IN1] on F.Cu, length 0.5475 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(71.9850 mm, 68.5800 mm): Track [ST1_IN2] on F.Cu, length 0.9525 mm
+    @(71.9850 mm, 67.3100 mm): Track [ST1_IN1] on F.Cu, length 0.5475 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 55.7000 mm): Track [ST1_IN2] on F.Cu, length 2.6775 mm
+    @(46.7100 mm, 56.9700 mm): Track [ST1_IN3] on F.Cu, length 2.0425 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(69.5325 mm, 68.2625 mm): Track [ST1_IN1] on F.Cu, length 10.1600 mm
+    @(70.8025 mm, 68.8975 mm): Track [WS_IN] on F.Cu, length 1.9050 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0675 mm)
+    Rule: v2fab_jlc2layer; error
+    @(74.5250 mm, 67.3100 mm): Track [ST1_IN1] on F.Cu, length 2.5400 mm
+    @(71.9850 mm, 67.6275 mm): Track [ST1_IN2] on F.Cu, length 1.1825 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(39.6875 mm, 66.3575 mm): Track [ST1_IN1] on F.Cu, length 13.3350 mm
+    @(39.6875 mm, 50.4825 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(39.6875 mm, 53.0225 mm): Track [ST1_IN1] on F.Cu, length 5.0800 mm
+    @(39.6875 mm, 50.4825 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(49.2500 mm, 54.4300 mm): Track [ST1_IN1] on F.Cu, length 2.5400 mm
+    @(46.7100 mm, 55.7000 mm): Track [ST1_IN2] on F.Cu, length 2.6775 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(64.4525 mm, 1.5875 mm): Track [CC2] on In2.Cu, length 3.1750 mm
+    @(75.2475 mm, 1.5875 mm): Track [SCK1] on In2.Cu, length 10.7950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 54.4300 mm): Track [ST1_IN1] on F.Cu, length 1.9425 mm
+    @(46.7100 mm, 55.7000 mm): Track [ST1_IN2] on F.Cu, length 2.6775 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(71.4375 mm, 67.3100 mm): Track [ST1_IN1] on F.Cu, length 0.9525 mm
+    @(71.9850 mm, 67.6275 mm): Track [ST1_IN2] on F.Cu, length 1.1825 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(60.0075 mm, 1.5875 mm): Track [CC2] on In2.Cu, length 1.2700 mm
+    @(59.7800 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.8325 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 0.6350 mm
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 ST1_IN4)
+    Local override; error
+    @(47.9425 mm, 7.3025 mm): Track [CC1] on In2.Cu, length 5.7150 mm
+    @(47.9425 mm, 4.7625 mm): Via [ST1_IN4] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0626 mm)
+    Rule: v2fab_jlc2layer; error
+    @(56.8325 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 ST1_IN4)
+    Local override; error
+    @(47.9425 mm, 7.3025 mm): Via [CC1] on F.Cu - B.Cu
+    @(47.9425 mm, 4.7625 mm): Track [ST1_IN4] on B.Cu, length 45.0850 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0626 mm)
+    Rule: v2fab_jlc2layer; error
+    @(56.8325 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 ST1_IN3 和 SCL)
+    Local override; error
+    @(70.1675 mm, 9.2075 mm): Via [ST1_IN3] on F.Cu - B.Cu
+    @(70.1675 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 51.4350 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(47.9425 mm, 13.0175 mm): Track [CC1] on F.Cu, length 5.7150 mm
+    @(49.2125 mm, 10.4775 mm): Track [ST1_IN3] on F.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0626 mm)
+    Rule: 网络类 'Default'; error
+    @(56.8325 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Track [CC1] on F.Cu, length 0.0000 mm
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(21.9075 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 24.1300 mm
+    @(21.9075 mm, 39.6875 mm): Track [TT_INB] on In2.Cu, length 25.4000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 BUZZ 和 ST1_IN2)
+    Local override; error
+    @(65.0875 mm, 70.1675 mm): Via [BUZZ] on F.Cu - B.Cu
+    @(66.3575 mm, 70.1675 mm): Track [ST1_IN2] on B.Cu, length 20.3200 mm
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0850 mm)
+    Rule: 网络类 'Default'; error
+    @(56.8325 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.8325 mm, 0.9525 mm): Via [SCK1] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 BUZZ 和 TT_INA)
+    Local override; error
+    @(21.9075 mm, 35.8775 mm): Via [BUZZ] on F.Cu - B.Cu
+    @(21.9075 mm, 37.7825 mm): Track [TT_INA] on F.Cu, length 23.4950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(23.1750 mm, 18.0975 mm): Track [BUZZ] on F.Cu, length 1.2675 mm
+    @(21.9075 mm, 37.7825 mm): Track [TT_INA] on F.Cu, length 23.4950 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(21.9075 mm, 18.0975 mm): Track [BUZZ] on F.Cu, length 17.7800 mm
+    @(21.9075 mm, 37.7825 mm): Track [TT_INA] on F.Cu, length 23.4950 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 BUZZ 和 ST1_IN2)
+    Local override; error
+    @(65.0875 mm, 70.1675 mm): Track [BUZZ] on F.Cu, length 1.9050 mm
+    @(66.3575 mm, 70.1675 mm): Via [ST1_IN2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 WS_IN 和 IR1)
+    Local override; error
+    @(70.8025 mm, 10.4775 mm): Track [WS_IN] on F.Cu, length 58.4200 mm
+    @(70.8025 mm, 32.7025 mm): Via [IR1] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(23.8125 mm, 7.3025 mm): Track [SCL] on In2.Cu, length 6.3500 mm
+    @(23.8125 mm, 5.3975 mm): Track [TT_INB] on In2.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCL 和 +3V3)
+    Local override; error
+    @(26.0000 mm, 8.5725 mm): Track [SCL] on In2.Cu, length 2.8225 mm
+    @(24.7300 mm, 8.5150 mm): Via [+3V3] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(23.8125 mm, 0.9525 mm): Track [SCL] on In2.Cu, length 46.3550 mm
+    @(80.9625 mm, 0.9525 mm): Track [DOUT1] on In2.Cu, length 15.2400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCL 和 +3V3)
+    Local override; error
+    @(26.0000 mm, 5.9750 mm): Track [SCL] on In2.Cu, length 2.5975 mm
+    @(26.0000 mm, 8.5150 mm): PTH pad 2 [+3V3] of J3
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCL 和 TT_INA)
+    Local override; error
+    @(23.1775 mm, 8.5725 mm): Via [SCL] on F.Cu - B.Cu
+    @(23.1775 mm, 14.2875 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(61.2775 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+    @(61.2500 mm, 3.3550 mm): Track [GND] on F.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC1 和 GND)
+    Local override; error
+    @(56.1975 mm, 1.5875 mm): Via [CC1] on F.Cu - B.Cu
+    @(56.2200 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(23.1775 mm, 13.0175 mm): Track [SCL] on F.Cu, length 4.4450 mm
+    @(23.1775 mm, 14.2875 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(26.3525 mm, 13.0175 mm): Track [SCL] on F.Cu, length 3.1750 mm
+    @(23.1775 mm, 14.2875 mm): Track [TT_INA] on F.Cu, length 8.8900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCL 和 TT_INB)
+    Local override; error
+    @(23.8125 mm, 7.3025 mm): Via [SCL] on F.Cu - B.Cu
+    @(23.8125 mm, 14.2875 mm): Track [TT_INB] on In2.Cu, length 8.8900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 GND)
+    Local override; error
+    @(68.2625 mm, 6.6675 mm): Track [SDA] on In2.Cu, length 43.8150 mm
+    @(68.0200 mm, 50.6200 mm): Via [GND] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(48.5775 mm, 4.1275 mm): Track [SDA] on In2.Cu, length 2.5400 mm
+    @(48.5775 mm, 0.9525 mm): Track [SCK1] on In2.Cu, length 9.5250 mm
+[tracks_crossing]: Tracks crossing
+    Rule: 网络类 'Default'; error
+    @(48.5775 mm, 6.6675 mm): Track [SDA] on In2.Cu, length 19.6850 mm
+    @(64.4525 mm, 6.6675 mm): Track [ST1_IN3] on In2.Cu, length 15.2400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 IR1)
+    Local override; error
+    @(68.2625 mm, 50.4825 mm): Via [SDA] on F.Cu - B.Cu
+    @(68.2625 mm, 32.7025 mm): Track [IR1] on B.Cu, length 41.2750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 TT_INB)
+    Local override; error
+    @(24.4475 mm, 3.4925 mm): Via [SDA] on F.Cu - B.Cu
+    @(24.4475 mm, 5.3975 mm): Track [TT_INB] on F.Cu, length 3.1750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 ENC_A)
+    Local override; error
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 24.1300 mm
+    @(46.0375 mm, 1.5875 mm): Via [ENC_A] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(33.3375 mm, 6.0325 mm): Track [SDA] on F.Cu, length 4.4450 mm
+    @(33.3375 mm, 1.5875 mm): Track [TT_INA] on F.Cu, length 6.3500 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 1.5875 mm): Track [SDA] on F.Cu, length 1.9050 mm
+    @(24.4475 mm, 5.3975 mm): Track [TT_INB] on F.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(34.6075 mm, 6.0325 mm): Track [SDA] on F.Cu, length 1.2700 mm
+    @(33.3375 mm, 1.5875 mm): Track [TT_INA] on F.Cu, length 6.3500 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(48.5775 mm, 1.5875 mm): Track [SDA] on F.Cu, length 2.5400 mm
+    @(48.5775 mm, 1.5875 mm): Track [ST1_IN4] on F.Cu, length 1.2700 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(24.4475 mm, 4.7625 mm): Track [SDA] on F.Cu, length 3.1750 mm
+    @(24.4475 mm, 5.3975 mm): Track [TT_INB] on F.Cu, length 3.1750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(74.6125 mm, 9.8425 mm): Track [BTN2] on F.Cu, length 3.1750 mm
+    @(72.7075 mm, 35.2425 mm): Track [WS_IN] on F.Cu, length 33.6550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 BTN2 和 LC1_AP)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Track [BTN2] on In2.Cu, length 5.0800 mm
+    @(71.4375 mm, 49.8475 mm): Via [LC1_AP] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(71.4375 mm, 9.8425 mm): Track [BTN2] on F.Cu, length 36.1950 mm
+    @(71.4375 mm, 46.0375 mm): Track [LC1_AP] on F.Cu, length 43.8150 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(69.2900 mm, 65.8600 mm): Track [BTN2] on F.Cu, length 0.4975 mm
+    @(69.2900 mm, 67.1300 mm): Track [BTN1] on F.Cu, length 1.4075 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 ST1_IN3)
+    Local override; error
+    @(48.5775 mm, 4.1275 mm): Via [SDA] on F.Cu - B.Cu
+    @(47.9425 mm, 4.1275 mm): Track [ST1_IN3] on F.Cu, length 0.6350 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(69.2900 mm, 66.3575 mm): Track [BTN2] on F.Cu, length 1.5125 mm
+    @(69.2900 mm, 67.1300 mm): Track [BTN1] on F.Cu, length 1.4075 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(66.7500 mm, 65.8600 mm): Track [BTN2] on F.Cu, length 2.5400 mm
+    @(69.2900 mm, 67.1300 mm): Track [BTN1] on F.Cu, length 1.4075 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 SCL 和 ST1_IN3)
+    Local override; error
+    @(70.1675 mm, 52.3875 mm): Via [SCL] on F.Cu - B.Cu
+    @(70.1675 mm, 70.1675 mm): Track [ST1_IN3] on In2.Cu, length 60.9600 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(70.8025 mm, 48.5775 mm): Track [BTN1] on F.Cu, length 17.1450 mm
+    @(70.8025 mm, 10.4775 mm): Track [WS_IN] on F.Cu, length 58.4200 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(30.7975 mm, 11.1125 mm): Track [BTN1] on F.Cu, length 1.9050 mm
+    @(28.8925 mm, 7.9375 mm): Track [TT_INA] on F.Cu, length 28.5750 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(28.8925 mm, 11.1125 mm): Track [BTN1] on F.Cu, length 25.4000 mm
+    @(28.8925 mm, 36.5125 mm): Track [TT_INA] on F.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 BTN2 和 LC1_AP)
+    Local override; error
+    @(71.4375 mm, 46.0375 mm): Via [BTN2] on F.Cu - B.Cu
+    @(71.4375 mm, 49.8475 mm): Track [LC1_AP] on In2.Cu, length 3.8100 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 51.7525 mm): Track [EN] on F.Cu, length 2.5775 mm
+    @(46.0375 mm, 52.3875 mm): Track [BTN1] on F.Cu, length 1.9050 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(46.7100 mm, 53.1600 mm): Track [EN] on F.Cu, length 1.4075 mm
+    @(46.7100 mm, 53.0225 mm): Track [ST1_IN2] on F.Cu, length 1.3075 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 BUZZ 和 TT_INB)
+    Local override; error
+    @(21.9075 mm, 35.8775 mm): Via [BUZZ] on F.Cu - B.Cu
+    @(21.9075 mm, 39.6875 mm): Track [TT_INB] on In2.Cu, length 25.4000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 EN 和 ST1_IN2)
+    Local override; error
+    @(49.2500 mm, 53.1600 mm): Track [EN] on F.Cu, length 2.5400 mm
+    @(46.7100 mm, 53.0225 mm): Track [ST1_IN2] on F.Cu, length 1.3075 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(29.5275 mm, 36.5125 mm): Track [BTN1] on F.Cu, length 3.1750 mm
+    @(28.8925 mm, 36.5125 mm): Track [TT_INA] on F.Cu, length 0.6350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 HALL1)
+    Local override; error
+    @(44.7700 mm, 64.9100 mm): Via [+3V3] on F.Cu - B.Cu
+    @(44.7675 mm, 65.0875 mm): Track [HALL1] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(60.0075 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+    @(62.3200 mm, 1.6000 mm): Track [GND] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(60.0075 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+    @(59.7800 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(60.0075 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+    @(59.7800 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 GND)
+    Local override; error
+    @(60.0075 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+    @(59.7800 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 SDA 和 SCK1)
+    Local override; error
+    @(48.5775 mm, 4.1275 mm): Via [SDA] on F.Cu - B.Cu
+    @(48.5775 mm, 0.9525 mm): Track [SCK1] on In2.Cu, length 9.5250 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 HALL1)
+    Local override; error
+    @(43.5000 mm, 64.9100 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+    @(44.7675 mm, 65.0875 mm): Track [HALL1] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 CC2 和 ST1_IN3)
+    Local override; error
+    @(64.4525 mm, 4.7625 mm): Via [CC2] on F.Cu - B.Cu
+    @(64.4525 mm, 2.2225 mm): Track [ST1_IN3] on In2.Cu, length 4.4450 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +5V 和 ST1_IN4)
+    Local override; error
+    @(47.9250 mm, 5.2100 mm): Via [+5V] on F.Cu - B.Cu
+    @(47.9425 mm, 4.7625 mm): Track [ST1_IN4] on B.Cu, length 45.0850 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.1350 mm)
+    Rule: v2fab_jlc2layer; error
+    @(46.1750 mm, 56.4050 mm): Via [+5V] on F.Cu - B.Cu
+    @(46.7100 mm, 56.9700 mm): Track [ST1_IN3] on F.Cu, length 2.0425 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +5V 和 BUZZ)
+    Local override; error
+    @(46.1750 mm, 56.4050 mm): Via [+5V] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 TIDX)
+    Local override; error
+    @(17.6250 mm, 20.9550 mm): Via [+3V3] on F.Cu - B.Cu
+    @(15.5575 mm, 20.6375 mm): Track [TIDX] on In2.Cu, length 4.4450 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 +3V3 和 EN)
+    Local override; error
+    @(40.0950 mm, 45.7200 mm): Via [+3V3] on F.Cu - B.Cu
+    @(40.3225 mm, 44.1325 mm): Track [EN] on In2.Cu, length 3.1750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 BUZZ)
+    Local override; error
+    @(46.1750 mm, 49.0050 mm): Via [GND] on F.Cu - B.Cu
+    @(46.0375 mm, 35.8775 mm): Track [BUZZ] on In2.Cu, length 34.2900 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0075 mm)
+    Rule: v2fab_jlc2layer; error
+    @(30.5700 mm, 38.1000 mm): Via [+5V] on F.Cu - B.Cu
+    @(30.1625 mm, 7.9375 mm): Track [ENC_B] on B.Cu, length 51.4350 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SERVO1)
+    Local override; error
+    @(55.5800 mm, 74.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(55.5625 mm, 73.9775 mm): Track [SERVO1] on In2.Cu, length 1.9050 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC1)
+    Local override; error
+    @(52.4100 mm, 1.6000 mm): Via [GND] on F.Cu - B.Cu
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC1)
+    Local override; error
+    @(53.6575 mm, 1.5875 mm): Via [GND] on F.Cu - B.Cu
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 ENC_B)
+    Local override; error
+    @(30.3950 mm, 14.1550 mm): Via [GND] on F.Cu - B.Cu
+    @(30.1625 mm, 7.9375 mm): Track [ENC_B] on B.Cu, length 51.4350 mm
+[tracks_crossing]: Tracks crossing
+    Rule: v2fab_jlc2layer; error
+    @(59.7500 mm, 3.3550 mm): Track [CC2] on F.Cu, length 1.7862 mm
+    @(62.3200 mm, 1.6000 mm): Track [GND] on F.Cu, length 2.5400 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC1)
+    Local override; error
+    @(54.7500 mm, 1.4500 mm): Via [GND] on F.Cu - B.Cu
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 DOUT1)
+    Local override; error
+    @(53.6575 mm, 1.5875 mm): Via [GND] on F.Cu - B.Cu
+    @(57.4675 mm, 1.5875 mm): Track [DOUT1] on B.Cu, length 5.7150 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 MTT_B)
+    Local override; error
+    @(35.2400 mm, 53.3400 mm): Via [GND] on F.Cu - B.Cu
+    @(35.2425 mm, 39.0525 mm): Track [MTT_B] on In2.Cu, length 17.1450 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC1)
+    Local override; error
+    @(53.6575 mm, 1.5875 mm): Via [GND] on F.Cu - B.Cu
+    @(47.9425 mm, 1.5875 mm): Track [CC1] on In2.Cu, length 8.2550 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 ST1_IN4)
+    Local override; error
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+    @(65.7225 mm, 6.0325 mm): Track [ST1_IN4] on B.Cu, length 12.7000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(61.2500 mm, 1.4500 mm): Via [GND] on F.Cu - B.Cu
+    @(61.2775 mm, 1.5875 mm): Track [CC2] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(61.2500 mm, 1.4500 mm): Via [GND] on F.Cu - B.Cu
+    @(61.2775 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SDA)
+    Local override; error
+    @(68.0950 mm, 12.0650 mm): Via [GND] on F.Cu - B.Cu
+    @(68.2625 mm, 6.6675 mm): Track [SDA] on In2.Cu, length 43.8150 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SDA)
+    Local override; error
+    @(68.0200 mm, 50.6200 mm): Via [GND] on F.Cu - B.Cu
+    @(68.2625 mm, 50.4825 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.0925 mm)
+    Rule: 网络类 'Default'; error
+    @(53.6800 mm, 6.1750 mm): Via [GND] on F.Cu - B.Cu
+    @(48.5775 mm, 6.6675 mm): Track [SDA] on In2.Cu, length 19.6850 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 IR1)
+    Local override; error
+    @(68.0200 mm, 50.6200 mm): Via [GND] on F.Cu - B.Cu
+    @(68.2625 mm, 32.7025 mm): Track [IR1] on B.Cu, length 41.2750 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 ENC_A)
+    Local override; error
+    @(34.4800 mm, 4.7450 mm): Via [GND] on F.Cu - B.Cu
+    @(34.6075 mm, 1.5875 mm): Track [ENC_A] on B.Cu, length 48.2600 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SDA)
+    Local override; error
+    @(68.0200 mm, 50.6200 mm): Via [GND] on F.Cu - B.Cu
+    @(68.2625 mm, 50.4825 mm): Via [SDA] on F.Cu - B.Cu
+[clearance]: 间距违规 (网络类 'Default' 间距 0.2000 mm; 实际 0.1075 mm)
+    Rule: 网络类 'Default'; error
+    @(34.4800 mm, 4.7450 mm): Via [GND] on F.Cu - B.Cu
+    @(33.9725 mm, 1.5875 mm): Track [TT_INB] on In2.Cu, length 7.6200 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(62.3200 mm, 1.6000 mm): Track [GND] on F.Cu, length 2.5400 mm
+    @(61.2775 mm, 1.5875 mm): Track [CC2] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(61.2500 mm, 1.4500 mm): Via [GND] on F.Cu - B.Cu
+    @(61.2775 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(61.2500 mm, 3.3550 mm): Track [GND] on F.Cu, length 1.9050 mm
+    @(61.2775 mm, 1.5875 mm): Track [CC2] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC2)
+    Local override; error
+    @(61.2500 mm, 1.4500 mm): Via [GND] on F.Cu - B.Cu
+    @(61.2775 mm, 1.5875 mm): Via [CC2] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 CC1)
+    Local override; error
+    @(53.6800 mm, 1.6000 mm): Track [GND] on F.Cu, length 2.5400 mm
+    @(56.1975 mm, 1.5875 mm): Track [CC1] on F.Cu, length 0.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SDA)
+    Local override; error
+    @(66.7500 mm, 50.6200 mm): Track [GND] on F.Cu, length 1.2700 mm
+    @(68.2625 mm, 50.4825 mm): Via [SDA] on F.Cu - B.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 <无网络>)
+    Local override; error
+    @(55.1000 mm, 57.6400 mm): Track [GND] on F.Cu, length 1.2700 mm
+    @(56.5000 mm, 58.3400 mm): Pad 41 [<no net>] of U1 on F.Cu
+[shorting_items]: 短路了两个不同网络的项目 (网络 GND 和 SDA)
+    Local override; error
+    @(68.0200 mm, 50.6200 mm): Via [GND] on F.Cu - B.Cu
+    @(69.2900 mm, 50.4825 mm): Track [SDA] on In2.Cu, length 1.0275 mm
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0000 mm)
+    Rule: v2fab_jlc2layer; error
+    @(55.5500 mm, 3.3550 mm): Pad A4 [<no net>] of J1 on F.Cu
+    @(55.5500 mm, 3.3550 mm): Pad B9 [<no net>] of J1 on F.Cu
+[clearance]: 间距违规 (规则 'v2fab_jlc2layer' 间距 0.1500 mm; 实际 0.0000 mm)
+    Rule: v2fab_jlc2layer; error
+    @(60.4500 mm, 3.3550 mm): Pad B4 [<no net>] of J1 on F.Cu
+    @(60.4500 mm, 3.3550 mm): Pad A9 [<no net>] of J1 on F.Cu
+
+** Found 6 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.7300 mm, 8.5150 mm): Via [+3V3] on F.Cu - B.Cu
+    @(17.6250 mm, 20.9550 mm): Via [+3V3] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.3000 mm, 29.2100 mm): Track [+3V3] on F.Cu, length 2.5400 mm
+    @(38.8250 mm, 45.7200 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.5000 mm, 64.9100 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+    @(49.2500 mm, 51.8900 mm): Track [+3V3] on F.Cu, length 1.9050 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.2500 mm, 51.8900 mm): Track [+3V3] on F.Cu, length 1.9050 mm
+    @(40.0950 mm, 45.7200 mm): Via [+3V3] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.4550 mm, 31.7500 mm): Via [+3V3] on F.Cu - B.Cu
+    @(74.0000 mm, 25.5400 mm): Track [+3V3] on F.Cu, length 1.2700 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.4750 mm, 39.3700 mm): Track [+3V3] on F.Cu, length 1.9050 mm
+    @(82.9550 mm, 36.1950 mm): Via [+3V3] on F.Cu - B.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Track has unconnected end
+    - Drilled hole too close to other hole
+    - Drilled holes co-located
+    - Courtyards overlap
+    - Footprint has no courtyard defined
+    - Solder mask aperture bridges items with different nets
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - PTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
