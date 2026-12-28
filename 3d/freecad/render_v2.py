@@ -1,19 +1,35 @@
 # -*- coding: utf-8 -*-
-"""CatFeeder-T 离线渲染（FreeCAD python + numpy z-buffer，无第三方依赖）。
-读 asm_stl/*.stl + manifest.json（机器坐标），输出 8 张 PNG：
-4 视角 + 爆炸图 + 转盘运动 3 帧（0/20/40，第 3 帧门开 44°）。"""
-import os
-import sys
+"""CatFeeder-T v2 high-contrast solid-shaded offline renderer (pure numpy, no extra deps).
+Reads asm_stl/*.stl + manifest.json in machine coordinates and outputs shaded PNGs
+with proper triangle rasterization, z-buffer, studio 3-point lighting, and edge contrast."""
 import json
+import os
 import struct
+import sys
 import zlib
 import numpy as np
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-STL_DIR = os.path.join(HERE, "asm_stl")
-OUT_DIR = os.path.join(HERE, "render")
-os.makedirs(OUT_DIR, exist_ok=True)
-W, H = 1600, 1100
+W, H = 1400, 960
+
+PALETTE = {
+    "base":         (132, 138, 148),
+    "float_plate":  (196, 114, 110),
+    "turntable":    (96,  178, 132),
+    "liner_tray":   (238, 240, 236),
+    "rotor":        (235, 158, 62),
+    "plate_bottom": (222, 184, 116),
+    "plate_top":    (222, 184, 116),
+    "chute_v2":     (116, 176, 228),
+    "service_deck": (166, 174, 188),
+    "hopper_v2":    (216, 224, 236),
+    "hopper_lid_v2":(192, 202, 218),
+    "dome_lower":   (214, 222, 232),
+    "dome_upper":   (234, 240, 247),
+    "gate_shutter": (232, 118, 108),
+    "gate_bracket": (122, 128, 140),
+    "pinion_n20":   (238, 212, 88),
+    "pcb_mount_v2": (136, 146, 162),
+}
 
 
 def read_stl(path):
@@ -27,113 +43,219 @@ def read_stl(path):
 def rot_z(v, deg):
     a = np.radians(deg)
     c, s = np.cos(a), np.sin(a)
-    r = np.array([[c, -s, 0], [s, c, 0], [0, 0, 1]])
+    r = np.array([[c, -s, 0.0], [s, c, 0.0], [0.0, 0.0, 1.0]])
     return v @ r.T
 
 
-def rot_x_local(v, pivot, deg):
-    """绕过 pivot 的竖直轴旋转（门摆动用，枢轴 az112 r181.5）。"""
+def rot_pivot_z(v, pivot, deg):
     a = np.radians(deg)
     c, s = np.cos(a), np.sin(a)
     w = v - pivot
-    x, y = w[:, 0], w[:, 1]
-    nx = c * x - s * y
-    ny = s * x + c * y
+    nx = c * w[:, 0] - s * w[:, 1]
+    ny = s * w[:, 0] + c * w[:, 1]
     out = w.copy()
     out[:, 0], out[:, 1] = nx, ny
     return out + pivot
 
 
-def load(rot_tt=0.0, gate_open=0.0, explode=False):
-    with open(os.path.join(HERE, "manifest.json"), encoding="utf-8") as f:
+def load_parts(src_dir, rot_tt=0.0, gate_open=0.0, explode=False, hide=()):
+    with open(os.path.join(src_dir, "manifest.json"), encoding="utf-8") as f:
         manifest = json.load(f)
-    EXP = {"hopper_lid_v2": 260, "hopper_v2": 150, "dome_upper": 105, "service_deck": 55,
-           "plate_top": 35, "rotor": 25, "plate_bottom": 15, "chute_v2": 40,
-           "dome_lower": 0, "gate_shutter": 70, "gate_bracket": 0,
-           "liner_tray": 65, "turntable": 45, "pinion_n20": 10, "float_plate": 0,
-           "pcb_mount_v2": 0, "base": 0}
+    exp_z = {
+        "hopper_lid_v2": 260, "hopper_v2": 165, "dome_upper": 115,
+        "service_deck": 62, "plate_top": 42, "rotor": 30, "plate_bottom": 18,
+        "chute_v2": 45, "dome_lower": 0, "gate_shutter": 65, "gate_bracket": 0,
+        "liner_tray": 68, "turntable": 42, "pinion_n20": 14, "float_plate": 0,
+        "pcb_mount_v2": 0, "base": 0,
+    }
+    hide_set = set(hide)
+    stl_dir = os.path.join(src_dir, "asm_stl")
     parts = []
     for it in manifest:
-        v = read_stl(os.path.join(STL_DIR, it["file"]))
-        if it["label"] in ("turntable", "liner_tray"):
+        lbl = it["label"]
+        if lbl in hide_set:
+            continue
+        v = read_stl(os.path.join(stl_dir, it["file"]))
+        if lbl in ("turntable", "liner_tray") and rot_tt:
             v = rot_z(v, rot_tt)
-        if it["label"] == "gate_shutter" and gate_open:
+        if lbl == "gate_shutter" and gate_open:
             piv = np.array([181.5 * np.cos(np.radians(112.0)),
                             181.5 * np.sin(np.radians(112.0)), 0.0])
-            v = rot_x_local(v.reshape(-1, 3), piv, -gate_open).reshape(v.shape)
+            v = rot_pivot_z(v.reshape(-1, 3), piv, -gate_open).reshape(v.shape)
         if explode:
-            v = v + np.array([0, 0, EXP.get(it["label"], 0)])
-        parts.append((v, np.array(it["rgb"], float)))
+            v = v + np.array([0.0, 0.0, float(exp_z.get(lbl, 0))])
+        rgb = np.array(PALETTE.get(lbl, it["rgb"]), dtype=np.float64)
+        parts.append((lbl, v, rgb))
     return parts
 
 
-def render_rgb(parts, eye_dir, fname, target=(0, 0, 100)):
-    d = np.array(eye_dir, float)
-    d /= np.linalg.norm(d)
-    f = -d
-    up = np.array([0.0, 0.0, 1.0])
-    r = np.cross(f, up)
-    r /= np.linalg.norm(r)
-    u = np.cross(r, f)
-    tgt = np.array(target, float)
-    allv = np.vstack([v.reshape(-1, 3) for v, _ in parts]) - tgt
-    xc, yc = allv @ r, allv @ u
-    S = 0.94 * min(W / max(xc.max() - xc.min(), 1e-9), H / max(yc.max() - yc.min(), 1e-9))
-    zbuf = np.full((H, W), np.inf)
-    img = np.zeros((H, W, 3))
-    grad = np.linspace(252.0, 238.0, H)
-    img[:, :, 0] = grad[:, None]
-    img[:, :, 1] = grad[:, None]
-    img[:, :, 2] = grad[:, None]
-    L = np.array([0.45, -0.35, 0.82])
-    L /= np.linalg.norm(L)
-    for v, rgb in parts:
-        tris = (v - tgt) @ np.column_stack([r, u, f])
-        p0, p1, p2 = tris[:, 0], tris[:, 1], tris[:, 2]
-        nor = np.cross(p1 - p0, p2 - p0)
-        ln = np.linalg.norm(nor, axis=1)
-        ok = ln > 1e-12
-        shade = np.zeros((len(ln), 3))
-        sh1 = np.zeros(len(ln))
-        sh1[ok] = np.abs(nor[ok] @ L) / ln[ok]
-        px = ((p0[:, 0] + p1[:, 0] + p2[:, 0]) / 3 - xc.mean()) * S + W / 2
-        py = ((p0[:, 1] + p1[:, 1] + p2[:, 1]) / 3 - yc.mean()) * S + H / 2
-        pz = (p0[:, 2] + p1[:, 2] + p2[:, 2]) / 3
-        ix = np.clip(px.astype(int), 0, W - 1)
-        iy = np.clip(H - 1 - py.astype(int), 0, H - 1)
-        order = np.argsort(-pz)
-        col = np.array(rgb) * (0.45 + 0.6 * sh1[:, None])
-        for k in order:
-            if pz[k] < zbuf[iy[k], ix[k]]:
-                zbuf[iy[k], ix[k]] = pz[k]
-                img[iy[k], ix[k]] = col[k]
-    buf = (np.clip(img, 0, 255)).astype(np.uint8)
-    raw = b"".join(b"\x00" + buf[y].tobytes() for y in range(H))
+def write_png(path, img_u8):
+    h, w, _ = img_u8.shape
+    raw = b"".join(b"\x00" + img_u8[y].tobytes() for y in range(h))
+
     def chunk(tag, data):
         c = struct.pack(">I", len(data)) + tag + data
         return c + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
-    png = (b"\x89PNG\r\n\x1a\n"
-           + chunk(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 2, 0, 0, 0))
-           + chunk(b"IDAT", zlib.compress(raw, 6))
-           + chunk(b"IEND", b""))
-    with open(os.path.join(OUT_DIR, fname), "wb") as fp:
+
+    png = (
+        b"\x89PNG\r\n\x1a\n"
+        + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
+        + chunk(b"IDAT", zlib.compress(raw, 6))
+        + chunk(b"IEND", b"")
+    )
+    with open(path, "wb") as fp:
         fp.write(png)
-    print("WROTE", fname, os.path.getsize(os.path.join(OUT_DIR, fname)))
+
+
+def render_shaded(parts, eye_dir, out_path, target=(0.0, 0.0, 105.0)):
+    d = np.array(eye_dir, dtype=np.float64)
+    d /= np.linalg.norm(d)
+    f = -d  # camera look direction
+    up = np.array([0.0, 0.0, 1.0])
+    if abs(np.dot(f, up)) > 0.999:
+        up = np.array([0.0, 1.0, 0.0])
+    r = np.cross(f, up)
+    r /= np.linalg.norm(r)
+    u = np.cross(r, f)
+    tgt = np.array(target, dtype=np.float64)
+    basis = np.column_stack([r, u, f])
+
+    allv = np.vstack([v.reshape(-1, 3) for _, v, _ in parts]) - tgt
+    xc = allv @ r
+    yc = allv @ u
+    cx = 0.5 * (xc.min() + xc.max())
+    cy = 0.5 * (yc.min() + yc.max())
+    span_x = max(xc.max() - xc.min(), 1e-6)
+    span_y = max(yc.max() - yc.min(), 1e-6)
+    scale = 0.88 * min(W / span_x, H / span_y)
+
+    # Studio gradient background
+    img = np.zeros((H, W, 3), dtype=np.float32)
+    t = np.linspace(0.0, 1.0, H, dtype=np.float32)[:, None]
+    img[:, :, 0] = 247.0 - 15.0 * t
+    img[:, :, 1] = 249.0 - 14.0 * t
+    img[:, :, 2] = 252.0 - 11.0 * t
+    zbuf = np.full((H, W), np.inf, dtype=np.float32)
+    pid_buf = np.full((H, W), -1, dtype=np.int16)
+
+    # Lights in camera space: key (upper-right-front), fill (left), rim (top)
+    L_key = np.array([0.52, 0.58, -0.63], dtype=np.float64)
+    L_key /= np.linalg.norm(L_key)
+    L_fill = np.array([-0.68, 0.25, -0.69], dtype=np.float64)
+    L_fill /= np.linalg.norm(L_fill)
+    V_dir = np.array([0.0, 0.0, -1.0], dtype=np.float64)
+    H_vec = L_key + V_dir
+    H_vec /= np.linalg.norm(H_vec)
+
+    for pid, (lbl, v, rgb) in enumerate(parts):
+        tris = (v - tgt) @ basis
+        p0, p1, p2 = tris[:, 0], tris[:, 1], tris[:, 2]
+        nor = np.cross(p1 - p0, p2 - p0)
+        ln = np.linalg.norm(nor, axis=1)
+        valid = ln > 1e-9
+        if not np.any(valid):
+            continue
+        p0, p1, p2 = p0[valid], p1[valid], p2[valid]
+        nor = nor[valid] / ln[valid, None]
+
+        # Flip normals facing away from camera (two-sided lighting for thin shells)
+        flip = nor[:, 2] > 0
+        nor[flip] = -nor[flip]
+
+        ndot_k = np.maximum(0.0, -(nor @ L_key))
+        ndot_f = np.maximum(0.0, -(nor @ L_fill))
+        ndot_h = np.maximum(0.0, -(nor @ H_vec))
+        spec = (ndot_h ** 28) * 34.0
+        # Hemisphere ambient + key + fill
+        hemi = 0.30 + 0.08 * (0.5 * (nor[:, 1] + 1.0))
+        shade = hemi + 0.56 * ndot_k + 0.20 * ndot_f
+        cols = np.clip(rgb[None, :] * shade[:, None] + spec[:, None], 0.0, 255.0).astype(np.float32)
+
+        # Project to pixel coords
+        sx0 = (p0[:, 0] - cx) * scale + W * 0.5
+        sy0 = H * 0.5 - (p0[:, 1] - cy) * scale
+        sz0 = p0[:, 2]
+        sx1 = (p1[:, 0] - cx) * scale + W * 0.5
+        sy1 = H * 0.5 - (p1[:, 1] - cy) * scale
+        sz1 = p1[:, 2]
+        sx2 = (p2[:, 0] - cx) * scale + W * 0.5
+        sy2 = H * 0.5 - (p2[:, 1] - cy) * scale
+        sz2 = p2[:, 2]
+
+        area = (sx1 - sx0) * (sy2 - sy0) - (sx2 - sx0) * (sy1 - sy0)
+        keep = np.abs(area) > 0.05
+        if not np.any(keep):
+            continue
+        sx0, sy0, sz0 = sx0[keep], sy0[keep], sz0[keep]
+        sx1, sy1, sz1 = sx1[keep], sy1[keep], sz1[keep]
+        sx2, sy2, sz2 = sx2[keep], sy2[keep], sz2[keep]
+        area = area[keep]
+        cols = cols[keep]
+
+        # Bounding boxes
+        x_min = np.maximum(0, np.floor(np.minimum(np.minimum(sx0, sx1), sx2)).astype(np.int32))
+        x_max = np.minimum(W - 1, np.ceil(np.maximum(np.maximum(sx0, sx1), sx2)).astype(np.int32))
+        y_min = np.maximum(0, np.floor(np.minimum(np.minimum(sy0, sy1), sy2)).astype(np.int32))
+        y_max = np.minimum(H - 1, np.ceil(np.maximum(np.maximum(sy0, sy1), sy2)).astype(np.int32))
+
+        inv_a = 1.0 / area
+        for i in range(len(area)):
+            x0, x1 = x_min[i], x_max[i]
+            y0, y1 = y_min[i], y_max[i]
+            if x0 > x1 or y0 > y1:
+                continue
+            xs = np.arange(x0, x1 + 1, dtype=np.float64)[None, :] + 0.5
+            ys = np.arange(y0, y1 + 1, dtype=np.float64)[:, None] + 0.5
+            ax, ay = sx0[i], sy0[i]
+            bx, by = sx1[i], sy1[i]
+            cxp, cyp = sx2[i], sy2[i]
+            w0 = ((bx - xs) * (cyp - ys) - (cxp - xs) * (by - ys)) * inv_a[i]
+            w1 = ((cxp - xs) * (ay - ys) - (ax - xs) * (cyp - ys)) * inv_a[i]
+            w2 = 1.0 - w0 - w1
+            inside = (w0 >= -1e-4) & (w1 >= -1e-4) & (w2 >= -1e-4)
+            if not np.any(inside):
+                continue
+            z = (w0 * sz0[i] + w1 * sz1[i] + w2 * sz2[i]).astype(np.float32)
+            sub_z = zbuf[y0:y1 + 1, x0:x1 + 1]
+            hit = inside & (z < sub_z)
+            if np.any(hit):
+                sub_z[hit] = z[hit]
+                sub_img = img[y0:y1 + 1, x0:x1 + 1]
+                sub_img[hit] = cols[i]
+                pid_buf[y0:y1 + 1, x0:x1 + 1][hit] = pid
+
+    # Crisp subtle silhouette & part-boundary darkening
+    edge = np.zeros((H, W), dtype=bool)
+    edge[:-1, :] |= (pid_buf[:-1, :] != pid_buf[1:, :]) & ((pid_buf[:-1, :] >= 0) | (pid_buf[1:, :] >= 0))
+    edge[:, :-1] |= (pid_buf[:, :-1] != pid_buf[:, 1:]) & ((pid_buf[:, :-1] >= 0) | (pid_buf[:, 1:] >= 0))
+    # Depth discontinuity edges within same part
+    zf = np.where(np.isfinite(zbuf), zbuf, 0.0)
+    valid_p = pid_buf >= 0
+    dz_y = np.abs(zf[:-1, :] - zf[1:, :]) > 8.0
+    dz_x = np.abs(zf[:, :-1] - zf[:, 1:]) > 8.0
+    edge[:-1, :] |= dz_y & valid_p[:-1, :] & valid_p[1:, :]
+    edge[:, :-1] |= dz_x & valid_p[:, :-1] & valid_p[:, 1:]
+    img[edge] *= 0.62
+
+    write_png(out_path, np.clip(img, 0, 255).astype(np.uint8))
+    print("RENDERED", os.path.basename(out_path), os.path.getsize(out_path))
 
 
 def main():
+    src_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
+    out_dir = sys.argv[2] if len(sys.argv) > 2 else os.path.join(src_dir, "render")
+    os.makedirs(out_dir, exist_ok=True)
     jobs = [
-        ("front",        (0, 1, 0.25),        dict(), "machine_front.png"),
-        ("iso_fr",       (0.7, 0.9, 0.55),    dict(), "machine_iso_front_right.png"),
-        ("iso_fl",       (-0.7, 0.9, 0.55),   dict(), "machine_iso_front_left.png"),
-        ("top",          (0.001, 0.001, 1.0), dict(), "machine_top.png"),
-        ("exploded",     (0.75, 0.85, 0.6),   dict(explode=True), "machine_exploded_iso.png"),
-        ("motion_0",     (0.7, 0.9, 0.55),    dict(rot_tt=0), "turntable_motion_0.png"),
-        ("motion_20",    (0.7, 0.9, 0.55),    dict(rot_tt=20), "turntable_motion_20.png"),
-        ("motion_40",    (0.7, 0.9, 0.55),    dict(rot_tt=40, gate_open=44), "turntable_motion_40_gateopen.png"),
+        ("machine_iso_front_right.png",       (0.72, 0.90, 0.55), dict()),
+        ("machine_exploded_iso.png",          (0.76, 0.86, 0.58), dict(explode=True), (0.0, 0.0, 185.0)),
+        ("machine_top.png",                   (0.01, 0.05, 1.00), dict(hide=("dome_upper", "hopper_lid_v2", "hopper_v2", "service_deck", "plate_top", "rotor", "plate_bottom", "chute_v2")), (0.0, 0.0, 50.0)),
+        ("turntable_motion_40_gateopen.png",  (0.72, 0.90, 0.55), dict(rot_tt=40, gate_open=44)),
     ]
-    for name, eye, kw, fname in jobs:
-        render_rgb(load(**kw), eye, fname)
+    for item in jobs:
+        fname, eye, kw = item[0], item[1], item[2]
+        tgt = item[3] if len(item) > 3 else (0.0, 0.0, 105.0)
+        render_shaded(load_parts(src_dir, **kw), eye, os.path.join(out_dir, fname), target=tgt)
 
 
-main()
+if __name__ == "__main__":
+    main()
