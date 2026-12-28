@@ -81,7 +81,8 @@ def load_parts(src_dir, rot_tt=0.0, gate_open=0.0, explode=False, hide=()):
         if lbl == "gate_shutter" and gate_open:
             piv = np.array([181.5 * np.cos(np.radians(112.0)),
                             181.5 * np.sin(np.radians(112.0)), 0.0])
-            v = rot_pivot_z(v.reshape(-1, 3), piv, -gate_open).reshape(v.shape)
+            # 正向外摆：门板离开罩壁。旧脚本用负角，会把门扫进罩内。
+            v = rot_pivot_z(v.reshape(-1, 3), piv, gate_open).reshape(v.shape)
         if explode:
             v = v + np.array([0.0, 0.0, float(exp_z.get(lbl, 0))])
         rgb = np.array(PALETTE.get(lbl, it["rgb"]), dtype=np.float64)
@@ -249,7 +250,8 @@ def main():
         ("machine_iso_front_right.png",       (0.72, 0.90, 0.55), dict()),
         ("machine_exploded_iso.png",          (0.76, 0.86, 0.58), dict(explode=True), (0.0, 0.0, 185.0)),
         ("machine_top.png",                   (0.01, 0.05, 1.00), dict(hide=("dome_upper", "hopper_lid_v2", "hopper_v2", "service_deck", "plate_top", "rotor", "plate_bottom", "chute_v2")), (0.0, 0.0, 50.0)),
-        ("turntable_motion_40_gateopen.png",  (0.72, 0.90, 0.55), dict(rot_tt=40, gate_open=44)),
+        ("turntable_motion_40_gateopen.png",  (0.72, 0.90, 0.55), dict(rot_tt=40, gate_open=42)),
+        ("machine_gate_closed.png",           (0.15, 0.98, 0.22), dict(), (0.0, 80.0, 100.0)),
     ]
     for item in jobs:
         fname, eye, kw = item[0], item[1], item[2]

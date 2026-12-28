@@ -7,6 +7,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)  # 3d/
 sys.path.insert(0, HERE)
 
 import FreeCAD as App
@@ -18,16 +19,18 @@ PARTS = ["part_base", "part_float_plate", "part_turntable", "part_liner_tray",
          "part_rotor", "part_rotor_plate", "part_chute_v2", "part_service_deck",
          "part_hopper_v2", "part_dome", "part_feeder_gate", "part_pcb_mount_v2"]
 
-FC_DIR = os.path.join(HERE, "freecad")
-STEP_DIR = os.path.join(HERE, "step")
-STL_DIR = os.path.join(HERE, "stl")
+FC_DIR = HERE
+STEP_DIR = os.path.join(ROOT, "step")
+STL_DIR = os.path.join(ROOT, "stl")
 for d in (FC_DIR, STEP_DIR, STL_DIR):
     os.makedirs(d, exist_ok=True)
 
 
 def export_stl(shape, path):
     s = shape.copy()
-    s.translate(App.Vector(0, 0, -s.BoundBox.ZMin))   # 落床（print 姿势=机器姿势）
+    # BoundBox 在布尔后可能过期；用顶点落地，避免斜槽悬空
+    zmin = min(v.Z for v in s.Vertexes) if s.Vertexes else s.BoundBox.ZMin
+    s.translate(App.Vector(0, 0, -zmin))
     pts, facets = s.tessellate(0.15)
     m = Mesh.Mesh([(pts[a], pts[b], pts[c]) for a, b, c in facets])
     m.write(path)

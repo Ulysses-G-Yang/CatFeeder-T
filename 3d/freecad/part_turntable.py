@@ -35,4 +35,8 @@ def build():
         cx, cy = polar(P.TIDX_MAG_R, P.AZ_EAT + 60.0 * k)
         body = body.cut(cyl(2.1, 2.2, cx, cy, z0))
 
+    # ---- 减重：杯间底板留 3 mm 底皮，不碰齿圈、轴承座和杯底 ----
+    for k in range(P.N_SLOT):
+        a_mid = P.AZ_EAT + 60.0 * k + 30.0
+        body = body.cut(sector_solid(50.0, 102.0, a_mid - 5.0, a_mid + 5.0, z0 + 3.0, 5.0))
     return [("turntable", body)]

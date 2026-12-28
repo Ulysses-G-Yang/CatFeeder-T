@@ -9,21 +9,20 @@ def build():
     z0 = P.TT_TOP                                       # 83.5（板贴盘面，杯悬于盲腔内 0.5）
     # ---- 平板 ----
     plate = cyl(P.LR_PLATE_R, P.LR_T, 0, 0, z0)
-    # ---- 6×杯（外 Ø62，壁 1.2，底 1.6） ----
+    # ---- 6×杯（外 Ø62，壁 1.2）：杯壁伸进平板厚度，与板熔成一体 ----
     cups = []
     for k in range(P.N_SLOT):
         cx, cy = polar(P.SLOT_R, P.AZ_EAT + 60.0 * k)
         od = P.LR_CUP_OD / 2.0
-        cups.append(cyl(od, P.LR_CUP_DEPTH, cx, cy, z0 - P.LR_CUP_DEPTH))
-        cups.append(cyl(od + 2.0, 2.0, cx, cy, z0))     # 杯口翻边 Ø66 压板面
+        cups.append(cyl(od, P.LR_CUP_DEPTH + P.LR_T, cx, cy, z0 - P.LR_CUP_DEPTH))
+        cups.append(cyl(od + 2.0, P.LR_T, cx, cy, z0))     # 杯口翻边 Ø66 压在板面上
     body = fuse_many([plate] + cups)
-    # ---- 杯内腔 + 板面孔 + 中心让位 ----
+    # ---- 杯内腔（只切内径，不再用大于杯外径的板孔把杯和板切断）+ 中心让位 ----
     tools = [cyl(P.LR_HOLE_C / 2.0, P.LR_T + 2, 0, 0, z0 - 1)]
     for k in range(P.N_SLOT):
         cx, cy = polar(P.SLOT_R, P.AZ_EAT + 60.0 * k)
-        tools.append(cyl(P.LR_CUP_OD / 2.0 - 1.2, P.LR_CUP_DEPTH + 2,
-                         cx, cy, z0 - P.LR_CUP_DEPTH - 1))
-        tools.append(cyl(P.LR_CUP_OD / 2.0 + 1.0, P.LR_T + 2, cx, cy, z0 - 1))  # 板面孔 Ø64
+        tools.append(cyl(P.LR_CUP_OD / 2.0 - 1.2, P.LR_CUP_DEPTH + P.LR_T + 2.0,
+                         cx, cy, z0 - P.LR_CUP_DEPTH - 1.0))
     body = cut_many(body, tools)
     # ---- 3 提取耳 ----
     tabs = []

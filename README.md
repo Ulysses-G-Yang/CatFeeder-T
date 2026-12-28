@@ -16,7 +16,9 @@ The whole machine is designed around an ESP32-S3.
 
 ![CatFeeder-T v2 top cutaway view showing the 6-slot turntable](3d/render_v2/machine_top.png)
 
-![CatFeeder-T v2 turntable rotated 40° with gate open 44°](3d/render_v2/turntable_motion_40_gateopen.png)
+![CatFeeder-T v2 feeding gate closed](3d/render_v2/machine_gate_closed.png)
+
+![CatFeeder-T v2 turntable rotated 40° with the single gate swung open 42°](3d/render_v2/turntable_motion_40_gateopen.png)
 
 *Solid-shaded renders of the v2 FreeCAD assembly (`3d/render_v2/`). No physical unit has been built yet — looking for makers to print, flash, and test!*
 
@@ -44,7 +46,7 @@ flowchart LR
 
 ### Expected performance & 4 physical validation gates
 
-The CAD geometry (17 PETG parts, **0 unadjudicated interferences** across static pairs and 6 rotation phases), 22/22 pin netlist check, and precompiled ESP32-S3 firmware state machine are all closed-loop on paper, **but no physical unit has been built yet**. Real-world performance depends on four bench/cat tests we want makers to validate:
+The CAD geometry (17 PETG parts, **0 unadjudicated interferences** across static pairs, a 6-phase turntable sweep, and the gate closed/open poses), 22/22 pin netlist check, and precompiled ESP32-S3 firmware state machine are all closed-loop on paper, **but no physical unit has been built yet**. Full-size `base` / dome prints need a bed of at least 360 mm; a 256 mm split is not in this design. Real-world performance depends on four bench/cat tests we want makers to validate:
 
 1. **3D-printed 96T/16T gear mesh:** smoothness, backlash (target <= 1 deg), and motor stall margin on PETG prints.
 2. **125 kHz RFID read range through the dome wall:** reliable collar-tag detection distance without false triggers from a neighboring cat.
@@ -136,7 +138,7 @@ flowchart LR
 
 ### 预期效果与 4 项待实测边界
 
-目前 17 个参数化 3D 零件（静态与 6 相位旋转扫描 **0 处未裁决干涉**）、22/22 引脚一致性及预编译固件状态机在工程设计层面均已闭环，但**尚未进行实物装机测试**。最终能否稳定达到预期效果，重点取决于以下 4 项实测验证：
+目前 17 个参数化 3D 零件（静态、6 相位旋转扫描，以及进食门关/开两个姿态 **0 处未裁决干涉**）、22/22 引脚一致性及预编译固件状态机在工程设计层面均已闭环，但**尚未进行实物装机测试**。整机尺寸的基座和罩壳需要至少 360 mm 打印床；256 mm 分件方案不在本设计里。最终能否稳定达到预期效果，重点取决于以下 4 项实测验证：
 
 1. **3D 打印 96T/16T 齿轮啮合**：PETG 打印件的实际顺滑度、回程间隙（目标 <= 1°）与电机堵转裕量。
 2. **125 kHz 天线隔罩壁读取距离**：项圈标签在真实佩戴姿态下能否稳定触发，且不易误读旁边围观的猫。

@@ -1,12 +1,11 @@
 # CatFeeder-T 装配检查报告（docs/assembly_check_v2.md）
 
-> 生成方式：`freecadcmd assembly_v2.py`（2026-11-20 实跑，退出码 0）。
+> 生成方式：`freecadcmd assembly_v2.py`（2026-12-28 重跑，退出码 0）。
 > 方法：全部 17 打印体置于机器工程位（转子组旋转 210°，料仓盖置 z244，小齿轮置
-> N20 轴）+ 7 个 COTS 幽灵件（轴承/载荷/主轴/N20/SG90/RFID/PCB）包络参考。
-> 判据：bbox 预筛 → `distToShape` 距离场（>1 µm 判无干涉）→ 零距离时 `common()`
-> 交叠体积。旋转包络：转盘+内衬 6 相位 ×30°（6 重对称全覆盖 360°）。
-> **结论：UNADJUDICATED = 0**（136 静态对 + 6×12 扫描对 + 7×17 幽灵对，唯一
-> 接触为白名单裁决项）。
+> N20 轴）+ 7 个 COTS 幽灵件包络。判据：bbox 预筛 → `distToShape`（>1 µm 判无干涉）
+> → 零距离时 `common()` 交叠体积。另加转盘+内衬 6 相位 ×30°，以及进食门绕枢轴
+> 外摆 0° / 42°。
+> **结论：UNADJUDICATED = 0**。唯一设计接触是 96T×16T 齿轮啮合。尚未实物打印。
 
 ## 1. 设计接触（白名单裁决，非干涉）
 
@@ -35,9 +34,9 @@
 | G-08 | hopper_v2 桶顶 r70.4 ↔ 罩内壁（z244） | ≥9 mm | 桶-罩 |
 | G-09 | float_plate(Ø110) ↔ PCB 舱北墙（高 12） | 垂向 8 mm（z16 vs z24） | 浮动板-舱墙（墙降高避让） |
 | G-10 | 浮动组 ↔ 基座（除载荷传感器外） | 无接触（悬置证实） | 称重路径唯一性 |
-| G-11 | gate_shutter 弧板 ↔ dome 外壁 | 径向 1.0 mm（r176 vs 裙 r175） | 门贴壁滑摆 |
-| G-12 | 进食口（az75.4..104.6）↔ 门弧关位（az66..108） | 每侧 ≥3.4° 覆盖余量 | 关位全盖 |
-| G-13 | 门驱动柱颈槽 ↔ SG90 C 口 | 30 g 脱离力设计（实测项 T4） | 一推即脱 |
+| G-11 | gate_shutter 弧板 ↔ dome 外壁 | 关位径向 1.0 mm（r177.5 vs 裙 r175）；外摆 10/20/42° 交叠体积 0 | 绕枢轴外摆，不再贴壁滑移 |
+| G-12 | 进食口 ↔ 门弧关位（az66..108） | 关位盖住拱口；42° 外摆后口打开 | 单块门板 |
+| G-13 | 驱动柱颈槽 ↔ SG90 长臂 C 口 | 轴在 r152/az102，关位臂长约 30–33 mm，行程变化约 2.6 mm | 30 g 脱离仍是待实测项 |
 | G-14 | 转盘-罩底缘 | 垂向 ≥29 mm（盘顶 83.5 vs 裙底 52） | SAFETY 增补项 |
 | G-15 | 主轴/轴承 ↔ 转盘中心岛 | Ø22 座 + Ø18 让位（配合） | 2×608ZZ |
 
@@ -62,13 +61,13 @@
 ## 6. 复现命令与证据
 
 ```
-$ cd C:/Users/Public/cfv2   （脚本自 3d/freecad/ 拷入，ASCII 路径）
-$ freecadcmd assembly_v2.py
-  RESULT-BELOW
-  CONTACT-OK pinion_n20 x turntable 459.1 mm^3 96T 内齿 x 16T 小齿轮啮合区…
-  SWEEP-OK +0..+150 deg turntable x pinion_n20 459.1 mm^3（6 相位）
+$ freecadcmd 3d/freecad/assembly_v2.py
+  CONTACT-OK pinion_n20 x turntable 459.1 mm^3
+  SWEEP-OK +0..+150 deg turntable x pinion_n20 459.1 mm^3
+  gate +0 / +42 x 其余打印件 -> 0
   UNADJUDICATED = 0
-  ASSEMBLY SAVED
   EXIT=0
-产物：3d/assembly/catfeeder_assembly_v2.FCStd(748KB) / .step(4.37MB)
 ```
+
+2026-12-28 网格复核：17 个 STL 均为 1 个连通壳、0 条开口边、0 条非流形边，且 `zmin = 0`。
+旧报告里的「门贴壁滑摆」和「甲板耳体积 0」不再适用：门改为外摆，甲板耳停在罩垫下方 0.2 mm。
