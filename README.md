@@ -2,6 +2,9 @@
 
 **Open-Source Multi-Cat 125 kHz RFID Smart Feeder** — 6-slot rotating turntable + dome enclosure + ESP32-S3.
 
+> [!IMPORTANT]
+> **Looking for the first physical builder!** I do not currently have the hardware budget or a 3D printer to assemble a physical unit, so the entire CAD assembly, precompiled ESP32-S3 firmware, and ~200 RMB (~$30) module wiring guide are open-sourced under MIT. If you enjoy 3D printing, ESP32, or multi-cat DIY projects, **please feel free to print, flash, test, fork, or build this** — photos, test logs, issues, and PRs are all warmly welcome!
+
 CatFeeder-T identifies each cat by a 125 kHz (EM4100) collar tag, rotates a
 6-slot turntable so that cat gets its own slot, dispenses a measured portion
 with a stepper-driven rotor, and opens a servo gate only for the authorized cat.
@@ -27,7 +30,7 @@ CatFeeder-T separates multi-cat meals (including prescription diets) through a c
 flowchart LR
     A[IDLE] --> B[DETECTING<br/>125 kHz EM4100 RFID<br/>+ FC-51 IR]
     B --> C[AUTHORIZED<br/>Match cat & daily quota]
-    C --> D[POSITION<br/>N20 16T/96T + A3144 Hall<br/>Interlock: gate_closed & !ir]
+    C --> D["POSITION<br/>N20 16T/96T + A3144 Hall<br/>Interlock: gate_closed && !ir"]
     D --> E[DISPENSING<br/>28BYJ-48 6-pocket rotor<br/>+ HX711/YZC-133 load cell]
     E --> F[EATING<br/>SG90 opens breakaway gate<br/>~30 g release]
     F --> G[RETIRE & LOGGING<br/>Close gate, rotate dirty slot<br/>away & log grams eaten]
@@ -36,7 +39,7 @@ flowchart LR
 
 1. **Identify the cat:** As a cat approaches the feeding opening, the 125 kHz (`EM4100`) RFID reader (`JY-L601A`) reads its collar tag while the `FC-51` IR sensor confirms presence. The ESP32-S3 checks the cat profile and remaining daily quota.
 2. **Rotate to that cat's own bowl:** A bottom `N20` encoder motor drives a `16T/96T` internal gear ring with an `A3144` Hall slot index to bring that cat's dedicated slot under the chute. **Hard safety interlock:** firmware forbids rotating the turntable whenever the gate is open or IR detects presence (`gate_closed && !ir`).
-3. **Portion dispense & load-cell feedback:** Under the top hopper, a `28BYJ-48` stepper drives a 6-pocket rotor (~2.5 g/pocket) down a 45° chute into the bowl, while a floating weighing platform (`YZC-133` 5 kg load cell + `HX711`) tracks grams dispensed and eaten.
+3. **Portion dispense & load-cell feedback:** Under the top hopper, a `28BYJ-48` stepper drives a 6-pocket rotor (~2.5 g/pocket) down a 45° chute into the bowl, while a floating weighing platform (`YZC-133` 1–5 kg load cell, 2 kg recommended + `HX711`) tracks grams dispensed and eaten.
 4. **Authorized access & anti-pinch safety:** An `SG90` servo opens the gate only for the matched cat. The gate uses a breakaway C-clip (~30 g finger push releases it, and it opens by hand if power is lost). Once the cat leaves, the gate closes and the turntable rotates the used slot away so other cats cannot steal leftovers.
 
 ### Expected performance & 4 physical validation gates
@@ -105,6 +108,9 @@ Released under the [MIT License](LICENSE).
 
 **开源多猫 125 kHz RFID 智能喂食器** —— 6 格旋转餐盘 + 飞碟罩外壳 + ESP32-S3。
 
+> [!IMPORTANT]
+> **诚邀首位实物复刻者！** 作者目前暂时没有预算和 3D 打印机做实物装机，因此把整套参数化 3D 模型、预编译 ESP32-S3 固件和约 200 元现成模块原型教程全部以 MIT 协议开源出来。如果你对 3D 打印、ESP32 或多猫防抢食感兴趣，**非常欢迎直接拿去打印、烧录、试装或二次改造**——无论成败，发 Issue / PR 或晒图反馈都非常感谢！
+
 CatFeeder-T 通过 125 kHz（EM4100）项圈标签识别每只猫，把 6 格转盘转到属于这只猫的格子，
 用步进转子定量出粮，并且只为已授权的猫打开舵机进食门。整机基于 ESP32-S3 设计。
 
@@ -125,7 +131,7 @@ flowchart LR
 
 1. **认猫与鉴权**：猫靠近进食口时，檐下的 `125 kHz（EM4100）` RFID 模块（`JY-L601A`）读取项圈标签，红外（`FC-51`）确认在场，ESP32-S3 核对身份与当日剩余配额。
 2. **转到专属碗位**：底部 `N20` 编码电机经 `16T/96T` 内齿圈驱动 6 格转盘，配合 `A3144` 霍尔槽位索引转到该猫专属碗；固件内置**硬安全联锁**——只要进食门未关或红外检测到猫在场（`gate_closed && !ir`），严禁转盘动作。
-3. **定量出粮与称重闭环**：顶部料仓下的 `28BYJ-48` 步进 6 腔转子按每腔约 `2.5 g` 拨粮，经 45° 斜槽落入碗中，底部浮动称重板（`YZC-133` + `HX711`）实时称重并记录实际采食克数。
+3. **定量出粮与称重闭环**：顶部料仓下的 `28BYJ-48` 步进 6 腔转子按每腔约 `2.5 g` 拨粮，经 45° 斜槽落入碗中，底部浮动称重板（`YZC-133` 1–5 kg 称重传感器，推荐 2 kg + `HX711`）在落粮与离场后静止称重并记录实际采食克数。
 4. **只给授权猫开门 + 防夹猫**：`SG90` 舵机只对匹配成功的猫开门；进食门采用 C 口一推即脱结构（约 `30 g` 推力即可脱开，断电时也能直接手推开）。猫离开后关门并将吃过的格子旋离进食口，避免其他猫偷吃剩粮。
 
 ### 预期效果与 4 项待实测边界
