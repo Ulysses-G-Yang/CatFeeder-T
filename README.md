@@ -19,6 +19,37 @@ The whole machine is designed around an ESP32-S3.
 
 ---
 
+## How It Works
+
+CatFeeder-T separates multi-cat meals (including prescription diets) through a closed-loop **identify -> index -> dispense & weigh -> open gate -> retire dirty slot** cycle:
+
+```mermaid
+flowchart LR
+    A[IDLE] --> B[DETECTING<br/>125 kHz EM4100 RFID<br/>+ FC-51 IR]
+    B --> C[AUTHORIZED<br/>Match cat & daily quota]
+    C --> D[POSITION<br/>N20 16T/96T + A3144 Hall<br/>Interlock: gate_closed & !ir]
+    D --> E[DISPENSING<br/>28BYJ-48 6-pocket rotor<br/>+ HX711/YZC-133 load cell]
+    E --> F[EATING<br/>SG90 opens breakaway gate<br/>~30 g release]
+    F --> G[RETIRE & LOGGING<br/>Close gate, rotate dirty slot<br/>away & log grams eaten]
+    G --> A
+```
+
+1. **Identify the cat:** As a cat approaches the feeding opening, the 125 kHz (`EM4100`) RFID reader (`JY-L601A`) reads its collar tag while the `FC-51` IR sensor confirms presence. The ESP32-S3 checks the cat profile and remaining daily quota.
+2. **Rotate to that cat's own bowl:** A bottom `N20` encoder motor drives a `16T/96T` internal gear ring with an `A3144` Hall slot index to bring that cat's dedicated slot under the chute. **Hard safety interlock:** firmware forbids rotating the turntable whenever the gate is open or IR detects presence (`gate_closed && !ir`).
+3. **Portion dispense & load-cell feedback:** Under the top hopper, a `28BYJ-48` stepper drives a 6-pocket rotor (~2.5 g/pocket) down a 45° chute into the bowl, while a floating weighing platform (`YZC-133` 5 kg load cell + `HX711`) tracks grams dispensed and eaten.
+4. **Authorized access & anti-pinch safety:** An `SG90` servo opens the gate only for the matched cat. The gate uses a breakaway C-clip (~30 g finger push releases it, and it opens by hand if power is lost). Once the cat leaves, the gate closes and the turntable rotates the used slot away so other cats cannot steal leftovers.
+
+### Expected performance & 4 physical validation gates
+
+The CAD geometry (17 PETG parts, **0 unadjudicated interferences** across static pairs and 6 rotation phases), 22/22 pin netlist check, and precompiled ESP32-S3 firmware state machine are all closed-loop on paper, **but no physical unit has been built yet**. Real-world performance depends on four bench/cat tests we want makers to validate:
+
+1. **3D-printed 96T/16T gear mesh:** smoothness, backlash (target <= 1 deg), and motor stall margin on PETG prints.
+2. **125 kHz RFID read range through the dome wall:** reliable collar-tag detection distance without false triggers from a neighboring cat.
+3. **Breakaway gate feel:** confirming the C-clip releases smoothly around ~30 g without unintended pops during normal servo motion.
+4. **Cat acceptance:** verifying cats comfortably put their head into the dome opening and tolerate motor/servo noise.
+
+---
+
 ## Quick Start (No Custom PCB Required)
 
 You can build a ~200 RMB (~$30) bench prototype with off-the-shelf modules and flash the precompiled firmware directly from your browser:
@@ -76,6 +107,35 @@ Released under the [MIT License](LICENSE).
 
 CatFeeder-T 通过 125 kHz（EM4100）项圈标签识别每只猫，把 6 格转盘转到属于这只猫的格子，
 用步进转子定量出粮，并且只为已授权的猫打开舵机进食门。整机基于 ESP32-S3 设计。
+
+## 工作原理与预期效果
+
+CatFeeder-T 通过**「认猫 → 转专属碗 → 定量称重出粮 → 单独开门 → 吃完旋走」**闭环，解决多猫抢食和处方粮隔离问题：
+
+```mermaid
+flowchart LR
+    A[IDLE 待机] --> B[DETECTING 检测<br/>125 kHz EM4100 RFID<br/>+ FC-51 红外]
+    B --> C[AUTHORIZED 鉴权<br/>核对猫咪身份与日配额]
+    C --> D[POSITION 转盘定位<br/>N20 16T/96T + A3144 霍尔<br/>硬联锁: 门关且无猫]
+    D --> E[DISPENSING 定量出粮<br/>28BYJ-48 六腔转子<br/>+ HX711/YZC-133 称重]
+    E --> F[EATING 授权进食<br/>SG90 开门<br/>C口约 30 g 遇阻即脱]
+    F --> G[RETIRE & LOGGING<br/>关门并旋走脏格<br/>记录本次采食克数]
+    G --> A
+```
+
+1. **认猫与鉴权**：猫靠近进食口时，檐下的 `125 kHz（EM4100）` RFID 模块（`JY-L601A`）读取项圈标签，红外（`FC-51`）确认在场，ESP32-S3 核对身份与当日剩余配额。
+2. **转到专属碗位**：底部 `N20` 编码电机经 `16T/96T` 内齿圈驱动 6 格转盘，配合 `A3144` 霍尔槽位索引转到该猫专属碗；固件内置**硬安全联锁**——只要进食门未关或红外检测到猫在场（`gate_closed && !ir`），严禁转盘动作。
+3. **定量出粮与称重闭环**：顶部料仓下的 `28BYJ-48` 步进 6 腔转子按每腔约 `2.5 g` 拨粮，经 45° 斜槽落入碗中，底部浮动称重板（`YZC-133` + `HX711`）实时称重并记录实际采食克数。
+4. **只给授权猫开门 + 防夹猫**：`SG90` 舵机只对匹配成功的猫开门；进食门采用 C 口一推即脱结构（约 `30 g` 推力即可脱开，断电时也能直接手推开）。猫离开后关门并将吃过的格子旋离进食口，避免其他猫偷吃剩粮。
+
+### 预期效果与 4 项待实测边界
+
+目前 17 个参数化 3D 零件（静态与 6 相位旋转扫描 **0 处未裁决干涉**）、22/22 引脚一致性及预编译固件状态机在工程设计层面均已闭环，但**尚未进行实物装机测试**。最终能否稳定达到预期效果，重点取决于以下 4 项实测验证：
+
+1. **3D 打印 96T/16T 齿轮啮合**：PETG 打印件的实际顺滑度、回程间隙（目标 <= 1°）与电机堵转裕量。
+2. **125 kHz 天线隔罩壁读取距离**：项圈标签在真实佩戴姿态下能否稳定触发，且不易误读旁边围观的猫。
+3. **进食门 30 g 脱离手感**：验证 C 口防夹结构在正常开关门时不误脱、遇到猫头轻顶时又能顺滑脱开。
+4. **猫咪接受度**：验证猫咪是否愿意把头探进飞碟罩进食，以及对转盘/舵机声音的适应情况。
 
 ## 快速上手（无需打板，约 200 元模块原型）
 
