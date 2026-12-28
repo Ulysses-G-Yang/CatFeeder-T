@@ -1,0 +1,155 @@
+[
+ {
+  "file": "base.stl",
+  "label": "base",
+  "rgb": [
+   168,
+   164,
+   158
+  ]
+ },
+ {
+  "file": "float_plate.stl",
+  "label": "float_plate",
+  "rgb": [
+   200,
+   120,
+   120
+  ]
+ },
+ {
+  "file": "pinion_n20.stl",
+  "label": "pinion_n20",
+  "rgb": [
+   255,
+   255,
+   140
+  ]
+ },
+ {
+  "file": "turntable.stl",
+  "label": "turntable",
+  "rgb": [
+   120,
+   200,
+   120
+  ]
+ },
+ {
+  "file": "liner_tray.stl",
+  "label": "liner_tray",
+  "rgb": [
+   240,
+   240,
+   235
+  ]
+ },
+ {
+  "file": "plate_top.stl",
+  "label": "plate_top",
+  "rgb": [
+   255,
+   210,
+   130
+  ]
+ },
+ {
+  "file": "plate_bottom.stl",
+  "label": "plate_bottom",
+  "rgb": [
+   255,
+   210,
+   130
+  ]
+ },
+ {
+  "file": "chute_v2.stl",
+  "label": "chute_v2",
+  "rgb": [
+   180,
+   220,
+   255
+  ]
+ },
+ {
+  "file": "service_deck.stl",
+  "label": "service_deck",
+  "rgb": [
+   200,
+   200,
+   210
+  ]
+ },
+ {
+  "file": "hopper_v2.stl",
+  "label": "hopper_v2",
+  "rgb": [
+   235,
+   235,
+   245
+  ]
+ },
+ {
+  "file": "hopper_lid_v2.stl",
+  "label": "hopper_lid_v2",
+  "rgb": [
+   190,
+   190,
+   190
+  ]
+ },
+ {
+  "file": "dome_lower.stl",
+  "label": "dome_lower",
+  "rgb": [
+   225,
+   232,
+   240
+  ]
+ },
+ {
+  "file": "dome_upper.stl",
+  "label": "dome_upper",
+  "rgb": [
+   240,
+   246,
+   252
+  ]
+ },
+ {
+  "file": "gate_shutter.stl",
+  "label": "gate_shutter",
+  "rgb": [
+   255,
+   160,
+   160
+  ]
+ },
+ {
+  "file": "gate_bracket.stl",
+  "label": "gate_bracket",
+  "rgb": [
+   150,
+   150,
+   160
+  ]
+ },
+ {
+  "file": "pcb_mount_v2.stl",
+  "label": "pcb_mount_v2",
+  "rgb": [
+   170,
+   170,
+   180
+  ]
+ },
+ {
+  "file": "rotor.stl",
+  "label": "rotor",
+  "rgb": [
+   255,
+   180,
+   80
+  ]
+ }
+]

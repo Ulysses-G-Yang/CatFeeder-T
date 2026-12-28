@@ -15,6 +15,7 @@ except Exception:
     pass
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)  # 3d/
 sys.path.insert(0, HERE)
 
 import FreeCAD as App
@@ -73,8 +74,8 @@ def ghosts():
     mx, my = polar(P.N20_POS[0], P.N20_POS[1])
     g["n20"] = cyl(6.0, 12.0, mx, my, 34.0)
     g["spindle"] = cyl(4.0, 46.0, 0, 0, 24.0)
-    gx, gy = polar(162.0, 45.0)
-    g["sg90"] = box(23.0, 12.5, 22.0, gx - 11.5, gy - 6.25, 106.0)
+    gx, gy = polar(P.GT_SERVO[0], P.GT_SERVO[1])
+    g["sg90"] = box(23.0, 12.5, 22.0, gx - 11.5, gy - 6.25, 112.0)
     g["rfid"] = box(60.0, 8.0, 40.0, -30.0, 153.0, 116.0)
     g["pcb"] = box(100.0, 80.0, 1.6, -50.0, -137.0, 30.0)
     return g
@@ -120,9 +121,9 @@ def main():
         o = doc.addObject("Part::Feature", name)
         o.Shape = shape
     doc.recompute()
-    os.makedirs(os.path.join(HERE, "assembly"), exist_ok=True)
-    doc.saveAs(os.path.join(HERE, "assembly", "catfeeder_assembly_v2.FCStd"))
-    Import.export([doc.getObject(n) for n in pr], os.path.join(HERE, "assembly", "catfeeder_assembly_v2.step"))
+    os.makedirs(os.path.join(ROOT, "assembly"), exist_ok=True)
+    doc.saveAs(os.path.join(ROOT, "assembly", "catfeeder_assembly_v2.FCStd"))
+    Import.export([doc.getObject(n) for n in pr], os.path.join(ROOT, "assembly", "catfeeder_assembly_v2.step"))
 
     # ---- 渲染网格导出 ----
     stl_dir = os.path.join(HERE, "asm_stl")
@@ -197,7 +198,20 @@ def main():
                         report.append("SWEEP-CLASH +%3d° %-12s x %-16s %8.1f mm^3"
                                       % (ang, rn, pn, v))
                         unadjudicated += 1
-        # 门开启位（+42°）也要查（门扫过区）
+    # 门绕枢轴外摆：关位与开位都不得刮罩
+    px, py = polar(P.GT_EYE[0], P.GT_EYE[1])
+    for ang in (0.0, P.GT_OPEN_DEG):
+        gs = pr["gate_shutter"].copy()
+        gs.rotate(V(px, py, 0), V(0, 0, 1), ang)
+        for pn, ps in pr.items():
+            if pn == "gate_shutter":
+                continue
+            v = inter_vol(gs, ps)
+            if v > 1e-6:
+                report.append("GATE-CLASH  +%3d deg gate_shutter x %-16s %8.1f mm^3" % (ang, pn, v))
+                unadjudicated += 1
+            else:
+                log("gate +%.0f x %s -> %.3f" % (ang, pn, v))
     log("RESULT-BELOW")
     for line in (report if report else ["NO CONTACTS/INTERFERENCES DETECTED"]):
         log(line)

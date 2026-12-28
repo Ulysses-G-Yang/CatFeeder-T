@@ -30,7 +30,8 @@ def build():
     lc = cut_many(lc, [cyl(1.1, 20.0, P.LC_BOSS_R - 8.0, 0, 3),
                        cyl(1.1, 20.0, P.LC_BOSS_R + 8.0, 0, 3)])
     # ---- 前口槛台（实心扇台，供猫下巴过渡） ----
-    sill = sector_solid(150.0, 168.0, P.AZ_EAT - 18.0, P.AZ_EAT + 18.0, 4.0, 48.0)
+    # 槛台外缘伸进罩座环（r168..175），避免与座环内圆只共面形成非流形边
+    sill = sector_solid(150.0, 170.5, P.AZ_EAT - 18.0, P.AZ_EAT + 18.0, 4.0, 48.0)
     body = fuse_many([floor, wall, seat, bay, lc, sill])
     # ---- 门枢轴柱（罩外 r181.5@az112，全高；柱脚止推面 z52）----
     ex, ey = polar(181.5, 112.0)

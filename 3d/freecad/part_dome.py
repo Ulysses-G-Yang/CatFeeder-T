@@ -10,7 +10,7 @@ dome_upper（z156..271）：顶检修口 Ø156 + Seat 环 + 提手 + 服务甲�
 import math
 import Part
 from lib_geom import (V, box, cyl, circle_wire, cut_many, fuse_many,
-                      polar, sector_solid)
+                      polar, sector_solid, as_solid)
 import params_v2 as P
 
 
@@ -24,7 +24,7 @@ def _shell(z_lo, z_hi, seg=64):
     outer = Part.makeLoft([circle_wire(_ell_r(z), z, seg=seg) for z in zs], True)
     inner = Part.makeLoft([circle_wire(max(_ell_r(z) - P.DOME_WALL, 1.0), z, seg=seg)
                            for z in zs], True)
-    return outer.cut(inner)
+    return as_solid(outer.cut(inner))
 
 
 def build_lower():
@@ -42,19 +42,26 @@ def build_lower():
         bosses.append(b)
     body = fuse_many([skirt, ell, rim] + bosses)
     for az in P.DECK_TAB_AZ:          # 甲板扇耳让位窗（切穿 rim+椭球壳）
-        body = body.cut(sector_solid(156.0, 175.0, az - 6.0, az + 6.0, 149.0, 9.0))
+        body = as_solid(body.cut(sector_solid(156.0, 175.0, az - 6.0, az + 6.0, 149.0, 9.0)))
     # ---- 进食口拱切 ----
-    body = body.cut(box(P.PORT_W, 44.0, 50.0, -P.PORT_W / 2, 142.0, P.PORT_Z0))
-    body = body.cut(cyl(P.PORT_W / 2, 44.0, 0, 164.0, 100.0, axis=(0, 1, 0)))
-    # ---- 门传动弧槽（r166..176 az24..68 z126..140） ----
-    body = body.cut(sector_solid(166.0, 176.0, 24.0, 68.0, 126.0, 14.0))
+    body = as_solid(body.cut(box(P.PORT_W, 44.0, 50.0, -P.PORT_W / 2, 142.0, P.PORT_Z0)))
+    body = as_solid(body.cut(cyl(P.PORT_W / 2, 44.0, 0, 164.0, 100.0, axis=(0, 1, 0))))
+    # ---- 门传动槽：跟随驱动柱绕枢轴外摆的轨迹（关位 r172/az110） ----
+    px, py = polar(P.GT_EYE[0], P.GT_EYE[1])
+    pinx, piny = polar(P.GT_PIN[0], P.GT_PIN[1])
+    for i in range(10):
+        ang = math.radians(P.GT_OPEN_DEG * i / 9.0)
+        dx, dy = pinx - px, piny - py
+        sx = px + dx * math.cos(ang) - dy * math.sin(ang)
+        sy = py + dx * math.sin(ang) + dy * math.cos(ang)
+        body = as_solid(body.cut(cyl(5.0, 18.0, sx, sy, 124.0)))
     # ---- RFID 天线舱垫（口内檐下） ----
     pad = box(50.0, 8.0, 34.0, -25.0, 152.0, 118.0)
     holes = [cyl(1.6, 10.0, sx, 157.0, sz, axis=(0, 1, 0))
              for sx in (-20.0, 20.0) for sz in (124.0, 146.0)]
     body = fuse_many([body, cut_many(pad, holes)])
     # ---- IR 过墙孔 ----
-    body = body.cut(cyl(5.0, 12.0, 0, 168.0, 105.0, axis=(0, 1, 0)))
+    body = as_solid(body.cut(cyl(5.0, 12.0, 0, 168.0, 105.0, axis=(0, 1, 0))))
     return [("dome_lower", body)]
 
 
@@ -70,23 +77,30 @@ def build_upper():
         e = e.cut(cyl(4.1, 3.2, bx, by, 157.8))           # 沉孔（间隙纳螺栓）
         ears.append(e)
     body = fuse_many([body] + ears)
-    # ---- 顶检修口 + Seat 环 ----
-    body = body.cut(cyl(P.APEX_HOLE_R, 40.0, 0, 0, 240.0))
-    seat = cyl(P.APEX_HOLE_R, 3.0, 0, 0, 252.0)
-    seat = seat.cut(cyl(64.0, 8.0, 0, 0, 250.0))
-    body = fuse_many([body, seat])
+    # ---- 顶检修口：椭球收到 Ø156 以下时旧孔会把顶盖整圈切掉，座环悬空。
+    # 在罩壁仍大于检修口的高度截顶，再用与壳壁搭接的颈圈托住 Ø156 口。 ----
+    z_join = 243.0
+    body = as_solid(body.cut(cyl(220.0, 40.0, 0, 0, z_join + 6.0)))
+    r_join = _ell_r(z_join)
+    collar = cyl(r_join + 1.5, 14.0, 0, 0, z_join - 2.0)
+    collar = collar.cut(cyl(P.APEX_HOLE_R, 18.0, 0, 0, z_join - 4.0))
+    seat = cyl(r_join + 1.5, 3.0, 0, 0, z_join + 12.0)
+    seat = seat.cut(cyl(P.APEX_HOLE_R, 6.0, 0, 0, z_join + 11.0))
+    body = fuse_many([body, collar, seat])
     # ---- 服务甲板螺柱垫 ×3（扇形，避开 6 耳方位） ----
     for az in P.DECK_TAB_AZ:
         pad = sector_solid(151.0, 166.0, az - 5.0, az + 5.0, 151.8, 10.0)
         hx, hy = polar(158.0, az)
         pad = pad.cut(cyl(1.4, 14.0, hx, hy, 150.0))   # 自攻底孔 Ø2.8
         body = fuse_many([body, pad])
-    # ---- 提手 ----
-    h = fuse_many([box(10.0, 12.0, 10.0, -74.0, -6.0, 250.0),
-                   box(10.0, 12.0, 10.0, 64.0, -6.0, 250.0),
-                   box(148.0, 14.0, 6.0, -74.0, -7.0, 260.0)])
+    # ---- 提手：立柱落在颈圈顶面 ----
+    # 立柱落在颈圈环带上（检修口 r78 之外），并向下咬进座圈
+    hz = z_join + 11.0
+    h = fuse_many([box(10.0, 12.0, 16.0, -89.0, -6.0, hz),
+                   box(10.0, 12.0, 16.0, 79.0, -6.0, hz),
+                   box(178.0, 14.0, 6.0, -89.0, -7.0, hz + 14.0)])
     body = fuse_many([body, h])
-    return [("dome_upper", body)]
+    return [("dome_upper", body.removeSplitter())]
 
 
 def build():

@@ -51,11 +51,23 @@ def cut_many(base, tools):
         base = base.cut(t)
     return base
 
+def as_solid(shape):
+    """布尔结果有时是 Compound，外壳 BoundBox 会漂；取出真正的实体。"""
+    sols = list(shape.Solids) if hasattr(shape, "Solids") else []
+    if len(sols) == 1:
+        return sols[0]
+    if len(sols) > 1:
+        s = sols[0]
+        for t in sols[1:]:
+            s = s.fuse(t)
+        return s.Solids[0] if s.Solids else s
+    return shape
+
 def fuse_many(shapes):
     s = shapes[0]
     for t in shapes[1:]:
         s = s.fuse(t)
-    return s.removeSplitter()
+    return as_solid(s.removeSplitter())
 
 # ---- v2 增补（转盘架构） ----
 

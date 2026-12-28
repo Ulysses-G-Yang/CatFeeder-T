@@ -24,12 +24,19 @@ def build():
     flg_i = cyl(P.HP_FLANGE[0], 8.0, tox, toy, 153.0)
     inner = fuse_many([bar_i, fun_i, thr_i, flg_i])
     body = outer.cut(inner)
-    # ---- 法兰 3×M4 ----
-    for az in P.DECK_TAB_AZ:
-        fx, fy = polar(P.HP_FLANGE[1] - 6.0, az)
+    # 原点对中的支撑环，搁在服务甲板环带上（偏心法兰本身盖不住甲板三孔）
+    ring = cyl(84.0, 5.0, 0, 0, 155.0)
+    ring = ring.cut(cyl(72.0, 8.0, 0, 0, 153.5))
+    body = fuse_many([body, ring])
+    # ---- 支撑环 3×M4，对甲板 az60/180/300 r81 ----
+    for az in (60.0, 180.0, 300.0):
+        fx, fy = polar(81.0, az)
         body = body.cut(cyl(2.25, 8.0, fx, fy, 153.0))
-    # ---- 仓盖 ----
+    # ---- 仓盖：顶板 + 空心止口 + 提手（旧盖是实心圆柱） ----
+    skirt_r = P.HP_BAR_IR - 1.0
+    skirt = cyl(skirt_r, 10.0, 0, 0, -10.0)
+    skirt = skirt.cut(cyl(skirt_r - 2.4, 12.0, 0, 0, -11.0))
     lid = fuse_many([cyl(P.HP_LID_R, 3.0, 0, 0, 0),
-                     cyl(P.HP_BAR_IR - 1.0, 10.0, 0, 0, -10.0),      # 防尘止口
-                     box(50.0, 14.0, 9.0, -25.0, -7.0, 3.0)])         # 提手
-    return [("hopper_v2", body), ("hopper_lid_v2", lid)]
+                     skirt,
+                     box(50.0, 14.0, 9.0, -25.0, -7.0, 3.0)])
+    return [("hopper_v2", body), ("hopper_lid_v2", lid.removeSplitter())]
