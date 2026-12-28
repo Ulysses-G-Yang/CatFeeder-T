@@ -25,7 +25,7 @@ so the existing firmware can be used without changing any pin definitions.
 | MCU / 主控 | `ESP32-S3-DevKitC-1 N8R2` | 1 | **Buy N8R2 (quad / 四线 PSRAM).** Avoid R8 (octal PSRAM) boards: octal PSRAM occupies GPIO35, which the firmware uses for BTN2. An ESP32-S3 screw-terminal expansion board is optional but sturdier than jumper wires. / 不要买 R8（八线 PSRAM 会占用 GPIO35）。可另配螺丝端子扩展板。 |
 | RFID | `JY-L601A` 125 kHz reader module + antenna | 1 set | UART output, EM4100 compatible. / 确认 UART 串口输出、支持 EM4100。 |
 | Cat tags / 猫咪标签 | `125 kHz EM4100` pet collar tag | per cat | Diameter **≥ 30 mm** for reliable read range. / 直径 ≥30 mm 读距更稳。 |
-| Weighing / 称重 | `YZC-133` load cell (1 kg or 2 kg) + `HX711` module | 1 set | HX711 module with headers pre-soldered. |
+| Weighing / 称重 | `YZC-133` load cell (1–5 kg; 2 kg recommended) + `HX711` module | 1 set | HX711 module with headers pre-soldered. |
 | Dispensing rotor / 出粮转子 | `28BYJ-48` 5 V stepper + `ULN2003` driver board | 1 set | Common 5 V kit. |
 | Turntable drive / 转盘驱动 | `N20` gear motor, **5 V/6 V, 1:50, with AB magnetic encoder** | 1 | The AB encoder is required: the firmware uses it for closed-loop positioning and stall detection. / 必须带 AB 相编码器。 |
 | Turntable driver / 转盘功放 | `L9110S` dual DC motor driver module | 1 | Drives the N20. |
@@ -79,10 +79,10 @@ Reserved by the design but not wired on the prototype: `GPIO14` (RFID power gate
 ## 4. Firmware notes / 固件说明
 
 - Build: `firmware/cat_feeder_esp32s3/` (PlatformIO, `board = esp32-s3-devkitc-1`).
-  The checked-in `platformio.ini` sets `board_build.arduino.memory_type = qio_opi`
-  (octal), while the offline build script `fw_build.sh` that produced the verified
-  ELF uses `qio_qspi` for **N8R2 (quad PSRAM)**. If you build with `pio run` on an
-  N8R2 board, check this setting first.
+  `platformio.ini` is configured for **N8R2 (quad PSRAM)** with
+  `board_build.flash_mode = qio` and `board_build.arduino.memory_type = qio_qspi`
+  (keeping `GPIO35` free for `BTN2`), matching the precompiled `.bin` in
+  `firmware/cat_feeder_esp32s3/prebuilt/`.
 - Several constants are marked `TODO: CALIBRATE` (grams per pocket, encoder
   counts, servo pulse widths). See `docs/calibration.md`.
 - State machine walkthrough: `firmware/cat_feeder_esp32s3/STATE_TABLE.md`.
