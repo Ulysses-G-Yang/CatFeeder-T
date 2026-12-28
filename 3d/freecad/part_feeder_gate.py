@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """进食门 feeder_gate：一块绕基座枢轴外摆的弧形门板 + 罩内 SG90 座。
 
-gate_shutter：连续弧板 r176..179.5 × 关位 az66..108 × z52..152，上下边框把
+gate_shutter：连续弧板 r177.5..181 × 关位 az66..108 × z52..152，上下边框把
 观察窗连成一块可开合门板（窗只开在中段，不再整高切断）。门尾眼耳与门板
 搭接，Ø4.2 孔套基座 Ø4.0 枢轴柱。驱动柱靠近铰链（关位 r172/az110），颈槽
 Ø4 供 SG90 长臂 C 口卡住；约 30 g 指推可脱出，断电也可手推开门。
 开门 = 绕枢轴外摆 GT_OPEN_DEG，门板离开罩壁，不会扫进罩内。
-gate_bracket：罩内舵机座，轴位 r163/az102，臂经传动槽咬住驱动柱。"""
+gate_bracket：罩内舵机座，轴位 r152/az102。座板在轴的局部坐标里开孔：
+Ø6.4 轴孔在板内，沿罩壁的两只 M2 距 28 mm（相对轴 y=-19 / y=+9），
+孔边到板边留 ≥2.4 mm。"""
 import math
 from lib_geom import V, box, cyl, sector_solid, cut_many, fuse_many, polar
 import params_v2 as P
@@ -49,19 +51,24 @@ def build_shutter():
 
 
 def build_bracket():
+    """座板建在舵机轴局部坐标，原点是轴，+X 朝外，+Y 沿罩壁。
+
+    旧孔用 polar(sr-12, saz±4.5)，落在绕机器原点的圆上。座板转完之后
+    两个 M2 心都在板外（距板 12.6 mm 和 3.3 mm），Ø6.4 只擦到板边，
+    导出后是缺口。这里先在板上挖孔再放到位：SG90 耳距 28 mm，轴在
+    两耳之间（偏一侧，局部 y=-19 与 y=+9），孔边到板边 ≥2.4 mm。
+    板厚只到 z116，避开 z118 的 RFID 舱垫。
+    """
     sr, saz = P.GT_SERVO
     sx, sy = polar(sr, saz)
-    # 座板与立墙先在局部坐标搭接，再转到舵机方位；整体放在罩壁内侧
-    pad = box(20.0, 16.0, 4.0, sx - 22.0, sy - 8.0, 114.0)
-    wall = box(4.0, 16.0, 16.0, sx - 22.0, sy - 8.0, 114.0)
-    body = fuse_many([pad, wall])
-    body.rotate(V(sx, sy, 0), V(0, 0, 1), saz - 90.0)
-    holes = []
-    for da in (-4.5, 4.5):
-        hx, hy = polar(sr - 12.0, saz + da)
-        holes.append(cyl(1.1, 10.0, hx, hy, 112.0))
-    body = cut_many(body, holes)
-    body = body.cut(cyl(3.2, 8.0, sx, sy, 112.0))
+    pad = box(16.0, 38.0, 4.0, -9.0, -24.0, 112.0)    # x -9..+7，y -24..+14
+    rib = box(4.0, 14.0, 12.0, -9.0, -7.0, 112.0)     # 内侧立筋，离开两孔
+    body = fuse_many([pad, rib])
+    body = body.cut(cyl(3.2, 8.0, 0.0, 0.0, 110.0))           # Ø6.4 轴孔
+    body = body.cut(cyl(1.1, 8.0, 0.0, -19.0, 110.0))         # M2
+    body = body.cut(cyl(1.1, 8.0, 0.0, 9.0, 110.0))           # M2
+    body.rotate(V(0, 0, 0), V(0, 0, 1), saz)
+    body.translate(V(sx, sy, 0.0))
     return [("gate_bracket", body.removeSplitter())]
 
 
