@@ -7,16 +7,16 @@ ASCII 路径再回拷——见 docs/toolchain.md §1 失败模式）。
 
 ## 0. 打印床
 
-整机按单一零件导出，**没有**为 256 mm 桌面机做分件。实测包围盒：
+一体件仍按单一零件导出。`base`、`dome_lower`、`dome_upper` 需要至少 360 mm 床；`service_deck` 为 258 × 297 mm，一边超过 256 mm。实测包围盒：
 
 | 零件 | 床面尺寸 | 说明 |
 |---|---|---|
-| base | 360 × 360 mm | 需要 ≥360 mm 床 |
-| dome_lower | 350 × 349 mm | 同上 |
-| dome_upper | 326 × 344 mm | 同上 |
-| service_deck | 258 × 297 mm | 一边超过 256 mm |
+| base | 360 × 360 mm | 需要 ≥360 mm 床；256 mm 床改打 `3d/stl/split256/base_*.stl` |
+| dome_lower | 350 × 349 mm | 同上，分件见 `dome_lower_*.stl` |
+| dome_upper | 326 × 344 mm | 同上，分件见 `dome_upper_*.stl` 与 `dome_upper_cap.stl` |
+| service_deck | 258 × 297 mm | 一边超过 256 mm，分件见 `service_deck_*.stl` |
 
-256 mm 分件/燕尾拼接留给后续单独 PR，本版不改架构。其余 13 个零件可以放进 256 mm 床。
+256 mm 分件的切开位置、销接和实测床面见 [`3d/split256.md`](split256.md)。一体件文件没有替换。其余 13 个零件可以放进 256 mm 床。分件接头未做强度试验，也还没有实物样机。
 
 ## 1. 打印参数（全部 FDM）
 
@@ -72,6 +72,7 @@ ASCII 路径再回拷——见 docs/toolchain.md §1 失败模式）。
 | M4 拇指螺钉 | 罩分型（免工具） | 6 |
 | M4×10 / M3×50 / M3×16 / M2×8 | 罩耳/拉杆/转子夹板/舵机 | 6/3/6/2 |
 | M3×6 / M2 自攻 | PCB/SG90 | 4/2 |
+| M3×12 + 螺母 | 仅 256 mm 分件接头，28 处 | 28 |
 
 ## 4. 装配顺序（自下而上）
 
