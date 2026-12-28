@@ -1,6 +1,6 @@
 # 256 mm 分件说明
 
-一体件仍然保留，给床面至少 360 mm 的打印机：
+一体件仍然保留。`base`、`dome_lower`、`dome_upper` 需要至少 360 mm 床；`service_deck` 为 258 × 297 mm：
 
 | 一体件 | STL / STEP / FCStd | 床面 |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | dome_upper | `3d/stl/dome_upper.stl`，`3d/step/dome_upper.step`，`3d/freecad/dome.FCStd` | 326 × 344 mm |
 | service_deck | `3d/stl/service_deck.stl`，`3d/step/service_deck.step`，`3d/freecad/service_deck.FCStd` | 258 × 297 mm |
 
-256 mm 床请改打下面的分件。分件 STL 在 `3d/stl/split256/`，STEP 在 `3d/step/split256/`，源文件在 `3d/freecad/part_split_256.py` 与 `3d/freecad/split256/split256.FCStd`。重新导出：
+256 mm 床请改打下面的分件。最大分件 XY 为 243.00 mm。分件 STL 在 `3d/stl/split256/`，STEP 在 `3d/step/split256/`，源文件在 `3d/freecad/part_split_256.py` 与 `3d/freecad/split256/split256.FCStd`。重新导出：
 
 ```bash
 freecadcmd 3d/freecad/build_split_256.py
