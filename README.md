@@ -46,7 +46,7 @@ flowchart LR
 
 ### Expected performance & 4 physical validation gates
 
-The CAD geometry (17 PETG parts, **0 unadjudicated interferences** across static pairs, a 6-phase turntable sweep, and the gate closed/open poses), 22/22 pin netlist check, and precompiled ESP32-S3 firmware state machine are all closed-loop on paper, **but no physical unit has been built yet**. Full-size `base` / dome prints need a bed of at least 360 mm; a 256 mm split is not in this design. Real-world performance depends on four bench/cat tests we want makers to validate:
+The CAD geometry (17 PETG parts, **0 unadjudicated interferences** across static pairs, a 6-phase turntable sweep, and the gate closed/open poses), 22/22 pin netlist check, and precompiled ESP32-S3 firmware state machine are all closed-loop on paper, **but no physical unit has been built yet**. Full-size `base`, `dome_lower`, `dome_upper`, and `service_deck` prints need a bed of at least 360 mm. A 256 mm split of those four parts is in `3d/stl/split256/`; the one-piece files stay in `3d/stl/`. Split joints have not been strength-tested, and no physical unit has been built. Real-world performance depends on four bench/cat tests we want makers to validate:
 
 1. **3D-printed 96T/16T gear mesh:** smoothness, backlash (target <= 1 deg), and motor stall margin on PETG prints.
 2. **125 kHz RFID read range through the dome wall:** reliable collar-tag detection distance without false triggers from a neighboring cat.
@@ -82,7 +82,7 @@ The earlier dual-bowl design (v1) is kept locally by the author and is not part 
 
 This project is looking for makers and hardware enthusiasts to help bring it into the real world:
 
-- **Makers with a 3D printer:** print the 17 parts in `3d/stl/` (PETG) and test-fit them; report clearances, 96T/16T gear mesh, and gate breakaway force.
+- **Makers with a 3D printer:** print the 17 parts in `3d/stl/` (PETG) and test-fit them; report clearances, 96T/16T gear mesh, and gate breakaway force. A bed smaller than 360 mm can use the 256 mm splits in `3d/stl/split256/` for `base`, `dome_lower`, `dome_upper`, and `service_deck`.
 - **ESP32 developers:** flash [`catfeeder_v2_esp32s3_n8r2_merged.bin`](firmware/cat_feeder_esp32s3/prebuilt/catfeeder_v2_esp32s3_n8r2_merged.bin) to an ESP32-S3-DevKitC-1 N8R2 and bench-test with the modules in [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md).
 - **PCB / hardware engineers:** clean up the 302 DRC violations and 6 unconnected `+3V3` pads in `pcb/kicad/board.kicad_pcb`, re-enable ignored checks, and regenerate v2 Gerber / BOM / CPL files.
 - **Anyone:** open an issue with questions, photos, or fixes. Pull requests are welcome.
@@ -92,7 +92,7 @@ This project is looking for makers and hardware enthusiasts to help bring it int
 | Path | Contents |
 | --- | --- |
 | `3d/freecad/` | Parametric FreeCAD sources (`part_*.py`, `build_all_v2.py`, `params_v2.py`, `render_v2.py`) and `.FCStd` files |
-| `3d/stl/`, `3d/step/` | 17 printable v2 parts |
+| `3d/stl/`, `3d/step/` | 17 printable v2 parts; 256 mm splits of the four oversized parts are in `3d/stl/split256/` and `3d/step/split256/` |
 | `3d/assembly/` | Full v2 assembly (`catfeeder_assembly_v2.FCStd`, `.step`); notes in `3d/assembly.md` |
 | `3d/render_v2/` | High-contrast shaded v2 renders. (`3d/render/` and `docs/img/` are older v1 images) |
 | `firmware/cat_feeder_esp32s3/` | ESP32-S3 firmware (PlatformIO / Arduino), `pin_check.py`, `fw_build.sh`, `STATE_TABLE.md`, and `prebuilt/` `.bin` images |
@@ -138,7 +138,7 @@ flowchart LR
 
 ### 预期效果与 4 项待实测边界
 
-目前 17 个参数化 3D 零件（静态、6 相位旋转扫描，以及进食门关/开两个姿态 **0 处未裁决干涉**）、22/22 引脚一致性及预编译固件状态机在工程设计层面均已闭环，但**尚未进行实物装机测试**。整机尺寸的基座和罩壳需要至少 360 mm 打印床；256 mm 分件方案不在本设计里。最终能否稳定达到预期效果，重点取决于以下 4 项实测验证：
+目前 17 个参数化 3D 零件（静态、6 相位旋转扫描，以及进食门关/开两个姿态 **0 处未裁决干涉**）、22/22 引脚一致性及预编译固件状态机在工程设计层面均已闭环，但**尚未进行实物装机测试**。整尺寸的 `base`、`dome_lower`、`dome_upper` 和 `service_deck` 需要至少 360 mm 打印床。这四件的 256 mm 分件在 `3d/stl/split256/`，一体件仍留在 `3d/stl/`。分件接头尚未做强度试验，也还没有实物样机。最终能否稳定达到预期效果，重点取决于以下 4 项实测验证：
 
 1. **3D 打印 96T/16T 齿轮啮合**：PETG 打印件的实际顺滑度、回程间隙（目标 <= 1°）与电机堵转裕量。
 2. **125 kHz 天线隔罩壁读取距离**：项圈标签在真实佩戴姿态下能否稳定触发，且不易误读旁边围观的猫。
