@@ -72,7 +72,7 @@ You can build a ~200 RMB (~$30) bench prototype with off-the-shelf modules and f
 | --- | --- |
 | **3D mechanical (FreeCAD)** | ✅ Design complete, ❌ not printed. 17 parametric v2 parts (`.FCStd` / `.step` / `.stl`) plus the full assembly `3d/assembly/catfeeder_assembly_v2.step`. `docs/assembly_check_v2.md` reports **0 unadjudicated interferences** (136 static pairs + 6-phase rotation sweep + 7 purchased-part envelopes). |
 | **Firmware (ESP32-S3)** | ✅ Implemented & precompiled, ❌ not tested on hardware. v2 state machine (`firmware/cat_feeder_esp32s3/STATE_TABLE.md`), 22/22 pins verified against the v2 netlist (`pin_check.py`), prebuilt merged `.bin` ready in `firmware/cat_feeder_esp32s3/prebuilt/`. |
-| **4-layer custom PCB (KiCad 10)** | ⚠️ **WIP — NOT ready for fabrication.** Schematic and board sources are in `pcb/kicad/`. `pcb/kicad/drc_v2.rpt` reports **302 DRC violations + 6 unconnected `+3V3` pads**, and 13 DRC checks are currently ignored. The files in `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` are byte-identical to the archived **v1** outputs, so do **not** send them to a fab. |
+| **4-layer custom PCB (KiCad 10)** | ✅ DRC clean for fabrication review. Schematic and board sources are in `pcb/kicad/`. `pcb/kicad/drc_v2.rpt` reports **0 DRC violations + 0 unconnected pads**, and previously ignored DRC checks are re-enabled. `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` were regenerated from the repaired v2 board. No physical unit has been built yet. |
 | **Low-cost prototype option** | 💡 Skip the custom PCB and build a bench prototype with an off-the-shelf **ESP32-S3-DevKitC-1 N8R2** and common modules: see [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md). |
 
 The earlier dual-bowl design (v1) is kept locally by the author and is not part of this repository.
@@ -84,7 +84,7 @@ This project is looking for makers and hardware enthusiasts to help bring it int
 
 - **Makers with a 3D printer:** print the 17 parts in `3d/stl/` (PETG) and test-fit them; report clearances, 96T/16T gear mesh, and gate breakaway force. A 256 mm bed can use the splits in `3d/stl/split256/` for `base`, `dome_lower`, `dome_upper`, and `service_deck`. The largest split piece is 243.00 mm in XY.
 - **ESP32 developers:** flash [`catfeeder_v2_esp32s3_n8r2_merged.bin`](firmware/cat_feeder_esp32s3/prebuilt/catfeeder_v2_esp32s3_n8r2_merged.bin) to an ESP32-S3-DevKitC-1 N8R2 and bench-test with the modules in [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md).
-- **PCB / hardware engineers:** clean up the 302 DRC violations and 6 unconnected `+3V3` pads in `pcb/kicad/board.kicad_pcb`, re-enable ignored checks, and regenerate v2 Gerber / BOM / CPL files.
+- **PCB / hardware engineers:** review the repaired `pcb/kicad/board.kicad_pcb` and the regenerated v2 Gerber / BOM / CPL files before fabrication.
 - **Anyone:** open an issue with questions, photos, or fixes. Pull requests are welcome.
 
 ## Repository layout
@@ -158,14 +158,14 @@ flowchart LR
 | --- | --- |
 | **3D 结构（FreeCAD）** | ✅ 设计完成，❌ 尚未打印。17 个参数化 v2 零件（`.FCStd` / `.step` / `.stl`）+ 整机装配 `3d/assembly/catfeeder_assembly_v2.step`。`docs/assembly_check_v2.md` 记录 **0 处未裁决干涉**。 |
 | **固件（ESP32-S3）** | ✅ 已实现并预编译 `.bin`，❌ 尚未上板实测。v2 状态机见 `STATE_TABLE.md`，`pin_check.py` 校验 22/22 引脚与 v2 网表一致，预编译合并固件位于 `firmware/cat_feeder_esp32s3/prebuilt/`。 |
-| **4 层定制 PCB（KiCad 10）** | ⚠️ **进行中 —— 不能直接打板。** `pcb/kicad/drc_v2.rpt`：**302 条 DRC 违规 + 6 处 `+3V3` 未连接焊盘**，另有 13 项 DRC 检查目前被忽略。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 与归档的 **v1** 输出完全相同，**请勿直接送厂**。 |
+| **4 层定制 PCB（KiCad 10）** | ✅ DRC 已清洁，可供打板评审。`pcb/kicad/drc_v2.rpt`：**0 条 DRC 违规 + 0 处未连接**，原先忽略的 DRC 检查已重新启用。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 已从修复后的 v2 板重新导出。尚未实物装机。 |
 | **低成本原型方案** | 💡 先不打定制 PCB，直接用 **ESP32-S3-DevKitC-1 N8R2** 加现成模块搭原型，见 [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md)。 |
 
 ## 欢迎参与（征集首位实测复刻者）
 
 - **有 3D 打印机的 maker / 博主：** 用 PETG 打印 `3d/stl/` 的 17 个零件试装，反馈间隙、96T/16T 齿轮啮合与进食门脱离力。
 - **ESP32 开发者：** 直接刷入 [`catfeeder_v2_esp32s3_n8r2_merged.bin`](firmware/cat_feeder_esp32s3/prebuilt/catfeeder_v2_esp32s3_n8r2_merged.bin)，按 [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md) 做台架测试。
-- **PCB / 硬件工程师：** 帮忙清理 `pcb/kicad/board.kicad_pcb` 中的 302 条 DRC 和 6 处 `+3V3` 未连接，重新导出 v2 的 Gerber / BOM / CPL。
+- **PCB / 硬件工程师：** 打板前请评审已修复的 `pcb/kicad/board.kicad_pcb` 以及重新导出的 v2 Gerber / BOM / CPL。
 - **所有人：** 欢迎提 Issue 或 Pull Request。
 
 ## 许可证

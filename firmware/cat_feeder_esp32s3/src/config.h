@@ -60,7 +60,7 @@
 // ---------------- 进食门 SG90（LEDC 50Hz） ----------------
 #define SERVO1_PIN 9
 #define SERVO_FREQ_HZ 50
-// TODO: CALIBRATE: 实测舵机脉宽（µs）：关门=门弧全盖口；开门=门摆 44° 全开
+// TODO: CALIBRATE: 实测舵机脉宽（µs）：关门=门弧全盖口；开门=门摆 42° 全开
 #define SERVO_OPEN_US 2000
 #define SERVO_CLOSE_US 1000
 #define GATE_MOVE_MS 1500             // 行程时间窗（超窗 = 受阻）
