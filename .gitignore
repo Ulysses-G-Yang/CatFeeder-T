@@ -11,3 +11,6 @@ firmware/**/firmware.elf
 firmware/**/firmware.map
 .DS_Store
 Thumbs.db
+
+3d/render_promo/_frames/
+3d/render_promo/_test_iso.png

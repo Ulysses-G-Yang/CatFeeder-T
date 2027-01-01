@@ -27,14 +27,22 @@
 
 // ---------------- 定量转子 28BYJ-48（ULN2003） ----------------
 #define ST1_PINS {4, 5, 6, 7}
-#define STEPS_PER_REV 2048
+// Half-step drive: 28BYJ-48 is 1:64, so one output revolution is 4096 half-steps.
+// 4096 is not divisible by 6; do not use integer STEPS_PER_REV / POCKET_COUNT.
+// Pocket i uses round((i+1)*STEPS_PER_REV/POCKET_COUNT) - round(i*STEPS_PER_REV/POCKET_COUNT).
+#define STEPS_PER_REV 4096
 #define POCKET_COUNT 6
-#define POCKET_STEPS (STEPS_PER_REV / POCKET_COUNT)
-#define STEPPER_MIN_DELAY_US 900
-#define STEPPER_MAX_DELAY_US 320
+// STEPPER_MIN_DELAY_US = start/slow delay; STEPPER_MAX_DELAY_US = cruise/fast delay.
+// Starting values only. TODO: CALIBRATE on a physical 28BYJ-48; not bench-verified.
+#define STEPPER_MIN_DELAY_US 1800
+#define STEPPER_MAX_DELAY_US 1000
 #define HALL1_PIN 8                   // 转子索引（低 = 磁铁到位）
+// One rotor revolution at the delays above is about 4.26 s of commanded step time.
+// HALL1 sees one magnet per revolution, so the longest gap between hall edges is
+// about one revolution. 6000 ms stays longer than that estimate. Recheck after
+// physical speed calibration.
 #define JAM_TIMEOUT_MS 6000
-#define JAM_REVERSE_STEPS (POCKET_STEPS / 3)
+#define JAM_REVERSE_STEPS 227         // about 1/3 of a nominal 682-step pocket
 #define JAM_MAX_RETRIES 3
 
 // ---------------- 转盘 N20 闭环（L9110S + AB 磁编码 + TIDX 槽位霍尔） ----------------

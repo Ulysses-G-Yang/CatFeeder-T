@@ -95,6 +95,7 @@ This project is looking for makers and hardware enthusiasts to help bring it int
 | `3d/stl/`, `3d/step/` | 17 printable v2 parts; 256 mm splits of the four oversized parts are in `3d/stl/split256/` and `3d/step/split256/` |
 | `3d/assembly/` | Full v2 assembly (`catfeeder_assembly_v2.FCStd`, `.step`); notes in `3d/assembly.md` |
 | `3d/render_v2/` | High-contrast shaded v2 renders. (`3d/render/` and `docs/img/` are older v1 images) |
+| `3d/render_promo/` | Blender model renders for presentation. These are not photographs of a physical unit. |
 | `firmware/cat_feeder_esp32s3/` | ESP32-S3 firmware (PlatformIO / Arduino), `pin_check.py`, `fw_build.sh`, `STATE_TABLE.md`, and `prebuilt/` `.bin` images |
 | `pcb/` | `gen_schematic.py`, `gen_board.py`, `netlist.py`, KiCad project in `pcb/kicad/`, DRC/ERC reports |
 | `docs/` | Architecture (`architecture_v2.md`), prototype wiring, flashing/usage guide, assembly check, calibration, safety, RFID notes |

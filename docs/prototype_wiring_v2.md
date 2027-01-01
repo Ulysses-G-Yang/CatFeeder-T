@@ -24,7 +24,7 @@ so the existing firmware can be used without changing any pin definitions.
 | --- | --- | --- | --- |
 | MCU / 主控 | `ESP32-S3-DevKitC-1 N8R2` | 1 | **Buy N8R2 (quad / 四线 PSRAM).** Avoid R8 (octal PSRAM) boards: octal PSRAM occupies GPIO35, which the firmware uses for BTN2. An ESP32-S3 screw-terminal expansion board is optional but sturdier than jumper wires. / 不要买 R8（八线 PSRAM 会占用 GPIO35）。可另配螺丝端子扩展板。 |
 | RFID | `JY-L601A` 125 kHz reader module + antenna | 1 set | UART output, EM4100 compatible. / 确认 UART 串口输出、支持 EM4100。 |
-| Cat tags / 猫咪标签 | `125 kHz EM4100` pet collar tag | per cat | Diameter **≥ 30 mm** for reliable read range. / 直径 ≥30 mm 读距更稳。 |
+| Cat tags / 猫咪标签 | `125 kHz EM4100` pet collar tag | 1 per cat / 每只猫 1 个 | Diameter **≥ 30 mm** for reliable read range. / 直径 ≥30 mm 读距更稳。每只猫需要自己的项圈标签。 |
 | Weighing / 称重 | `YZC-133` load cell (1–5 kg; 2 kg recommended) + `HX711` module | 1 set | HX711 module with headers pre-soldered. |
 | Dispensing rotor / 出粮转子 | `28BYJ-48` 5 V stepper + `ULN2003` driver board | 1 set | Common 5 V kit. |
 | Turntable drive / 转盘驱动 | `N20` gear motor, **5 V/6 V, 1:50, with AB magnetic encoder** | 1 | The AB encoder is required: the firmware uses it for closed-loop positioning and stall detection. / 必须带 AB 相编码器。 |
@@ -33,7 +33,9 @@ so the existing firmware can be used without changing any pin definitions.
 | Index / presence | `A3144` Hall sensor module (3-pin, with LED) | 2 | One for the rotor index, one for the 6-slot turntable index. Plus **7 small magnets** (1 rotor + 6 turntable). |
 | Presence / 红外在场 | `FC-51` IR obstacle sensor module | 1 | Mounted at the feeding opening. |
 | Display & alert | `0.96" OLED` (SSD1306, I2C, 4-pin) + 3-pin **active-high buzzer module** | 1 each | Use a buzzer module with a transistor driver. The WS2812 can be the RGB LED already on the DevKitC-1 (`GPIO48`). |
-| Power & wiring / 供电与线材 | `5 V 3 A` (or 5 V 4 A) adapter + DC jack pigtail + jumper wires (M-F / F-F) + `1 kΩ` / `2 kΩ` resistors | 1 set | Prototype runs on **5 V** only. The resistors form the 5 V → 3.3 V divider for the RFID UART TX. |
+| Power / 供电 | `5 V 3 A` supply + DC jack pigtail | 1 | **Dev-board prototype only.** This 5 V supply is not the custom-PCB supply. Do not use the PCB's 12 V 2 A adapter on the bare prototype wiring in this guide. / 仅用于开发板原型。不能和定制板的 12 V 2 A 适配器互换。 |
+| USB cable / 数据线 | data-capable USB cable matching the DevKitC-1 port | 1 | Charge-only cables will not enumerate a serial port. / 仅充电线无法烧录。 |
+| Wiring / 线材 | jumper wires (M-F / F-F) + `1 kΩ` / `2 kΩ` resistors | 1 set | The resistors form the 5 V → 3.3 V divider for the RFID UART TX. |
 
 When the bench prototype works and you move it into the printed enclosure, add
 2× `608ZZ` bearings, an M8 spindle bolt and M3/M5 fasteners.
@@ -46,7 +48,7 @@ When the bench prototype works and you move it into the printed enclosure, add
 | Module / 模块 | Module pin / 模块引脚 | Connect to / 接到 | Notes / 备注 |
 | --- | --- | --- | --- |
 | JY-L601A (RFID) | `VCC` / `GND` / `TX` | `5V` / `GND` / **via 1 kΩ + 2 kΩ divider → `GPIO13`** (`RFID1_RX_PIN`) | For the prototype, power `VCC` directly from 5 V and skip the `GPIO14` (`RFID1_GATE_PIN`) power gate. / 原型阶段 VCC 直连 5V，跳过 GPIO14 省电门控。 |
-| FC-51 (IR) | `VCC` / `GND` / `OUT` | `3.3V` / `GND` / **`GPIO10`** (`IR1_PIN`) | Firmware treats HIGH = cat present. If the polarity is reversed on your module, the firmware logic needs a one-line change. |
+| FC-51 (IR) | `VCC` / `GND` / `OUT` | `3.3V` / `GND` / **`GPIO10`** (`IR1_PIN`) | Current firmware treats **HIGH = cat present**. This polarity has not been measured on a physical module. During assembly, check whether the module outputs high or low when obstructed. Change the firmware only if that measurement disagrees. Do not invert the firmware first. |
 | HX711 (weighing) | `VCC` / `GND` / `SCK` / `DT` | `3.3V` / `GND` / **`GPIO11`** (`HX1_SCK_PIN`) / **`GPIO12`** (`HX1_DOUT_PIN`) | Wire the load cell red/black/white/green leads to HX711 `E+`/`E-`/`A-`/`A+` as silkscreened. |
 | ULN2003 (rotor) | `5V` / `GND` / `IN1..IN4` | `5V` / `GND` / **`GPIO4, 5, 6, 7`** (`ST1_PINS`) | Plug the 28BYJ-48 connector into the driver board. |
 | Hall #1 (rotor index) | `VCC` / `GND` / `DO` | `3.3V` / `GND` / **`GPIO8`** (`HALL1_PIN`) | Output goes LOW when the magnet is near. |

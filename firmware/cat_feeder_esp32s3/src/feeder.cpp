@@ -1,6 +1,7 @@
 #include "feeder.h"
 #include "ui.h"
 #include "store.h"
+#include <math.h>
 
 // g_cats/g_catCount 属主 = store.cpp（rfid.h 已 extern 声明）
 extern Rfid rfidMain;                 // main.cpp 定义
@@ -72,7 +73,8 @@ bool Feeder::gateClosedSafe() {
 }
 
 int Feeder::gramsToPockets(float g) {
-    int n = (int)((g + GRAMS_PER_POCKET * 0.5f) / GRAMS_PER_POCKET + 0.5f);
+    // Round once: nearest pocket count for g / GRAMS_PER_POCKET, then clamp 1..8.
+    int n = (int)floorf(g / GRAMS_PER_POCKET + 0.5f);
     return constrain(n, 1, 8);
 }
 
