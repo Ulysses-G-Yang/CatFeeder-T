@@ -50,6 +50,10 @@ int Rotor::stepsForPockets(int n) const {
 }
 
 StepResult Rotor::runPockets(int n, void (*onIdle)()) {
+    if (n <= 0) {
+        powerOff();                                // idle: 28BYJ-48 coils de-energized
+        return StepResult::OK;
+    }
     int remaining = stepsForPockets(n);
     int jams = 0;
     while (remaining > 0) {
@@ -81,7 +85,10 @@ StepResult Rotor::runPockets(int n, void (*onIdle)()) {
 
         powerOff();
         jams++;
-        if (jams > JAM_MAX_RETRIES) return StepResult::JAM;
+        if (jams > JAM_MAX_RETRIES) {
+            powerOff();
+            return StepResult::JAM;
+        }
         for (int k = 0; k < JAM_REVERSE_STEPS; k++) {   // 反转脱困
             stepHalf(-1);
             delayMicroseconds(STEPPER_MIN_DELAY_US);
@@ -92,5 +99,6 @@ StepResult Rotor::runPockets(int n, void (*onIdle)()) {
         // retry remaining motion; do not report success after reverse
     }
     _pocketIndex = (_pocketIndex + n) % POCKET_COUNT;
+    powerOff();                                    // de-energize coils after normal completion
     return StepResult::OK;                         // only after the requested pockets completed
 }
