@@ -16,11 +16,14 @@ private:
     void stepHalf(int dir);
     void applyCoil(uint8_t pattern);
     bool waitForHallEdge(uint32_t timeoutMs, void (*onIdle)());
+    int stepsForPocket(int pocketIndex) const;
+    int stepsForPockets(int n) const;
     uint8_t _pins[4];
     uint8_t _hall;
     uint8_t _seqIdx = 0;
     long _pos = 0;
     uint8_t _lastHall = 0;
+    int _pocketIndex = 0;                    // cumulative pocket count for remainder distribution
 };
 
 // 半步序列（单-双相励磁，扭矩均匀）
