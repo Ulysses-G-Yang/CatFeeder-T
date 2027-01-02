@@ -2,16 +2,16 @@
 	(version "E")
 	(design
 		(source "design.kicad_sch")
-		(date "2026-11-19T11:06:58")
-		(tool "Eeschema 10.0.8")
+		(date "2027-01-02T05:06:03")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu24.04.1")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "CatFeeder-2S multi-cat RFID feeder")
+				(title "CatFeeder-T turntable multi-cat RFID feeder")
 				(company)
-				(rev "1.0")
+				(rev "2.0")
 				(date "2026-11-19")
 				(source "design.kicad_sch")
 				(comment
@@ -57,14 +57,14 @@
 		(comp
 			(ref "C1")
 			(value "470uF/16V")
-			(footprint "Capacitor_SMD:CP_Elec_8x10.2")
+			(footprint "Capacitor_SMD:CP_Elec_8x10.5")
 			(fields
 				(field
 					(name "Manufacturer") "Rubycon")
 				(field
 					(name "MPN") "16PK470MEFC8X10")
 				(field
-					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.2")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.5")
 				(field
 					(name "Datasheet")
 				)
@@ -87,11 +87,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -153,11 +153,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -189,14 +189,14 @@
 		(comp
 			(ref "C3")
 			(value "470uF/10V")
-			(footprint "Capacitor_SMD:CP_Elec_8x10.2")
+			(footprint "Capacitor_SMD:CP_Elec_8x10.5")
 			(fields
 				(field
 					(name "Manufacturer") "Rubycon")
 				(field
 					(name "MPN") "10PK470MEFC8X10")
 				(field
-					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.2")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.5")
 				(field
 					(name "Datasheet")
 				)
@@ -219,11 +219,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -285,11 +285,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -351,11 +351,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -417,11 +417,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -483,11 +483,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -519,14 +519,14 @@
 		(comp
 			(ref "C8")
 			(value "470uF/10V")
-			(footprint "Capacitor_SMD:CP_Elec_8x10.2")
+			(footprint "Capacitor_SMD:CP_Elec_8x10.5")
 			(fields
 				(field
 					(name "Manufacturer") "Rubycon")
 				(field
 					(name "MPN") "10PK470MEFC8X10")
 				(field
-					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.2")
+					(name "Footprint") "Capacitor_SMD:CP_Elec_8x10.5")
 				(field
 					(name "Datasheet")
 				)
@@ -549,11 +549,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -615,11 +615,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -633,7 +633,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000014b")
+			(tstamps "00000000-0000-0000-0000-000000000145")
 			(units
 				(unit
 					(name "A")
@@ -681,11 +681,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -699,7 +699,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000152")
+			(tstamps "00000000-0000-0000-0000-00000000014c")
 			(units
 				(unit
 					(name "A")
@@ -747,11 +747,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -765,7 +765,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000000fb")
+			(tstamps "00000000-0000-0000-0000-0000000000f5")
 			(units
 				(unit
 					(name "A")
@@ -813,11 +813,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -831,73 +831,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001f3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C13")
-			(value "100n")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10B104KB8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10B104KB8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002dd")
+			(tstamps "00000000-0000-0000-0000-0000000001ed")
 			(units
 				(unit
 					(name "A")
@@ -945,11 +879,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -963,73 +897,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000024f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C15")
-			(value "100n")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10B104KB8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10B104KB8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000339")
+			(tstamps "00000000-0000-0000-0000-000000000249")
 			(units
 				(unit
 					(name "A")
@@ -1077,11 +945,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1095,73 +963,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000256")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C17")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL21A106KOQNNNE")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL21A106KOQNNNE")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000340")
+			(tstamps "00000000-0000-0000-0000-000000000250")
 			(units
 				(unit
 					(name "A")
@@ -1209,11 +1011,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1275,11 +1077,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1341,11 +1143,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1407,11 +1209,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1473,11 +1275,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1491,7 +1293,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000132")
+			(tstamps "00000000-0000-0000-0000-00000000012c")
 			(units
 				(unit
 					(name "A")
@@ -1545,11 +1347,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1563,7 +1365,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000013f")
+			(tstamps "00000000-0000-0000-0000-000000000139")
 			(units
 				(unit
 					(name "A")
@@ -1617,11 +1419,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1683,11 +1485,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1701,7 +1503,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000171")
+			(tstamps "00000000-0000-0000-0000-00000000016b")
 			(units
 				(unit
 					(name "A")
@@ -1710,19 +1512,19 @@
 							(num "SH")
 						)
 						(pin
-							(num "A1")
-						)
-						(pin
-							(num "A12")
-						)
-						(pin
 							(num "B1")
 						)
 						(pin
 							(num "B12")
 						)
 						(pin
-							(num "A4")
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B9")
 						)
 						(pin
 							(num "A9")
@@ -1731,7 +1533,7 @@
 							(num "B4")
 						)
 						(pin
-							(num "B9")
+							(num "A4")
 						)
 						(pin
 							(num "A5")
@@ -1818,11 +1620,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1884,11 +1686,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1902,7 +1704,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000011e")
+			(tstamps "00000000-0000-0000-0000-000000000118")
 			(units
 				(unit
 					(name "A")
@@ -1956,11 +1758,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1974,82 +1776,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001d7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J5")
-			(value "MOTOR2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-5P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x05")
-				(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-5P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002c1")
+			(tstamps "00000000-0000-0000-0000-0000000001d1")
 			(units
 				(unit
 					(name "A")
@@ -2106,11 +1833,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2124,79 +1851,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001e7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J7")
-			(value "RFID2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-4P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x04")
-				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-4P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002d1")
+			(tstamps "00000000-0000-0000-0000-0000000001e1")
 			(units
 				(unit
 					(name "A")
@@ -2250,11 +1905,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2268,79 +1923,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000025d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J9")
-			(value "LOADCELL2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-4P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x04")
-				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-4P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000347")
+			(tstamps "00000000-0000-0000-0000-000000000257")
 			(units
 				(unit
 					(name "A")
@@ -2394,11 +1977,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2412,76 +1995,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000028c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J11")
-			(value "SERVO2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-3P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x03")
-				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-3P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000376")
+			(tstamps "00000000-0000-0000-0000-000000000286")
 			(units
 				(unit
 					(name "A")
@@ -2532,11 +2046,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2550,76 +2064,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000026a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J13")
-			(value "HALL2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-3P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x03")
-				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-3P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000354")
+			(tstamps "00000000-0000-0000-0000-000000000264")
 			(units
 				(unit
 					(name "A")
@@ -2670,11 +2115,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2688,76 +2133,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000027b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J15")
-			(value "IR2")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-			(fields
-				(field
-					(name "Manufacturer") "CJT")
-				(field
-					(name "MPN") "PH2.0-3P")
-				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x03")
-				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Manufacturer")
-				(value "CJT")
-			)
-			(property
-				(name "MPN")
-				(value "PH2.0-3P")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000365")
+			(tstamps "00000000-0000-0000-0000-000000000275")
 			(units
 				(unit
 					(name "A")
@@ -2808,11 +2184,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2826,7 +2202,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000016a")
+			(tstamps "00000000-0000-0000-0000-000000000164")
 			(units
 				(unit
 					(name "A")
@@ -2836,6 +2212,213 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J17")
+			(value "MOTOR_TT")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Manufacturer") "CJT")
+				(field
+					(name "MPN") "PH2.0-2P")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CJT")
+			)
+			(property
+				(name "MPN")
+				(value "PH2.0-2P")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J18")
+			(value "ENC_TT")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Manufacturer") "CJT")
+				(field
+					(name "MPN") "PH2.0-4P")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CJT")
+			)
+			(property
+				(name "MPN")
+				(value "PH2.0-4P")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J19")
+			(value "TIDX")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Manufacturer") "CJT")
+				(field
+					(name "MPN") "PH2.0-3P")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x03")
+				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "CJT")
+			)
+			(property
+				(name "MPN")
+				(value "PH2.0-3P")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
 						)
 					)
 				)
@@ -2874,11 +2457,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2940,11 +2523,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2958,7 +2541,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000380")
+			(tstamps "00000000-0000-0000-0000-0000000002db")
 			(units
 				(unit
 					(name "A")
@@ -2999,11 +2582,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3017,7 +2600,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000381")
+			(tstamps "00000000-0000-0000-0000-0000000002dc")
 			(units
 				(unit
 					(name "A")
@@ -3058,11 +2641,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3076,7 +2659,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000382")
+			(tstamps "00000000-0000-0000-0000-0000000002dd")
 			(units
 				(unit
 					(name "A")
@@ -3117,11 +2700,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3135,7 +2718,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000383")
+			(tstamps "00000000-0000-0000-0000-0000000002de")
 			(units
 				(unit
 					(name "A")
@@ -3176,11 +2759,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3190,72 +2773,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000219")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "G")
-						)
-						(pin
-							(num "D")
-						)
-						(pin
-							(num "S")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q2")
-			(value "AO3401")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(fields
-				(field
-					(name "Manufacturer") "AOS")
-				(field
-					(name "MPN") "AO3401A")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "Q_PMOS")
-				(description "P-MOSFET transistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "AOS")
-			)
-			(property
-				(name "MPN")
-				(value "AO3401A")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "PMOS P-MOS")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-000000000303")
+			(tstamps "00000000-0000-0000-0000-000000000213")
 			(units
 				(unit
 					(name "A")
@@ -3306,11 +2824,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3320,7 +2838,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000160")
+			(tstamps "00000000-0000-0000-0000-00000000015a")
 			(units
 				(unit
 					(name "A")
@@ -3371,11 +2889,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3385,72 +2903,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000208")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "G")
-						)
-						(pin
-							(num "D")
-						)
-						(pin
-							(num "S")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "Q5")
-			(value "AO3400")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(fields
-				(field
-					(name "Manufacturer") "AOS")
-				(field
-					(name "MPN") "AO3400A")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "Q_NMOS")
-				(description "N-MOSFET transistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "AOS")
-			)
-			(property
-				(name "MPN")
-				(value "AO3400A")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "NMOS N-MOS")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002f2")
+			(tstamps "00000000-0000-0000-0000-000000000202")
 			(units
 				(unit
 					(name "A")
@@ -3501,11 +2954,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3519,7 +2972,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000019e")
+			(tstamps "00000000-0000-0000-0000-000000000198")
 			(units
 				(unit
 					(name "A")
@@ -3567,11 +3020,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3585,7 +3038,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001a5")
+			(tstamps "00000000-0000-0000-0000-00000000019f")
 			(units
 				(unit
 					(name "A")
@@ -3633,11 +3086,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3651,73 +3104,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001fa")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R4")
-			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "MPN") "RC0603FR-071KL")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-071KL")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002e4")
+			(tstamps "00000000-0000-0000-0000-0000000001f4")
 			(units
 				(unit
 					(name "A")
@@ -3765,11 +3152,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3783,73 +3170,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000201")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R6")
-			(value "2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "MPN") "RC0603FR-072KL")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-072KL")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002eb")
+			(tstamps "00000000-0000-0000-0000-0000000001fb")
 			(units
 				(unit
 					(name "A")
@@ -3897,11 +3218,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3915,73 +3236,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000274")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R8")
-			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "MPN") "RC0603FR-0710KL")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-0710KL")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-00000000035e")
+			(tstamps "00000000-0000-0000-0000-00000000026e")
 			(units
 				(unit
 					(name "A")
@@ -4029,11 +3284,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4047,73 +3302,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000285")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R10")
-			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "MPN") "RC0603FR-0710KL")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-0710KL")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-00000000036f")
+			(tstamps "00000000-0000-0000-0000-00000000027f")
 			(units
 				(unit
 					(name "A")
@@ -4161,11 +3350,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4179,7 +3368,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000159")
+			(tstamps "00000000-0000-0000-0000-000000000153")
 			(units
 				(unit
 					(name "A")
@@ -4227,11 +3416,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4245,7 +3434,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-00000000012b")
+			(tstamps "00000000-0000-0000-0000-000000000125")
 			(units
 				(unit
 					(name "A")
@@ -4293,11 +3482,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4311,7 +3500,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000110")
+			(tstamps "00000000-0000-0000-0000-00000000010a")
 			(units
 				(unit
 					(name "A")
@@ -4359,11 +3548,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4377,7 +3566,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000117")
+			(tstamps "00000000-0000-0000-0000-000000000111")
 			(units
 				(unit
 					(name "A")
@@ -4425,11 +3614,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4443,73 +3632,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000212")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R16")
-			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(fields
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "MPN") "RC0603FR-0710KL")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-0710KL")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-0000000002fc")
+			(tstamps "00000000-0000-0000-0000-00000000020c")
 			(units
 				(unit
 					(name "A")
@@ -4557,11 +3680,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4575,7 +3698,205 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000000f4")
+			(tstamps "00000000-0000-0000-0000-0000000000ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002c3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "design")
+			)
+			(property
+				(name "Sheetfile")
+				(value "design.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000000002d4")
 			(units
 				(unit
 					(name "A")
@@ -4623,11 +3944,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4637,7 +3958,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000102")
+			(tstamps "00000000-0000-0000-0000-0000000000fc")
 			(units
 				(unit
 					(name "A")
@@ -4685,11 +4006,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4699,7 +4020,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000109")
+			(tstamps "00000000-0000-0000-0000-000000000103")
 			(units
 				(unit
 					(name "A")
@@ -4747,11 +4068,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -4831,10 +4152,10 @@
 							(num "41")
 						)
 						(pin
-							(num "1")
+							(num "40")
 						)
 						(pin
-							(num "40")
+							(num "1")
 						)
 						(pin
 							(num "37")
@@ -4930,11 +4251,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -5005,11 +4326,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -5074,117 +4395,17 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000223")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "16")
-						)
-						(pin
-							(num "15")
-						)
-						(pin
-							(num "14")
-						)
-						(pin
-							(num "13")
-						)
-						(pin
-							(num "12")
-						)
-						(pin
-							(num "11")
-						)
-						(pin
-							(num "10")
-						)
-						(pin
-							(num "9")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U5")
-			(value "HX711")
-			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-			(fields
-				(field
-					(name "Manufacturer") "Avia")
-				(field
-					(name "MPN") "HX711")
-				(field
-					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "catfeeder")
-				(part "HX711")
-				(description "")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Avia")
-			)
-			(property
-				(name "MPN")
-				(value "HX711")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "00000000-0000-0000-0000-00000000030d")
+			(tstamps "00000000-0000-0000-0000-00000000021d")
 			(units
 				(unit
 					(name "A")
@@ -5274,11 +4495,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
+				(value "design.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -5292,7 +4513,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-0000000001ac")
+			(tstamps "00000000-0000-0000-0000-0000000001a6")
 			(units
 				(unit
 					(name "A")
@@ -5350,16 +4571,16 @@
 			)
 		)
 		(comp
-			(ref "U7")
-			(value "ULN2003A")
-			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+			(ref "U8")
+			(value "L9110S")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(fields
 				(field
-					(name "Manufacturer") "TI")
+					(name "Manufacturer") "UTC")
 				(field
-					(name "MPN") "ULN2003A")
+					(name "MPN") "L9110S")
 				(field
-					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet")
 				)
@@ -5368,39 +4589,31 @@
 				)
 			)
 			(libsource
-				(lib "Transistor_Array")
-				(part "ULN2003A")
-				(description "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16")
+				(lib "catfeeder")
+				(part "L9110S")
+				(description "")
 			)
 			(property
 				(name "Manufacturer")
-				(value "TI")
+				(value "UTC")
 			)
 			(property
 				(name "MPN")
-				(value "ULN2003A")
+				(value "L9110S")
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "design")
 			)
 			(property
 				(name "Sheetfile")
-				(value "kicad/design.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "darlington transistor array")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* SSOP*4.4x5.2mm*P0.65mm* TSSOP*4.4x5mm*P0.65mm* SOIC*W*5.3x10.2mm*P1.27mm*")
+				(value "design.kicad_sch")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000296")
+			(tstamps "00000000-0000-0000-0000-000000000290")
 			(units
 				(unit
 					(name "A")
@@ -5418,40 +4631,16 @@
 							(num "4")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
+							(num "8")
 						)
 						(pin
 							(num "7")
 						)
 						(pin
-							(num "8")
+							(num "6")
 						)
 						(pin
-							(num "9")
-						)
-						(pin
-							(num "16")
-						)
-						(pin
-							(num "15")
-						)
-						(pin
-							(num "14")
-						)
-						(pin
-							(num "13")
-						)
-						(pin
-							(num "12")
-						)
-						(pin
-							(num "11")
-						)
-						(pin
-							(num "10")
+							(num "5")
 						)
 					)
 				)
@@ -6682,8 +5871,116 @@
 				)
 			)
 		)
+		(libpart
+			(lib "catfeeder")
+			(part "L9110S")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IA")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "IB")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "OA")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "OB")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
 	)
-	(libraries)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "LED")
+			(uri "${KICAD_SYMBOL_DIR}/LED.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
+			(logical "RF_Module")
+			(uri "${KICAD_SYMBOL_DIR}/RF_Module.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Linear")
+			(uri "${KICAD_SYMBOL_DIR}/Regulator_Linear.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Switching")
+			(uri "${KICAD_SYMBOL_DIR}/Regulator_Switching.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+		(library
+			(logical "Transistor_Array")
+			(uri "${KICAD_SYMBOL_DIR}/Transistor_Array.kicad_sym")
+		)
+		(library
+			(logical "catfeeder")
+			(uri "${KICAD_SYMBOL_DIR}/power.kicad_sym")
+		)
+	)
 	(nets
 		(net
 			(code "1")
@@ -6696,11 +5993,6 @@
 			)
 			(node
 				(ref "C14")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C15")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -6742,14 +6034,15 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "J3")
-				(pin "2")
-				(pinfunction "Pin_2_2")
+				(ref "J18")
+				(pin "1")
+				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R10")
+				(ref "J3")
 				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -6768,12 +6061,22 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R7")
+				(ref "R18")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R8")
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -6800,12 +6103,6 @@
 				(pinfunction "DVDD_16")
 				(pintype "passive")
 			)
-			(node
-				(ref "U5")
-				(pin "16")
-				(pinfunction "DVDD_16")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "2")
@@ -6813,11 +6110,6 @@
 			(class "Default")
 			(node
 				(ref "C16")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C17")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -6848,19 +6140,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J11")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "J12")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J13")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
@@ -6872,13 +6152,13 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J15")
+				(ref "J16")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "J16")
+				(ref "J19")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
@@ -6890,19 +6170,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J5")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J8")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J9")
 				(pin "1")
 				(pinfunction "Pin_1_1")
 				(pintype "passive")
@@ -6920,18 +6188,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q2")
-				(pin "S")
-				(pinfunction "S_S")
-				(pintype "passive")
-			)
-			(node
 				(ref "R15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R16")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -6960,27 +6217,15 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U5")
-				(pin "1")
-				(pinfunction "VSUP_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "3")
-				(pinfunction "AVDD_3")
-				(pintype "passive")
-			)
-			(node
 				(ref "U6")
 				(pin "9")
 				(pinfunction "COM_9")
 				(pintype "passive")
 			)
 			(node
-				(ref "U7")
-				(pin "9")
-				(pinfunction "COM_9")
+				(ref "U8")
+				(pin "8")
+				(pinfunction "VCC_8")
 				(pintype "passive")
 			)
 		)
@@ -7024,28 +6269,6 @@
 		)
 		(net
 			(code "5")
-			(name "5V_RF2")
-			(class "Default")
-			(node
-				(ref "C13")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J7")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "D")
-				(pinfunction "D_D")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "6")
 			(name "12V_F")
 			(class "Default")
 			(node
@@ -7061,7 +6284,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "6")
 			(name "12V_P")
 			(class "Default")
 			(node
@@ -7088,7 +6311,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "7")
 			(name "BTN1")
 			(class "Default")
 			(node
@@ -7105,7 +6328,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "8")
 			(name "BTN2")
 			(class "Default")
 			(node
@@ -7122,7 +6345,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "9")
 			(name "BUZZ")
 			(class "Default")
 			(node
@@ -7138,7 +6361,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "10")
 			(name "BUZZ_B")
 			(class "Default")
 			(node
@@ -7154,7 +6377,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "11")
 			(name "BUZZ_C")
 			(class "Default")
 			(node
@@ -7171,7 +6394,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "12")
 			(name "CC1")
 			(class "Default")
 			(node
@@ -7187,7 +6410,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "13")
 			(name "CC2")
 			(class "Default")
 			(node
@@ -7203,7 +6426,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "14")
 			(name "DOUT1")
 			(class "Default")
 			(node
@@ -7220,24 +6443,7 @@
 			)
 		)
 		(net
-			(code "16")
-			(name "DOUT2")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "32")
-				(pinfunction "IO39_32")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U5")
-				(pin "12")
-				(pinfunction "DOUT_12")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "17")
+			(code "15")
 			(name "EN")
 			(class "Default")
 			(node
@@ -7255,6 +6461,50 @@
 				(pin "3")
 				(pinfunction "EN_3")
 				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "ENC_A")
+			(class "Default")
+			(node
+				(ref "J18")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IO17_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "ENC_B")
+			(class "Default")
+			(node
+				(ref "J18")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "IO18_11")
+				(pintype "bidirectional")
 			)
 		)
 		(net
@@ -7276,23 +6526,6 @@
 		)
 		(net
 			(code "19")
-			(name "GATE2")
-			(class "Default")
-			(node
-				(ref "Q5")
-				(pin "G")
-				(pinfunction "G_G")
-				(pintype "input")
-			)
-			(node
-				(ref "U1")
-				(pin "34")
-				(pinfunction "IO41_34")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "20")
 			(name "GND")
 			(class "Default")
 			(node
@@ -7316,27 +6549,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C13")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C14")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "C15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C16")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C17")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -7392,8 +6610,8 @@
 			)
 			(node
 				(ref "D2")
-				(pin "1")
-				(pinfunction "K_1")
+				(pin "2")
+				(pinfunction "A_2")
 				(pintype "passive")
 			)
 			(node
@@ -7445,19 +6663,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J11")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J12")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J13")
 				(pin "1")
 				(pinfunction "Pin_1_1")
 				(pintype "passive")
@@ -7469,7 +6675,13 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J15")
+				(ref "J18")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J19")
 				(pin "1")
 				(pinfunction "Pin_1_1")
 				(pintype "passive")
@@ -7493,19 +6705,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J7")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "J8")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J9")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
@@ -7523,12 +6723,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q5")
-				(pin "S")
-				(pinfunction "S_S")
-				(pintype "passive")
-			)
-			(node
 				(ref "R1")
 				(pin "2")
 				(pintype "passive")
@@ -7540,11 +6734,6 @@
 			)
 			(node
 				(ref "R5")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R6")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -7621,44 +6810,26 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U5")
-				(pin "14")
-				(pinfunction "XI_14")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "15")
-				(pinfunction "RATE_15")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "4")
-				(pinfunction "VFB_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "5")
-				(pinfunction "AGND_5")
-				(pintype "passive")
-			)
-			(node
 				(ref "U6")
 				(pin "8")
 				(pinfunction "GND_8")
 				(pintype "power_in")
 			)
 			(node
-				(ref "U7")
-				(pin "8")
-				(pinfunction "GND_8")
-				(pintype "power_in")
+				(ref "U8")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
 			)
 		)
 		(net
-			(code "21")
+			(code "20")
 			(name "GT1")
 			(class "Default")
 			(node
@@ -7680,29 +6851,7 @@
 			)
 		)
 		(net
-			(code "22")
-			(name "GT2")
-			(class "Default")
-			(node
-				(ref "Q2")
-				(pin "G")
-				(pinfunction "G_G")
-				(pintype "input")
-			)
-			(node
-				(ref "Q5")
-				(pin "D")
-				(pinfunction "D_D")
-				(pintype "passive")
-			)
-			(node
-				(ref "R16")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "23")
+			(code "21")
 			(name "HALL1")
 			(class "Default")
 			(node
@@ -7724,29 +6873,7 @@
 			)
 		)
 		(net
-			(code "24")
-			(name "HALL2")
-			(class "Default")
-			(node
-				(ref "J13")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R8")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "23")
-				(pinfunction "IO21_23")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "25")
+			(code "22")
 			(name "IR1")
 			(class "Default")
 			(node
@@ -7768,29 +6895,7 @@
 			)
 		)
 		(net
-			(code "26")
-			(name "IR2")
-			(class "Default")
-			(node
-				(ref "J15")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R10")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "24")
-				(pinfunction "IO47_24")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "27")
+			(code "23")
 			(name "LC1_AN")
 			(class "Default")
 			(node
@@ -7807,7 +6912,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "24")
 			(name "LC1_AP")
 			(class "Default")
 			(node
@@ -7824,41 +6929,7 @@
 			)
 		)
 		(net
-			(code "29")
-			(name "LC2_AN")
-			(class "Default")
-			(node
-				(ref "J9")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "7")
-				(pinfunction "INA-_7")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "30")
-			(name "LC2_AP")
-			(class "Default")
-			(node
-				(ref "J9")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "8")
-				(pinfunction "INA+_8")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "31")
+			(code "25")
 			(name "M1_A")
 			(class "Default")
 			(node
@@ -7875,7 +6946,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "26")
 			(name "M1_B")
 			(class "Default")
 			(node
@@ -7892,7 +6963,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "27")
 			(name "M1_C")
 			(class "Default")
 			(node
@@ -7909,7 +6980,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "28")
 			(name "M1_D")
 			(class "Default")
 			(node
@@ -7926,75 +6997,41 @@
 			)
 		)
 		(net
-			(code "35")
-			(name "M2_A")
+			(code "29")
+			(name "MTT_A")
 			(class "Default")
 			(node
-				(ref "J5")
+				(ref "J17")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "5")
+				(pinfunction "OA_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "MTT_B")
+			(class "Default")
+			(node
+				(ref "J17")
 				(pin "2")
 				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "U7")
-				(pin "16")
-				(pinfunction "O1_16")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "36")
-			(name "M2_B")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "3")
-				(pinfunction "Pin_3_3")
+				(ref "U8")
+				(pin "7")
+				(pinfunction "OB_7")
 				(pintype "passive")
 			)
-			(node
-				(ref "U7")
-				(pin "15")
-				(pinfunction "O2_15")
-				(pintype "open_collector")
-			)
 		)
 		(net
-			(code "37")
-			(name "M2_C")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "U7")
-				(pin "14")
-				(pinfunction "O3_14")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "38")
-			(name "M2_D")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "U7")
-				(pin "13")
-				(pinfunction "O4_13")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "39")
+			(code "31")
 			(name "RFID1_T")
 			(class "Default")
 			(node
@@ -8010,7 +7047,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "32")
 			(name "RFID1_TX")
 			(class "Default")
 			(node
@@ -8031,44 +7068,7 @@
 			)
 		)
 		(net
-			(code "41")
-			(name "RFID2_T")
-			(class "Default")
-			(node
-				(ref "J7")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R4")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "42")
-			(name "RFID2_TX")
-			(class "Default")
-			(node
-				(ref "R4")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R6")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "33")
-				(pinfunction "IO40_33")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "43")
+			(code "33")
 			(name "SCK1")
 			(class "Default")
 			(node
@@ -8085,24 +7085,7 @@
 			)
 		)
 		(net
-			(code "44")
-			(name "SCK2")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "31")
-				(pinfunction "IO38_31")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U5")
-				(pin "11")
-				(pinfunction "PD_SCK_11")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "45")
+			(code "34")
 			(name "SCL")
 			(class "Default")
 			(node
@@ -8124,7 +7107,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "35")
 			(name "SDA")
 			(class "Default")
 			(node
@@ -8146,7 +7129,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "36")
 			(name "SERVO1")
 			(class "Default")
 			(node
@@ -8163,24 +7146,7 @@
 			)
 		)
 		(net
-			(code "48")
-			(name "SERVO2")
-			(class "Default")
-			(node
-				(ref "J11")
-				(pin "3")
-				(pinfunction "Pin_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "35")
-				(pinfunction "IO42_35")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "49")
+			(code "37")
 			(name "ST1_IN1")
 			(class "Default")
 			(node
@@ -8197,7 +7163,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "38")
 			(name "ST1_IN2")
 			(class "Default")
 			(node
@@ -8214,7 +7180,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "39")
 			(name "ST1_IN3")
 			(class "Default")
 			(node
@@ -8231,7 +7197,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "40")
 			(name "ST1_IN4")
 			(class "Default")
 			(node
@@ -8248,81 +7214,13 @@
 			)
 		)
 		(net
-			(code "53")
-			(name "ST2_IN1")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "8")
-				(pinfunction "IO15_8")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U7")
-				(pin "1")
-				(pinfunction "I1_1")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "54")
-			(name "ST2_IN2")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "9")
-				(pinfunction "IO16_9")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U7")
-				(pin "2")
-				(pinfunction "I2_2")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "55")
-			(name "ST2_IN3")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "10")
-				(pinfunction "IO17_10")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U7")
-				(pin "3")
-				(pinfunction "I3_3")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "56")
-			(name "ST2_IN4")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "11")
-				(pinfunction "IO18_11")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U7")
-				(pin "4")
-				(pinfunction "I4_4")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "57")
+			(code "41")
 			(name "SW")
 			(class "Default")
 			(node
 				(ref "D2")
-				(pin "2")
-				(pinfunction "A_2")
+				(pin "1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
@@ -8339,7 +7237,63 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "42")
+			(name "TIDX")
+			(class "Default")
+			(node
+				(ref "J19")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "IO21_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "TT_INA")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "IO15_8")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U8")
+				(pin "1")
+				(pinfunction "IA_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "TT_INB")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "IO16_9")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U8")
+				(pin "2")
+				(pinfunction "IB_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
 			(name "USB_DM")
 			(class "Default")
 			(node
@@ -8362,7 +7316,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "46")
 			(name "USB_DP")
 			(class "Default")
 			(node
@@ -8385,7 +7339,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "47")
 			(name "WS_DI")
 			(class "Default")
 			(node
@@ -8401,7 +7355,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "48")
 			(name "WS_DI2")
 			(class "Default")
 			(node
@@ -8418,7 +7372,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "49")
 			(name "WS_IN")
 			(class "Default")
 			(node
@@ -8434,7 +7388,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "50")
 			(name "unconnected-(D7-DOUT-Pad2)")
 			(class "Default")
 			(node
@@ -8445,7 +7399,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "51")
 			(name "unconnected-(J1-RX1+-PadB11)")
 			(class "Default")
 			(node
@@ -8456,7 +7410,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "52")
 			(name "unconnected-(J1-RX1--PadB10)")
 			(class "Default")
 			(node
@@ -8467,7 +7421,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "53")
 			(name "unconnected-(J1-RX2+-PadA11)")
 			(class "Default")
 			(node
@@ -8478,7 +7432,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "54")
 			(name "unconnected-(J1-RX2--PadA10)")
 			(class "Default")
 			(node
@@ -8489,7 +7443,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "55")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -8500,7 +7454,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "56")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -8511,7 +7465,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "57")
 			(name "unconnected-(J1-TX1+-PadA2)")
 			(class "Default")
 			(node
@@ -8522,7 +7476,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "58")
 			(name "unconnected-(J1-TX1--PadA3)")
 			(class "Default")
 			(node
@@ -8533,7 +7487,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "59")
 			(name "unconnected-(J1-TX2+-PadB2)")
 			(class "Default")
 			(node
@@ -8544,7 +7498,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "60")
 			(name "unconnected-(J1-TX2--PadB3)")
 			(class "Default")
 			(node
@@ -8555,7 +7509,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "61")
 			(name "unconnected-(J1-VBUS-PadA4)")
 			(class "Default")
 			(node
@@ -8584,7 +7538,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "62")
 			(name "unconnected-(J6-Pin_4-Pad4)")
 			(class "Default")
 			(node
@@ -8595,18 +7549,7 @@
 			)
 		)
 		(net
-			(code "76")
-			(name "unconnected-(J7-Pin_4-Pad4)")
-			(class "Default")
-			(node
-				(ref "J7")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "77")
+			(code "63")
 			(name "unconnected-(U1-IO3-Pad15)")
 			(class "Default")
 			(node
@@ -8617,7 +7560,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "64")
 			(name "unconnected-(U1-IO36-Pad29)")
 			(class "Default")
 			(node
@@ -8628,7 +7571,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "65")
 			(name "unconnected-(U1-IO37-Pad30)")
 			(class "Default")
 			(node
@@ -8639,7 +7582,62 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "66")
+			(name "unconnected-(U1-IO38-Pad31)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "IO38_31")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U1-IO39-Pad32)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "IO39_32")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U1-IO40-Pad33)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "IO40_33")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U1-IO41-Pad34)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "IO41_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U1-IO42-Pad35)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "IO42_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "71")
 			(name "unconnected-(U1-IO46-Pad16)")
 			(class "Default")
 			(node
@@ -8650,7 +7648,18 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "72")
+			(name "unconnected-(U1-IO47-Pad24)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "IO47_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "73")
 			(name "unconnected-(U1-RXD0-Pad36)")
 			(class "Default")
 			(node
@@ -8661,7 +7670,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "74")
 			(name "unconnected-(U1-TXD0-Pad37)")
 			(class "Default")
 			(node
@@ -8672,7 +7681,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "75")
 			(name "unconnected-(U4-BASE-Pad2)")
 			(class "Default")
 			(node
@@ -8683,7 +7692,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "76")
 			(name "unconnected-(U4-INB+-Pad10)")
 			(class "Default")
 			(node
@@ -8694,7 +7703,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "77")
 			(name "unconnected-(U4-INB--Pad9)")
 			(class "Default")
 			(node
@@ -8705,7 +7714,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "78")
 			(name "unconnected-(U4-VBG-Pad6)")
 			(class "Default")
 			(node
@@ -8716,7 +7725,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "79")
 			(name "unconnected-(U4-XO-Pad13)")
 			(class "Default")
 			(node
@@ -8727,62 +7736,7 @@
 			)
 		)
 		(net
-			(code "88")
-			(name "unconnected-(U5-BASE-Pad2)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "2")
-				(pinfunction "BASE_2")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "89")
-			(name "unconnected-(U5-INB+-Pad10)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "10")
-				(pinfunction "INB+_10")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "90")
-			(name "unconnected-(U5-INB--Pad9)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "9")
-				(pinfunction "INB-_9")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "91")
-			(name "unconnected-(U5-VBG-Pad6)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "6")
-				(pinfunction "VBG_6")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "92")
-			(name "unconnected-(U5-XO-Pad13)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "13")
-				(pinfunction "XO_13")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "93")
+			(code "80")
 			(name "unconnected-(U6-I5-Pad5)")
 			(class "Default")
 			(node
@@ -8793,7 +7747,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "81")
 			(name "unconnected-(U6-I6-Pad6)")
 			(class "Default")
 			(node
@@ -8804,7 +7758,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "82")
 			(name "unconnected-(U6-I7-Pad7)")
 			(class "Default")
 			(node
@@ -8815,7 +7769,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "83")
 			(name "unconnected-(U6-O5-Pad12)")
 			(class "Default")
 			(node
@@ -8826,7 +7780,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "84")
 			(name "unconnected-(U6-O6-Pad11)")
 			(class "Default")
 			(node
@@ -8837,7 +7791,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "85")
 			(name "unconnected-(U6-O7-Pad10)")
 			(class "Default")
 			(node
@@ -8848,69 +7802,14 @@
 			)
 		)
 		(net
-			(code "99")
-			(name "unconnected-(U7-I5-Pad5)")
+			(code "86")
+			(name "unconnected-(U8-NC-Pad6)")
 			(class "Default")
 			(node
-				(ref "U7")
-				(pin "5")
-				(pinfunction "I5_5")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "100")
-			(name "unconnected-(U7-I6-Pad6)")
-			(class "Default")
-			(node
-				(ref "U7")
+				(ref "U8")
 				(pin "6")
-				(pinfunction "I6_6")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "101")
-			(name "unconnected-(U7-I7-Pad7)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "7")
-				(pinfunction "I7_7")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "102")
-			(name "unconnected-(U7-O5-Pad12)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "12")
-				(pinfunction "O5_12")
-				(pintype "open_collector+no_connect")
-			)
-		)
-		(net
-			(code "103")
-			(name "unconnected-(U7-O6-Pad11)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "11")
-				(pinfunction "O6_11")
-				(pintype "open_collector+no_connect")
-			)
-		)
-		(net
-			(code "104")
-			(name "unconnected-(U7-O7-Pad10)")
-			(class "Default")
-			(node
-				(ref "U7")
-				(pin "10")
-				(pinfunction "O7_10")
-				(pintype "open_collector+no_connect")
+				(pinfunction "NC_6")
+				(pintype "passive+no_connect")
 			)
 		)
 	)

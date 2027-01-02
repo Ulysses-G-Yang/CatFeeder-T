@@ -7621,24 +7621,35 @@
 		)
 		(uuid "00000000-0000-0000-0000-000000000037")
 	)
-	(global_label "SW"
-		(shape input)
+	(symbol
+		(lib_id "catfeeder:GND")
 		(at 115.57 180.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(uuid "00000000-0000-0000-0000-000000000038")
-		(property Intersheetrefs "${INTERSHEET_REFS}"
+		(property Reference "#PWR0009"
 			(at 115.57 180.34 0)
+			(effects
+				(hide yes)
+			)
+		)
+		(property Value "GND"
+			(at 115.57 182.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide)
+			)
+		)
+		(instances
+			(project "cat_feeder"
+				(path "/00000000-0000-0000-0000-0000000000ca"
+					(reference "#PWR0009")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -7653,35 +7664,24 @@
 		)
 		(uuid "00000000-0000-0000-0000-000000000039")
 	)
-	(symbol
-		(lib_id "catfeeder:GND")
-		(at 102.87 180.34 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00000000003a")
-		(property Reference "#PWR0009"
-			(at 102.87 180.34 0)
-			(effects
-				(hide yes)
+	(global_label "SW"
+		(shape output)
+		(at 102.87 180.34 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.0 1.0)
 			)
+			(justify right)
 		)
-		(property Value "GND"
-			(at 102.87 182.34 0)
+		(uuid "00000000-0000-0000-0000-00000000003a")
+		(property Intersheetrefs "${INTERSHEET_REFS}"
+			(at 102.87 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(instances
-			(project "cat_feeder"
-				(path "/00000000-0000-0000-0000-0000000000ca"
-					(reference "#PWR0009")
-					(unit 1)
-				)
+				(hide)
 			)
 		)
 	)

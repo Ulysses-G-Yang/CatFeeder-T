@@ -72,7 +72,7 @@ You can build a ~200 RMB (~$30) bench prototype with off-the-shelf modules and f
 | --- | --- |
 | **3D mechanical (FreeCAD)** | ✅ Design complete, ❌ not printed. 17 parametric v2 parts (`.FCStd` / `.step` / `.stl`) plus the full assembly `3d/assembly/catfeeder_assembly_v2.step`. `docs/assembly_check_v2.md` reports **0 unadjudicated interferences** (136 static pairs + 6-phase rotation sweep + 7 purchased-part envelopes). |
 | **Firmware (ESP32-S3)** | ✅ Implemented & precompiled, ❌ not tested on hardware. v2 state machine (`firmware/cat_feeder_esp32s3/STATE_TABLE.md`), 22/22 pins verified against the v2 netlist (`pin_check.py`), prebuilt merged `.bin` ready in `firmware/cat_feeder_esp32s3/prebuilt/`. |
-| **4-layer custom PCB (KiCad 10)** | ✅ DRC clean for fabrication review under the restored pre-PR #6 clearance requirements (Default netclass 0.20 mm, zone clearance 0.25 mm, hole clearance 0.25 mm, board-edge clearance 0.50 mm). Schematic and board sources are in `pcb/kicad/`. `pcb/kicad/drc_v2.rpt` reports **0 DRC violations + 0 unconnected pads**, and previously ignored DRC checks are re-enabled. `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` were regenerated from the repaired v2 board. No physical unit has been built yet. |
+| **4-layer custom PCB (KiCad 10)** | ✅ DRC clean for fabrication review under the restored pre-PR #6 clearance requirements (Default netclass 0.20 mm, zone clearance 0.25 mm, hole clearance 0.25 mm, board-edge clearance 0.50 mm). Schematic and board sources are in `pcb/kicad/`, with `D2` (`LM2596S-5.0` catch diode, `A=GND` / `K=SW`) polarity verified across all sources and fabrication outputs (`pcb/pcb_check.py`). `pcb/kicad/drc_v2.rpt` reports **0 DRC violations + 0 unconnected pads**, and previously ignored DRC checks are re-enabled. `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` were regenerated from the repaired v2 board. No physical unit has been built yet. |
 | **Low-cost prototype option** | 💡 Skip the custom PCB and build a bench prototype with an off-the-shelf **ESP32-S3-DevKitC-1 N8R2** and common modules: see [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md). |
 
 The earlier dual-bowl design (v1) is kept locally by the author and is not part of this repository.
@@ -97,7 +97,7 @@ This project is looking for makers and hardware enthusiasts to help bring it int
 | `3d/render_v2/` | High-contrast shaded v2 renders. (`3d/render/` and `docs/img/` are older v1 images) |
 | `3d/render_promo/` | Blender model renders for presentation. These are not photographs of a physical unit. |
 | `firmware/cat_feeder_esp32s3/` | ESP32-S3 firmware (PlatformIO / Arduino), `pin_check.py`, `fw_build.sh`, `STATE_TABLE.md`, and `prebuilt/` `.bin` images |
-| `pcb/` | `gen_schematic.py`, `gen_board.py`, `netlist.py`, KiCad project in `pcb/kicad/`, DRC/ERC reports |
+| `pcb/` | `gen_schematic.py`, `gen_board.py`, `netlist.py`, `pcb_check.py`, KiCad project in `pcb/kicad/`, DRC/ERC reports |
 | `docs/` | Architecture (`architecture_v2.md`), prototype wiring, flashing/usage guide, assembly check, calibration, safety, RFID notes |
 | `tests/test_plan.md` | Test plan (all items pending physical testing) |
 
@@ -159,7 +159,7 @@ flowchart LR
 | --- | --- |
 | **3D 结构（FreeCAD）** | ✅ 设计完成，❌ 尚未打印。17 个参数化 v2 零件（`.FCStd` / `.step` / `.stl`）+ 整机装配 `3d/assembly/catfeeder_assembly_v2.step`。`docs/assembly_check_v2.md` 记录 **0 处未裁决干涉**。 |
 | **固件（ESP32-S3）** | ✅ 已实现并预编译 `.bin`，❌ 尚未上板实测。v2 状态机见 `STATE_TABLE.md`，`pin_check.py` 校验 22/22 引脚与 v2 网表一致，预编译合并固件位于 `firmware/cat_feeder_esp32s3/prebuilt/`。 |
-| **4 层定制 PCB（KiCad 10）** | ✅ DRC 已按 PR #6 之前的间距要求清洁，可供打板评审（Default 网络类 0.20 mm、铺铜间距 0.25 mm、孔间距 0.25 mm、板边间距 0.50 mm）。`pcb/kicad/drc_v2.rpt`：**0 条 DRC 违规 + 0 处未连接**，原先忽略的 DRC 检查已重新启用。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 已从修复后的 v2 板重新导出。尚未实物装机。 |
+| **4 层定制 PCB（KiCad 10）** | ✅ DRC 已按 PR #6 之前的间距要求清洁，可供打板评审（Default 网络类 0.20 mm、铺铜间距 0.25 mm、孔间距 0.25 mm、板边间距 0.50 mm），`D2`（`LM2596S-5.0` 续流二极管，`A=GND` / `K=SW`）极性已在源脚本、原理图、网表、PCB 与制板文件间统一并由 `pcb/pcb_check.py` 校验。`pcb/kicad/drc_v2.rpt`：**0 条 DRC 违规 + 0 处未连接**，原先忽略的 DRC 检查已重新启用。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 已从修复后的 v2 板重新导出。尚未实物装机。 |
 | **低成本原型方案** | 💡 先不打定制 PCB，直接用 **ESP32-S3-DevKitC-1 N8R2** 加现成模块搭原型，见 [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md)。 |
 
 ## 欢迎参与（征集首位实测复刻者）

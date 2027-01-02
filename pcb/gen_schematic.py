@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import netlist as NL
 
-KICAD_SYMS = os.path.expandvars(
+KICAD_SYMS = os.environ.get("KICAD_SYMBOL_DIR") or os.path.expandvars(
     r"%LOCALAPPDATA%\Programs\KiCad\10.0\share\kicad\symbols")
 SHEET_VERSION = "20231120"
 
@@ -77,8 +77,26 @@ def load_lib_blocks():
         if isinstance(c["sym"], tuple):
             need.setdefault(c["sym"][0], set()).add(c["sym"][1])
     libmap = {}
+    sym_dir = KICAD_SYMS
+    if not os.path.isdir(sym_dir):
+        existing = os.path.join(HERE, "kicad", "design.kicad_sch")
+        if os.path.isfile(existing):
+            tree = parse(open(existing, encoding="utf-8").read())
+            roots = tree[0] if tree and isinstance(tree[0], list) and tree[0][0] == "kicad_sch" else []
+            libs = next((x for x in roots if isinstance(x, list) and x and x[0] == "lib_symbols"), [])
+            for top in libs[1:]:
+                if isinstance(top, list) and top and top[0] == "symbol" and ":" in unq(top[1]):
+                    libname, nm = unq(top[1]).split(":", 1)
+                    if libname in need:
+                        blk = list(top)
+                        blk[1] = q(nm)
+                        libmap[(libname, nm)] = blk
+            if libmap:
+                return libmap
+        if os.path.isdir("/usr/share/kicad/symbols"):
+            sym_dir = "/usr/share/kicad/symbols"
     for libname, names in need.items():
-        path = os.path.join(KICAD_SYMS, libname + ".kicad_sym")
+        path = os.path.join(sym_dir, libname + ".kicad_sym")
         txt = open(path, encoding="utf-8").read()
         tree = parse(txt)
         roots = tree if tree and isinstance(tree[0], list) and tree[0][0] == "kicad_symbol_lib" else tree
