@@ -5,6 +5,9 @@
 > [!IMPORTANT]
 > **Looking for the first physical builder!** I do not currently have the hardware budget or a 3D printer to assemble a physical unit, so the entire CAD assembly, precompiled ESP32-S3 firmware, and ~200 RMB (~$30) module wiring guide are open-sourced under MIT. If you enjoy 3D printing, ESP32, or multi-cat DIY projects, **please feel free to print, flash, test, fork, or build this** — photos, test logs, issues, and PRs are all warmly welcome!
 
+> [!WARNING]
+> **Do not fabricate the custom PCB yet.** The D2 diode polarity fix does not resolve the remaining power-layout issue: inductor `L1` is about 61 mm from the `U2` (LM2596S-5.0) buck regulator. The long switching loop can cause interference and unstable power. Passing DRC checks manufacturing design rules only; it does not mean this board is ready to fabricate or assemble. For now, build the bench prototype with off-the-shelf modules using [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md).
+
 CatFeeder-T identifies each cat by a 125 kHz (EM4100) collar tag, rotates a
 6-slot turntable so that cat gets its own slot, dispenses a measured portion
 with a stepper-driven rotor, and opens a servo gate only for the authorized cat.
@@ -72,7 +75,7 @@ You can build a ~200 RMB (~$30) bench prototype with off-the-shelf modules and f
 | --- | --- |
 | **3D mechanical (FreeCAD)** | ✅ Design complete, ❌ not printed. 17 parametric v2 parts (`.FCStd` / `.step` / `.stl`) plus the full assembly `3d/assembly/catfeeder_assembly_v2.step`. `docs/assembly_check_v2.md` reports **0 unadjudicated interferences** (136 static pairs + 6-phase rotation sweep + 7 purchased-part envelopes). |
 | **Firmware (ESP32-S3)** | ✅ Implemented & precompiled, ❌ not tested on hardware. v2 state machine (`firmware/cat_feeder_esp32s3/STATE_TABLE.md`), 22/22 pins verified against the v2 netlist (`pin_check.py`), prebuilt merged `.bin` ready in `firmware/cat_feeder_esp32s3/prebuilt/`. |
-| **4-layer custom PCB (KiCad 10)** | ✅ DRC clean for fabrication review under the restored pre-PR #6 clearance requirements (Default netclass 0.20 mm, zone clearance 0.25 mm, hole clearance 0.25 mm, board-edge clearance 0.50 mm). Schematic and board sources are in `pcb/kicad/`, with `D2` (`LM2596S-5.0` catch diode, `A=GND` / `K=SW`) polarity verified across all sources and fabrication outputs (`pcb/pcb_check.py`). `pcb/kicad/drc_v2.rpt` reports **0 DRC violations + 0 unconnected pads**, and previously ignored DRC checks are re-enabled. `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` were regenerated from the repaired v2 board. No physical unit has been built yet. |
+| **4-layer custom PCB (KiCad 10)** | ⚠️ **Not ready for fabrication or assembly because of the remaining `L1` power-layout issue (see warning above).** DRC is clean under the restored pre-PR #6 clearance requirements (Default netclass 0.20 mm, zone clearance 0.25 mm, hole clearance 0.25 mm, board-edge clearance 0.50 mm). Schematic and board sources are in `pcb/kicad/`, with `D2` (`LM2596S-5.0` catch diode, `A=GND` / `K=SW`) polarity verified across all sources and fabrication outputs (`pcb/pcb_check.py`). `pcb/kicad/drc_v2.rpt` reports **0 DRC violations + 0 unconnected pads**, and previously ignored DRC checks are re-enabled. `pcb/gerber/`, `pcb/bom.csv` and `pcb/cpl.csv` were regenerated from the repaired v2 board. No physical unit has been built yet. |
 | **Low-cost prototype option** | 💡 Skip the custom PCB and build a bench prototype with an off-the-shelf **ESP32-S3-DevKitC-1 N8R2** and common modules: see [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md). |
 
 The earlier dual-bowl design (v1) is kept locally by the author and is not part of this repository.
@@ -113,6 +116,9 @@ Released under the [MIT License](LICENSE).
 
 > [!IMPORTANT]
 > **诚邀首位实物复刻者！** 作者目前暂时没有预算和 3D 打印机做实物装机，因此把整套参数化 3D 模型、预编译 ESP32-S3 固件和约 200 元现成模块原型教程全部以 MIT 协议开源出来。如果你对 3D 打印、ESP32 或多猫防抢食感兴趣，**非常欢迎直接拿去打印、烧录、试装或二次改造**——无论成败，发 Issue / PR 或晒图反馈都非常感谢！
+
+> [!WARNING]
+> **定制电路板暂时不要打样或贴片。** D2 二极管的极性已经修正，但电源布局仍有问题：电感 `L1` 距离 `U2`（LM2596S-5.0）降压芯片约 61 毫米，较长的开关回路容易产生干扰，导致供电不稳定。DRC 检查通过只表示符合电路板设计规则，不代表这块板已经可以打样或贴片。目前请按照 [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md)，用现成模块搭建原型。
 
 CatFeeder-T 通过 125 kHz（EM4100）项圈标签识别每只猫，把 6 格转盘转到属于这只猫的格子，
 用步进转子定量出粮，并且只为已授权的猫打开舵机进食门。整机基于 ESP32-S3 设计。
@@ -159,7 +165,7 @@ flowchart LR
 | --- | --- |
 | **3D 结构（FreeCAD）** | ✅ 设计完成，❌ 尚未打印。17 个参数化 v2 零件（`.FCStd` / `.step` / `.stl`）+ 整机装配 `3d/assembly/catfeeder_assembly_v2.step`。`docs/assembly_check_v2.md` 记录 **0 处未裁决干涉**。 |
 | **固件（ESP32-S3）** | ✅ 已实现并预编译 `.bin`，❌ 尚未上板实测。v2 状态机见 `STATE_TABLE.md`，`pin_check.py` 校验 22/22 引脚与 v2 网表一致，预编译合并固件位于 `firmware/cat_feeder_esp32s3/prebuilt/`。 |
-| **4 层定制 PCB（KiCad 10）** | ✅ DRC 已按 PR #6 之前的间距要求清洁，可供打板评审（Default 网络类 0.20 mm、铺铜间距 0.25 mm、孔间距 0.25 mm、板边间距 0.50 mm），`D2`（`LM2596S-5.0` 续流二极管，`A=GND` / `K=SW`）极性已在源脚本、原理图、网表、PCB 与制板文件间统一并由 `pcb/pcb_check.py` 校验。`pcb/kicad/drc_v2.rpt`：**0 条 DRC 违规 + 0 处未连接**，原先忽略的 DRC 检查已重新启用。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 已从修复后的 v2 板重新导出。尚未实物装机。 |
+| **4 层定制 PCB（KiCad 10）** | ⚠️ **由于 `L1` 电源布局问题尚未修正，暂时不要打样或贴片（见上方提示）。** DRC 已按 PR #6 之前的间距要求清洁，可供打板评审（Default 网络类 0.20 mm、铺铜间距 0.25 mm、孔间距 0.25 mm、板边间距 0.50 mm），`D2`（`LM2596S-5.0` 续流二极管，`A=GND` / `K=SW`）极性已在源脚本、原理图、网表、PCB 与制板文件间统一并由 `pcb/pcb_check.py` 校验。`pcb/kicad/drc_v2.rpt`：**0 条 DRC 违规 + 0 处未连接**，原先忽略的 DRC 检查已重新启用。`pcb/gerber/`、`pcb/bom.csv`、`pcb/cpl.csv` 已从修复后的 v2 板重新导出。尚未实物装机。 |
 | **低成本原型方案** | 💡 先不打定制 PCB，直接用 **ESP32-S3-DevKitC-1 N8R2** 加现成模块搭原型，见 [`docs/prototype_wiring_v2.md`](docs/prototype_wiring_v2.md)。 |
 
 ## 欢迎参与（征集首位实测复刻者）
