@@ -11801,11 +11801,11 @@
 	(footprint "D_SMA"
 		(layer "F.Cu")
 		(uuid "bc12c591-12f3-4f5a-9407-b4a32eda15fd")
-		(at 57.8 74 90)
+		(at 57.8 74 -90)
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D2"
-			(at 0 -2.5 90)
+			(at 0 -2.5 270)
 			(layer "F.Fab")
 			(uuid "6368221a-d2da-4b23-92e5-62db6ee6126b")
 			(effects
@@ -11816,7 +11816,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 0 2.6 90)
+			(at 0 2.6 270)
 			(layer "F.Fab")
 			(uuid "ec32d565-a92b-4048-a574-d88bc9c0a313")
 			(effects
@@ -11827,7 +11827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11840,7 +11840,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12025,7 +12025,7 @@
 			(uuid "7aa94523-261d-4078-aed4-f09b238df680")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2.5 90)
+			(at 0 -2.5 270)
 			(layer "F.Fab")
 			(uuid "78a04da0-9eb0-4692-b6db-e8e653f335a2")
 			(effects
@@ -12036,19 +12036,19 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2 0 90)
-			(size 2.5 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.1388888889)
-			(net "GND")
-			(uuid "8d9fc67d-872a-472b-8479-e3c5250ea167")
-		)
-		(pad "2" smd roundrect
-			(at 2 0 90)
+			(at -2 0 270)
 			(size 2.5 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
 			(net "SW")
+			(uuid "8d9fc67d-872a-472b-8479-e3c5250ea167")
+		)
+		(pad "2" smd roundrect
+			(at 2 0 270)
+			(size 2.5 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.1388888889)
+			(net "GND")
 			(uuid "70c8b4e4-ed56-47e7-92ca-27f40967326b")
 		)
 		(embedded_fonts no)
