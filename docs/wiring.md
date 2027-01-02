@@ -1,5 +1,8 @@
 # 接线表与上电顺序（docs/wiring.md）
 
+> [!WARNING]
+> **定制电路板暂时不要打样或贴片。** D2 二极管的极性已经修正，但电源布局仍有问题：电感 `L1` 距离 `U2`（LM2596S-5.0）降压芯片约 61 毫米，较长的开关回路容易产生干扰，导致供电不稳定。DRC 检查通过只表示符合电路板设计规则，不代表这块板已经可以打样或贴片。目前请按照 [`docs/prototype_wiring_v2.md`](prototype_wiring_v2.md)，用现成模块搭建原型。
+
 引脚以 `pcb/netlist.py`、`firmware/cat_feeder_esp32s3/src/config.h` 与
 `docs/architecture_v2.md` §5 冻结表为准。本表用于**定制电路板**的飞线核对 / 检修。
 外部模块经板上排针连接。开发板桌面原型见 `docs/prototype_wiring_v2.md`。
