@@ -10,17 +10,17 @@ CatFeeder-T identifies each cat by a 125 kHz (EM4100) collar tag, rotates a
 with a stepper-driven rotor, and opens a servo gate only for the authorized cat.
 The whole machine is designed around an ESP32-S3.
 
-![CatFeeder-T v2 isometric render](3d/render_v2/machine_iso_front_right.png)
+![CatFeeder-T v2 studio hero render (Blender Cycles + AgX)](3d/render_promo/01_hero_studio.png)
 
-![CatFeeder-T v2 exploded view](3d/render_v2/machine_exploded_iso.png)
+![CatFeeder-T v2 feeding opening and liner tray detail (gate open 42°)](3d/render_promo/02_detail_bowl_rfid.png)
+
+![CatFeeder-T v2 17-part modular exploded view (Blender Cycles + AgX)](3d/render_promo/03_exploded_overview.png)
 
 ![CatFeeder-T v2 top cutaway view showing the 6-slot turntable](3d/render_v2/machine_top.png)
 
-![CatFeeder-T v2 feeding gate closed](3d/render_v2/machine_gate_closed.png)
-
 ![CatFeeder-T v2 turntable rotated 40° with the single gate swung open 42°](3d/render_v2/turntable_motion_40_gateopen.png)
 
-*Solid-shaded renders of the v2 FreeCAD assembly (`3d/render_v2/`). No physical unit has been built yet — looking for makers to print, flash, and test!*
+*Blender Cycles + AgX model renders (`3d/render_promo/`) and FreeCAD cutaway/motion views (`3d/render_v2/`) of the checked v2 assembly. These are 3D model renders, not photographs of a physical unit — no physical unit has been built yet; looking for makers to print, flash, and test!*
 
 ---
 
